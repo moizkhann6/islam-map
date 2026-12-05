@@ -3,7 +3,9 @@ import Link from "next/link";
 import { useLang } from "./LangProvider";
 import { prophetById, prophetData, quranUrl, U } from "@/lib/prophets";
 
-export default function ProphetDetail({ id }: { id: string }) {
+type V = { key: string; ar: string; tr?: string };
+
+export default function ProphetDetail({ id, verses = {} }: { id: string; verses?: Record<string, V[]> }) {
   const { L } = useLang();
   const u = U[L];
   const p = prophetById[id];
@@ -26,6 +28,26 @@ export default function ProphetDetail({ id }: { id: string }) {
           </a>
         ))}
       </div>
+
+      {Object.keys(verses).length > 0 && (
+        <>
+          <h2 className="h2s">{u.verses}</h2>
+          {p.refs.filter((r) => verses[r]).map((r) => (
+            <figure className="verse" key={r}>
+              {verses[r].map((v) => (
+                <div key={v.key}>
+                  <div className="vtext" lang="ar" dir="rtl">{v.ar} <span className="vno">({v.key})</span></div>
+                  {v.tr && <p className="vtr">{v.tr}</p>}
+                </div>
+              ))}
+              <figcaption>
+                <a href={quranUrl(r)} target="_blank" rel="noopener noreferrer">{r} · {u.readVerse}</a>
+              </figcaption>
+            </figure>
+          ))}
+          <p className="note">{u.verseCredit}</p>
+        </>
+      )}
 
       {rels.length > 0 && (
         <>
