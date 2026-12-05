@@ -5776,7 +5776,534 @@
         "en": "Brother of Musa. Musa asked that Harun be his helper (20:29-32), and Allah gave him prophethood out of His mercy (19:53).",
         "ur": "موسیٰؑ کے بھائی۔ موسیٰؑ نے دعا کی کہ ہارونؑ ان کے مددگار ہوں (20:29-32)، اور اللہ نے اپنی رحمت سے انہیں نبوت عطا کی (19:53)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Aaron in Islam",
+            "url": "https://en.wikipedia.org/wiki/Aaron_in_Islam"
+          },
+          {
+            "title": "WikiShia: Aaron",
+            "url": "https://en.wikishia.net/view/Aaron_(a)"
+          },
+          {
+            "title": "Wikipedia: Aaron",
+            "url": "https://www.wikipedia.org/wiki/Ahron"
+          }
+        ],
+        "surahs": [
+          7,
+          10,
+          19,
+          20,
+          21,
+          25,
+          26,
+          28,
+          37
+        ],
+        "place": {
+          "text": {
+            "en": "Egypt, then the wilderness at Mount Sinai (Tur), where Harun stayed with the people while Musa was away.",
+            "ur": "مصر، پھر طورِ سینا کا بیابان، جہاں موسیٰؑ کی غیر موجودگی میں ہارونؑ قوم کے ساتھ رہے۔"
+          },
+          "refs": [
+            "10:87",
+            "7:142",
+            "20:80"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Musa asks for a helper",
+              "ur": "موسیٰؑ کی مدد کے لیے درخواست"
+            },
+            "text": {
+              "en": "When Musa was told to go to Pharaoh, he asked Allah to ease his task and appoint for him a minister from his family, his brother Harun, to strengthen him and share in his mission (20:25-35). He said Harun was more eloquent than himself (28:34). Allah granted the request (20:36, 19:53).",
+              "ur": "جب موسیٰؑ کو فرعون کے پاس جانے کا حکم ہوا تو انہوں نے اللہ سے اپنا کام آسان کرنے اور اپنے گھر والوں میں سے اپنے بھائی ہارونؑ کو وزیر بنانے کی دعا کی تاکہ ان سے قوت ملے اور وہ ان کے کام میں شریک ہوں (20:25-35)۔ انہوں نے کہا کہ ہارونؑ مجھ سے زیادہ فصیح ہیں (28:34)۔ اللہ نے یہ دعا قبول کی (20:36، 19:53)۔"
+            },
+            "refs": [
+              "20:25-36",
+              "28:34-35",
+              "19:53",
+              "25:35"
+            ]
+          },
+          {
+            "title": {
+              "en": "Together before Pharaoh",
+              "ur": "فرعون کے سامنے دونوں"
+            },
+            "text": {
+              "en": "Musa and Harun were told to go to Pharaoh with the signs and to speak to him gently. They feared he would act hastily against them, and Allah told them He was with them, hearing and seeing (20:42-46). They brought the message and were met with rejection (10:75-78, 23:45-48).",
+              "ur": "موسیٰؑ اور ہارونؑ کو حکم ہوا کہ نشانیاں لے کر فرعون کے پاس جاؤ اور نرمی سے بات کرو۔ انہیں اندیشہ ہوا کہ وہ ان پر زیادتی کرے گا تو اللہ نے فرمایا کہ میں تم دونوں کے ساتھ ہوں، سنتا اور دیکھتا ہوں (20:42-46)۔ انہوں نے پیغام پہنچایا اور انکار کا سامنا کیا (10:75-78، 23:45-48)۔"
+            },
+            "refs": [
+              "20:42-46",
+              "10:75-78",
+              "23:45-48",
+              "26:10-17"
+            ]
+          },
+          {
+            "title": {
+              "en": "Houses of worship",
+              "ur": "عبادت کے گھر"
+            },
+            "text": {
+              "en": "Musa and his brother were inspired to settle their people in houses in Egypt, to make their houses a place of prayer and to establish prayer (10:87). Allah told them their prayer was answered and to stay on the right course (10:89).",
+              "ur": "موسیٰؑ اور ان کے بھائی کو وحی ہوئی کہ اپنی قوم کے لیے مصر میں گھر بناؤ، اپنے گھروں کو عبادت کی جگہ بناؤ اور نماز قائم کرو (10:87)۔ فرمایا کہ تم دونوں کی دعا قبول ہو گئی، سیدھی راہ پر ڈٹے رہو (10:89)۔"
+            },
+            "refs": [
+              "10:87-89"
+            ]
+          },
+          {
+            "title": {
+              "en": "Left in charge",
+              "ur": "نگران بنائے گئے"
+            },
+            "text": {
+              "en": "When Musa went to meet his Lord for forty nights, he told Harun: take my place among my people, do right and do not follow the way of the corrupters (7:142).",
+              "ur": "جب موسیٰؑ اپنے رب سے ملنے چالیس راتوں کے لیے گئے تو ہارونؑ سے کہا: میری قوم میں میری جگہ رہو، اصلاح کرو اور مفسدوں کی راہ پر نہ چلو (7:142)۔"
+            },
+            "refs": [
+              "7:142",
+              "20:83-85"
+            ]
+          },
+          {
+            "title": {
+              "en": "The calf",
+              "ur": "بچھڑا"
+            },
+            "text": {
+              "en": "Harun told the people they were being tested by the calf, that their Lord is the Most Merciful, and to follow him and obey his order (20:90). They said they would keep worshipping it until Musa returned (20:91).",
+              "ur": "ہارونؑ نے قوم سے کہا کہ تم اس کے ذریعے آزمائش میں ڈالے گئے ہو، تمہارا رب رحمان ہے، میری پیروی کرو اور میرا حکم مانو (20:90)۔ انہوں نے کہا کہ ہم اس کی پوجا پر قائم رہیں گے جب تک موسیٰؑ واپس نہ آئیں (20:91)۔"
+            },
+            "refs": [
+              "20:85-91",
+              "7:148-150"
+            ]
+          },
+          {
+            "title": {
+              "en": "Musa returns",
+              "ur": "موسیٰؑ کی واپسی"
+            },
+            "text": {
+              "en": "Musa came back angry and seized his brother by the head, asking why he had not followed him. Harun said: son of my mother, do not seize my beard or my head; I feared you would say I divided the Children of Israel and did not heed your word (20:92-94). He said the people overpowered him and nearly killed him (7:150).",
+              "ur": "موسیٰؑ غصے میں واپس آئے اور اپنے بھائی کا سر پکڑ لیا، پوچھا کہ تم نے میری پیروی کیوں نہ کی۔ ہارونؑ نے کہا: اے میری ماں کے بیٹے، میری داڑھی اور سر نہ پکڑو؛ مجھے ڈر تھا کہ تم کہو گے تم نے بنی اسرائیل میں پھوٹ ڈال دی اور میری بات کا لحاظ نہ کیا (20:92-94)۔ انہوں نے کہا کہ قوم نے مجھے دبا لیا اور قریب تھا کہ مجھے مار ڈالتے (7:150)۔"
+            },
+            "refs": [
+              "20:92-94",
+              "7:150"
+            ]
+          },
+          {
+            "title": {
+              "en": "Forgiveness for both",
+              "ur": "دونوں کے لیے مغفرت"
+            },
+            "text": {
+              "en": "Musa prayed: my Lord, forgive me and my brother and admit us into Your mercy (7:151).",
+              "ur": "موسیٰؑ نے دعا کی: اے میرے رب، مجھے اور میرے بھائی کو بخش دے اور ہمیں اپنی رحمت میں داخل فرما (7:151)۔"
+            },
+            "refs": [
+              "7:151"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Who made the calf? The Quran says a man called al-Samiri led the people into it (20:85-87, 20:95-97); the Torah says Aaron made it (Exodus 32), which the Quran does not say of Harun.",
+              "ur": "بچھڑا کس نے بنایا؟ قرآن کہتا ہے کہ سامری نامی شخص نے قوم کو اس میں ڈالا (20:85-87، 20:95-97)؛ تورات (خروج 32) کہتی ہے کہ ہارون نے بنایا، جو قرآن ہارونؑ کے بارے میں نہیں کہتا۔"
+            },
+            "source": {
+              "title": "WikiShia: Harun b. Imran",
+              "url": "https://en.wikishia.net/view/Harun_b._%27Imran"
+            }
+          },
+          {
+            "text": {
+              "en": "Where did he die and how old was he? Numbers has him dying at 123 on Mount Hor, while Deuteronomy places the events at Moseroth. Muslim accounts say 123 or 133, and one hadith has the angel of death taking him on Mount Sinai.",
+              "ur": "وفات کہاں اور کس عمر میں؟ گنتی (Numbers) کے مطابق 123 سال کی عمر میں کوہِ ہور پر، جبکہ استثنا (Deuteronomy) واقعات کو موسیرہ میں بتاتی ہے۔ مسلم بیانات میں 123 یا 133 سال ہیں، اور ایک حدیث کے مطابق ملک الموت نے انہیں طورِ سینا پر لیا۔"
+            },
+            "source": {
+              "title": "WikiShia: Aaron",
+              "url": "https://en.wikishia.net/view/Aaron_(a)"
+            }
+          },
+          {
+            "text": {
+              "en": "Where is he buried? A shrine on Mount Hor near Petra, Jordan is attributed to him; another site is claimed in Sinai near Saint Catherine's Monastery.",
+              "ur": "مدفن کہاں ہے؟ اردن میں پیٹرا کے قریب کوہِ ہور پر ایک مزار ان سے منسوب ہے؛ ایک اور مقام سینا میں سینٹ کیتھرین خانقاہ کے قریب بھی بتایا جاتا ہے۔"
+            },
+            "source": {
+              "title": "Wikipedia: Mount Hor",
+              "url": "https://en.wikipedia.org/wiki/Mount_Hor"
+            }
+          },
+          {
+            "text": {
+              "en": "Who is the 'sister of Harun' in 19:28? This has been disputed since the early days of Islam, and the sources we used do not settle it.",
+              "ur": "19:28 میں 'ہارون کی بہن' سے کون مراد ہے؟ اس میں ابتدائی دور سے اختلاف ہے اور ہمارے استعمال کردہ ماخذ اسے طے نہیں کرتے۔"
+            },
+            "source": {
+              "title": "Aaron, Encyclopaedia of the Quran (ensani.ir)",
+              "url": "https://ensani.ir/fa/article/download/224798"
+            }
+          },
+          {
+            "text": {
+              "en": "The hadith 'you are to me as Aaron was to Moses' is read differently: Shia sources use it to argue for Ali's immediate caliphate, while Sunni commentators limit it to his role as deputy in Madinah at Tabuk, since the Prophet ﷺ added that no prophet comes after him.",
+              "ur": "حدیث 'تم میرے لیے ایسے ہو جیسے ہارون موسیٰ کے لیے' کی تعبیر میں اختلاف ہے: شیعہ ماخذ اسے علیؓ کی فوری خلافت کی دلیل بناتے ہیں، جبکہ سنی شارحین اسے تبوک میں مدینہ میں نائب بنانے تک محدود رکھتے ہیں کیونکہ نبی ﷺ نے ساتھ فرمایا کہ میرے بعد کوئی نبی نہیں۔"
+            },
+            "source": {
+              "title": "Sahih al-Bukhari 4416 with commentary (tohed.com)",
+              "url": "https://en.tohed.com/hadith/bukhari/4416/"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Granted to Musa as a prophet, out of Allah's mercy (19:53).",
+                "ur": "اللہ کی رحمت سے موسیٰؑ کو نبی بنا کر عطا کیے گئے (19:53)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:53"
+              ]
+            },
+            {
+              "text": {
+                "en": "Appointed as Musa's helper, to strengthen him and share his task (20:29-32, 25:35).",
+                "ur": "موسیٰؑ کے مددگار مقرر ہوئے تاکہ انہیں قوت دیں اور ان کے کام میں شریک ہوں (20:29-32، 25:35)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:29-32",
+                "25:35"
+              ]
+            },
+            {
+              "text": {
+                "en": "Sent with Musa to Pharaoh with the signs (20:42-43).",
+                "ur": "موسیٰؑ کے ساتھ نشانیاں لے کر فرعون کے پاس بھیجے گئے (20:42-43)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:42-43"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Stood with Musa before Pharaoh and conveyed the message (20:43-47).",
+                "ur": "فرعون کے سامنے موسیٰؑ کے ساتھ کھڑے ہوئے اور پیغام پہنچایا (20:43-47)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:43-47"
+              ]
+            },
+            {
+              "text": {
+                "en": "Helped establish places of prayer for the believers in Egypt (10:87).",
+                "ur": "مصر میں مومنوں کے لیے عبادت کی جگہیں قائم کرنے میں مدد کی (10:87)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "10:87"
+              ]
+            },
+            {
+              "text": {
+                "en": "Warned the people against the calf while Musa was away (20:90).",
+                "ur": "موسیٰؑ کی غیر موجودگی میں قوم کو بچھڑے سے خبردار کیا (20:90)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:90"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Musa said Harun was more eloquent in speech than himself (28:34).",
+                "ur": "موسیٰؑ نے کہا کہ ہارونؑ بولنے میں مجھ سے زیادہ فصیح ہیں (28:34)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:34"
+              ]
+            },
+            {
+              "text": {
+                "en": "Given Allah's signs together with Musa (20:42).",
+                "ur": "موسیٰؑ کے ساتھ اللہ کی نشانیاں دی گئیں (20:42)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:42"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "Musa's prayer for him: appoint for me a minister from my family, Harun my brother; strengthen my back through him and let him share my task (20:29-32).",
+                "ur": "موسیٰؑ کی دعا ان کے لیے: میرے گھر والوں میں سے میرا وزیر بنا دے، ہارون میرے بھائی کو؛ اس سے میری کمر مضبوط کر اور اسے میرے کام میں شریک کر (20:29-32)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:29-32"
+              ],
+              "kind": "guidance",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "Harun's own words under pressure: the people overpowered me and nearly killed me; do not let the enemies rejoice over me (7:150).",
+                "ur": "دباؤ میں ہارونؑ کے اپنے الفاظ: قوم نے مجھے دبا لیا اور قریب تھا کہ مجھے مار ڈالتے؛ دشمنوں کو مجھ پر خوش نہ ہونے دو (7:150)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:150"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "Musa's prayer for both: my Lord, forgive me and my brother and admit us into Your mercy, You are the most merciful of the merciful (7:151).",
+                "ur": "موسیٰؑ کی دعا دونوں کے لیے: اے میرے رب، مجھے اور میرے بھائی کو بخش دے اور ہمیں اپنی رحمت میں داخل کر، تو سب مہربانوں سے بڑھ کر مہربان ہے (7:151)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:151"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Your Lord is the Most Merciful; follow me and obey my order (20:90).",
+                "ur": "تمہارا رب رحمان ہے؛ میری پیروی کرو اور میرا حکم مانو (20:90)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:90"
+              ]
+            },
+            {
+              "text": {
+                "en": "Musa's charge to him, which he held to: do right and do not follow the way of the corrupters (7:142).",
+                "ur": "موسیٰؑ کی نصیحت جس پر وہ قائم رہے: اصلاح کرو اور مفسدوں کی راہ نہ چلو (7:142)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:142"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep the people united: he feared dividing the Children of Israel (20:94).",
+                "ur": "قوم کو متحد رکھو: انہیں بنی اسرائیل میں پھوٹ کا ڈر تھا (20:94)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:94"
+              ]
+            },
+            {
+              "text": {
+                "en": "Speak gently, as he and Musa were told to speak to Pharaoh (20:44).",
+                "ur": "نرمی سے بات کرو، جیسے انہیں اور موسیٰؑ کو فرعون سے کرنے کا حکم ہوا (20:44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:44"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles are recorded for him. He faced Pharaoh with Musa (20:43-46) and his own people over the calf (20:90-94, 7:150).",
+                "ur": "ان کی کوئی جنگ مذکور نہیں۔ انہوں نے موسیٰؑ کے ساتھ فرعون کا سامنا کیا (20:43-46) اور بچھڑے پر اپنی قوم کا (20:90-94، 7:150)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:43-46",
+                "20:90-94",
+                "7:150"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His brother Musa, whom he supported (28:35, 20:29-36).",
+                "ur": "ان کے بھائی موسیٰؑ، جن کی انہوں نے مدد کی (28:35، 20:29-36)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:35",
+                "20:29-36"
+              ]
+            },
+            {
+              "text": {
+                "en": "The believers of Bani Israel who stayed with him (20:90, 10:83).",
+                "ur": "بنی اسرائیل کے وہ مومن جو ان کے ساتھ رہے (20:90، 10:83)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:90",
+                "10:83"
+              ]
+            },
+            {
+              "text": {
+                "en": "Numbers has Aaron going up Mount Hor with Moses and his son Eleazar before his death.",
+                "ur": "گنتی (Numbers) کے مطابق ہارون اپنی وفات سے پہلے موسیٰ اور اپنے بیٹے الیعزر کے ساتھ کوہِ ہور پر چڑھے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Aaron",
+                "url": "https://www.wikipedia.org/wiki/Ahron"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Muslim tradition says he was Musa's elder brother, son of Imran and Yukabid, with a sister Miriam.",
+                "ur": "مسلم روایت کے مطابق وہ موسیٰؑ کے بڑے بھائی، عمران اور یوکابد کے بیٹے تھے اور ان کی بہن مریم تھیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Aaron in Islam",
+                "url": "https://en.wikipedia.org/wiki/Aaron_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "Allah gave Musa and Harun the Criterion and a light and reminder (21:48), and the clear Book (37:117).",
+                "ur": "اللہ نے موسیٰؑ اور ہارونؑ کو فرقان، روشنی اور نصیحت دی (21:48) اور واضح کتاب دی (37:117)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:48",
+                "37:117"
+              ]
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:114-122"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Book of Numbers says he died on Mount Hor at the age of 123, in the fortieth year after leaving Egypt.",
+                "ur": "کتابِ گنتی کے مطابق وہ مصر سے نکلنے کے چالیسویں سال کوہِ ہور پر 123 سال کی عمر میں فوت ہوئے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Aaron",
+                "url": "https://www.wikipedia.org/wiki/Ahron"
+              }
+            },
+            {
+              "text": {
+                "en": "A hadith reported on WikiShia says Musa took him to Mount Sinai where the angel of death took his life; we did not check its grading.",
+                "ur": "وکی شیعہ میں نقل ایک حدیث کے مطابق موسیٰؑ انہیں طورِ سینا لے گئے جہاں ملک الموت نے ان کی روح قبض کی؛ ہم نے اس کی سند کی درجہ بندی نہیں دیکھی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Aaron",
+                "url": "https://en.wikishia.net/view/Aaron_(a)"
+              }
+            },
+            {
+              "text": {
+                "en": "The shrine attributed to him on Mount Hor, Jordan, was built in the 13th century by the Mamluk sultan al-Nasir Muhammad, according to this site (WikiShia dates it to the 14th).",
+                "ur": "اردن میں کوہِ ہور پر ان سے منسوب مزار اس سائٹ کے مطابق تیرہویں صدی میں مملوک سلطان الناصر محمد نے بنوایا (وکی شیعہ اسے چودہویں صدی کا بتاتا ہے)۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Maqam of Prophet Harun, Islamic Landmarks",
+                "url": "https://www.islamiclandmarks.com/?p=395"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Allah favoured Musa and Harun, saved them and their people, helped them, and sent peace upon them (37:114-122).",
+                "ur": "اللہ نے موسیٰؑ اور ہارونؑ پر احسان کیا، انہیں اور ان کی قوم کو بچایا، ان کی مدد کی اور ان پر سلام بھیجا (37:114-122)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:114-122"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said to Ali when leaving for Tabuk: will you not be pleased to be to me as Aaron was to Moses, except that there is no prophet after me?",
+                "ur": "نبی ﷺ نے تبوک جاتے ہوئے علیؓ سے فرمایا: کیا تم اس پر راضی نہیں کہ تم میرے لیے ایسے ہو جیسے ہارون موسیٰ کے لیے، مگر میرے بعد کوئی نبی نہیں؟"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 4416 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:4416"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The same hadith is in Sahih Muslim (see the note on differing readings above).",
+                "ur": "یہی حدیث صحیح مسلم میں بھی ہے (مختلف تعبیرات کا نوٹ اوپر دیکھیں)۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih Muslim 2404 (sunnah.com)",
+                "url": "https://sunnah.com/muslim:2404b"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "dawud",
@@ -5796,7 +6323,525 @@
         "en": "Killed Goliath (2:251). Described as 'possessor of strength' who repeatedly turned to Allah (38:17), and was given a book (17:55). He and Sulayman were given knowledge (27:15).",
         "ur": "جالوت کو قتل کیا (2:251)۔ قرآن انہیں 'قوت والا' اور بار بار اللہ کی طرف رجوع کرنے والا کہتا ہے (38:17)، اور انہیں کتاب دی گئی (17:55)۔ انہیں اور سلیمانؑ کو علم دیا گیا (27:15)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: David in Islam",
+            "url": "https://en.wikipedia.org/wiki/David_in_Islam"
+          },
+          {
+            "title": "The Story of Prophet Dawud, MyIslam",
+            "url": "https://myislam.org/?p=275159"
+          },
+          {
+            "title": "WikiShia: David",
+            "url": "https://en.wikishia.net/view/David_(prophet)"
+          }
+        ],
+        "surahs": [
+          2,
+          4,
+          5,
+          17,
+          21,
+          27,
+          34,
+          38
+        ],
+        "place": {
+          "text": {
+            "en": "The land of Bani Israel; tradition places his rule in Jerusalem.",
+            "ur": "بنی اسرائیل کی سرزمین؛ روایت کے مطابق ان کی حکومت یروشلم میں تھی۔"
+          },
+          "refs": [
+            "2:246-251"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Talut and the army",
+              "ur": "طالوت اور لشکر"
+            },
+            "text": {
+              "en": "The Children of Israel asked their prophet for a king and Talut was appointed. He tested the army at a river: those who drank only a little stayed with him (2:246-249). Those who faced Jalut's army said they had no strength for it, but those certain of meeting Allah said many a small group beat a large one by Allah's leave (2:249).",
+              "ur": "بنی اسرائیل نے اپنے نبی سے بادشاہ مانگا تو طالوت مقرر ہوئے۔ انہوں نے دریا پر لشکر کو آزمایا: جنہوں نے تھوڑا پیا وہ ان کے ساتھ رہے (2:246-249)۔ جالوت کے لشکر کے سامنے کچھ نے کہا ہم میں طاقت نہیں، مگر اللہ سے ملنے کا یقین رکھنے والوں نے کہا کہ کتنی ہی چھوٹی جماعتیں اللہ کے حکم سے بڑی پر غالب آئیں (2:249)۔"
+            },
+            "refs": [
+              "2:246-249"
+            ]
+          },
+          {
+            "title": {
+              "en": "Dawud and Jalut",
+              "ur": "داود اور جالوت"
+            },
+            "text": {
+              "en": "The believers prayed for patience, firm feet and victory (2:250). They defeated them by Allah's leave, and Dawud killed Jalut (2:251). Tradition adds that Dawud faced Jalut with a sling and pebbles.",
+              "ur": "مومنوں نے صبر، ثابت قدمی اور فتح کی دعا کی (2:250)۔ اللہ کے حکم سے انہوں نے ان کو شکست دی اور داودؑ نے جالوت کو قتل کیا (2:251)۔ روایت میں ہے کہ داودؑ نے گوپھن اور کنکروں سے جالوت کا سامنا کیا۔"
+            },
+            "refs": [
+              "2:250-251"
+            ]
+          },
+          {
+            "title": {
+              "en": "Kingdom and wisdom",
+              "ur": "بادشاہی اور حکمت"
+            },
+            "text": {
+              "en": "Allah gave him the kingdom and wisdom and taught him what He willed (2:251). We strengthened his kingdom and gave him wisdom and decisive speech (38:20). He was a man of strength who often turned back to Allah (38:17).",
+              "ur": "اللہ نے انہیں بادشاہی اور حکمت دی اور جو چاہا سکھایا (2:251)۔ ہم نے ان کی سلطنت مضبوط کی اور حکمت اور فیصلہ کن بات دی (38:20)۔ وہ طاقت والے اور بار بار اللہ کی طرف رجوع کرنے والے تھے (38:17)۔"
+            },
+            "refs": [
+              "2:251",
+              "38:17-20"
+            ]
+          },
+          {
+            "title": {
+              "en": "Mountains, birds and iron",
+              "ur": "پہاڑ، پرندے اور لوہا"
+            },
+            "text": {
+              "en": "The mountains and the birds glorified with him (38:18-19, 34:10, 21:79). Allah softened iron for him and taught him to make coats of mail for protection in battle, and told his family to work in gratitude (34:10-11, 21:80, 34:13).",
+              "ur": "پہاڑ اور پرندے ان کے ساتھ تسبیح کرتے تھے (38:18-19، 34:10، 21:79)۔ اللہ نے ان کے لیے لوہا نرم کیا اور جنگ میں بچاؤ کے لیے زرہیں بنانا سکھایا، اور ان کے خاندان کو شکر کے ساتھ عمل کا حکم دیا (34:10-11، 21:80، 34:13)۔"
+            },
+            "refs": [
+              "38:18-19",
+              "34:10-13",
+              "21:79-80"
+            ]
+          },
+          {
+            "title": {
+              "en": "The Zabur",
+              "ur": "زبور"
+            },
+            "text": {
+              "en": "Allah gave Dawud the Zabur (4:163, 17:55). He was made a khalifa on earth and told to judge between people with truth and not follow desire (38:26).",
+              "ur": "اللہ نے داودؑ کو زبور دی (4:163، 17:55)۔ انہیں زمین میں خلیفہ بنایا گیا اور حکم ہوا کہ لوگوں میں حق سے فیصلہ کرو اور خواہش کی پیروی نہ کرو (38:26)۔"
+            },
+            "refs": [
+              "4:163",
+              "17:55",
+              "38:26"
+            ]
+          },
+          {
+            "title": {
+              "en": "The two litigants",
+              "ur": "دو مدعی"
+            },
+            "text": {
+              "en": "Two men climbed into his private chamber and he was frightened. They asked him to judge between them: one had ninety-nine ewes and the other one, and the first asked for it (38:21-23). Dawud gave judgment, then realised that Allah had tested him, asked forgiveness, fell down bowing and turned back, and Allah forgave him (38:24-25).",
+              "ur": "دو آدمی ان کے خلوت خانے میں دیوار پھاند کر آئے تو وہ گھبرا گئے۔ انہوں نے فیصلہ مانگا: ایک کے پاس ننانوے دنبیاں تھیں اور دوسرے کے پاس ایک، اور پہلا اسے مانگتا تھا (38:21-23)۔ داودؑ نے فیصلہ دیا، پھر سمجھے کہ اللہ نے آزمایا ہے، مغفرت مانگی، سجدے میں گر پڑے اور رجوع کیا، تو اللہ نے معاف کر دیا (38:24-25)۔"
+            },
+            "refs": [
+              "38:21-25"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "What the two litigants (38:21-25) refer to is read differently. The Bible narrates David's wrongdoing with Bathsheba and Uriah (2 Samuel 11-12); the Quran names nobody, and Muslim commentators have read the verses in different ways over the centuries.",
+              "ur": "دو مدعیوں (38:21-25) کی مراد میں اختلاف ہے۔ بائبل بتشبع اور اوریاہ کے ساتھ داؤد کی غلطی بیان کرتی ہے (2 سموئیل 11-12)؛ قرآن کسی کا نام نہیں لیتا اور مسلم مفسرین نے صدیوں میں آیات کو مختلف طرح سے سمجھا ہے۔"
+            },
+            "source": {
+              "title": "David in the Muslim Tradition: The Bathsheba Affair (Khaleel Mohammed)",
+              "url": "https://readingreligion.org/books/david-muslim-tradition"
+            }
+          },
+          {
+            "text": {
+              "en": "Muhammad Asad notes that the story told by some commentators agrees with the Old Testament except for the allegation of adultery.",
+              "ur": "محمد اسد لکھتے ہیں کہ بعض مفسرین کا بیان عہدنامۂ قدیم سے ملتا ہے سوائے زنا کے الزام کے۔"
+            },
+            "source": {
+              "title": "Surah Sad 38:21, commentary by Muhammad Asad (alim.org)",
+              "url": "https://www.alim.org/quran/compare/surah/38/21/"
+            }
+          },
+          {
+            "text": {
+              "en": "WikiShia, a Shia source, cites Ali as saying he would punish anyone who accused David of adultery with Uriah's wife.",
+              "ur": "شیعہ ماخذ وکی شیعہ علیؓ کا قول نقل کرتا ہے کہ جو داودؑ پر اوریاہ کی بیوی سے زنا کی تہمت لگائے میں اسے سزا دوں گا۔"
+            },
+            "source": {
+              "title": "WikiShia: David",
+              "url": "https://en.wikishia.net/view/David_(prophet)"
+            }
+          },
+          {
+            "text": {
+              "en": "Another Shia source, al-islam.org, tells the story with Bathsheba, Uriah and two angels in the form of men as the litigants.",
+              "ur": "ایک اور شیعہ ماخذ al-islam.org یہ قصہ بتشبع، اوریاہ اور انسانی صورت میں دو فرشتوں کے ساتھ بیان کرتا ہے۔"
+            },
+            "source": {
+              "title": "Prophet David, al-islam.org",
+              "url": "https://al-islam.org/node/180930"
+            }
+          },
+          {
+            "text": {
+              "en": "The sources we used give no reliable age at death or burial place for Dawud.",
+              "ur": "ہمارے استعمال کردہ ماخذ داودؑ کی وفات کی عمر یا مدفن کے بارے میں کوئی قابلِ اعتماد بیان نہیں دیتے۔"
+            },
+            "source": {
+              "title": "Wikipedia: David in Islam",
+              "url": "https://en.wikipedia.org/wiki/David_in_Islam"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Allah gave him the Zabur (4:163, 17:55).",
+                "ur": "اللہ نے انہیں زبور دی (4:163، 17:55)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "4:163",
+                "17:55"
+              ]
+            },
+            {
+              "text": {
+                "en": "Made a khalifa on earth, to judge between people with truth (38:26).",
+                "ur": "زمین میں خلیفہ بنائے گئے تاکہ لوگوں میں حق سے فیصلہ کریں (38:26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:26"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah gave him and Sulayman knowledge (27:15).",
+                "ur": "اللہ نے انہیں اور سلیمانؑ کو علم دیا (27:15)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:15"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Killed Jalut, and Allah gave him kingdom and wisdom (2:251).",
+                "ur": "جالوت کو قتل کیا اور اللہ نے انہیں بادشاہی اور حکمت دی (2:251)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:251"
+              ]
+            },
+            {
+              "text": {
+                "en": "Made coats of mail for defence in battle (21:80, 34:11).",
+                "ur": "جنگ میں بچاؤ کے لیے زرہیں بنائیں (21:80، 34:11)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:80",
+                "34:11"
+              ]
+            },
+            {
+              "text": {
+                "en": "Judged between people, including the case of the field with Sulayman (21:78, 38:26).",
+                "ur": "لوگوں میں فیصلے کیے، بشمول کھیت کا مقدمہ سلیمانؑ کے ساتھ (21:78، 38:26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:78",
+                "38:26"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The mountains and birds glorified Allah with him (38:18-19, 34:10, 21:79).",
+                "ur": "پہاڑ اور پرندے ان کے ساتھ اللہ کی تسبیح کرتے تھے (38:18-19، 34:10، 21:79)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:18-19",
+                "34:10",
+                "21:79"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah softened iron for him (34:10).",
+                "ur": "اللہ نے ان کے لیے لوہا نرم کیا (34:10)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "34:10"
+              ]
+            },
+            {
+              "text": {
+                "en": "The recitation of the Zabur was made easy for him; he would have his mount saddled and finish reciting before it was ready.",
+                "ur": "ان کے لیے زبور کی تلاوت آسان کی گئی؛ وہ سواری پر زین کسنے کا حکم دیتے اور زین کسنے سے پہلے تلاوت مکمل کر لیتے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3417 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3417"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "When he realised he had been tested, he asked forgiveness of his Lord, fell down bowing and turned back to Him; Allah forgave him (38:24-25).",
+                "ur": "جب سمجھے کہ آزمائے گئے ہیں تو اپنے رب سے مغفرت مانگی، سجدے میں گر پڑے اور رجوع کیا؛ اللہ نے معاف کر دیا (38:24-25)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:24-25"
+              ],
+              "kind": "forgiveness"
+            },
+            {
+              "text": {
+                "en": "With Sulayman, in gratitude: praise be to Allah who preferred us over many of His believing servants (27:15).",
+                "ur": "سلیمانؑ کے ساتھ شکر میں: ساری تعریف اللہ کے لیے جس نے ہمیں اپنے بہت سے مومن بندوں پر فضیلت دی (27:15)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:15"
+              ],
+              "kind": "gratitude"
+            },
+            {
+              "text": {
+                "en": "The prayer of the believers facing Jalut, in whose army he fought: our Lord, pour patience upon us, make our feet firm and help us against the disbelieving people (2:250).",
+                "ur": "جالوت کا سامنا کرنے والے مومنوں کی دعا، جن کے لشکر میں وہ لڑے: اے ہمارے رب، ہم پر صبر انڈیل دے، ہمارے قدم جما دے اور کافر قوم پر ہماری مدد کر (2:250)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:250"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Judge between people with truth and do not follow desire, for it leads away from Allah's way (38:26).",
+                "ur": "لوگوں میں حق سے فیصلہ کرو اور خواہش کی پیروی نہ کرو، وہ تمہیں اللہ کی راہ سے بھٹکا دے گی (38:26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:26"
+              ]
+            },
+            {
+              "text": {
+                "en": "Work in gratitude (34:13).",
+                "ur": "شکر کے ساتھ عمل کرو (34:13)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "34:13"
+              ]
+            },
+            {
+              "text": {
+                "en": "He ate only from the earnings of his own manual work.",
+                "ur": "وہ صرف اپنے ہاتھ کی کمائی سے کھاتے تھے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 2073 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:2073"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said the most beloved fasting to Allah was the fasting of Dawud, alternate days, and the most beloved prayer was Dawud's, sleeping half the night, praying a third and sleeping a sixth.",
+                "ur": "نبی ﷺ نے فرمایا کہ اللہ کے نزدیک سب سے پسندیدہ روزہ داودؑ کا روزہ ہے، ایک دن روزہ ایک دن افطار، اور سب سے پسندیدہ نماز داودؑ کی نماز ہے، آدھی رات سوتے، تہائی میں قیام کرتے اور چھٹا حصہ سوتے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3420 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3420"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "The battle against Jalut and his army, under Talut (2:249-251).",
+                "ur": "طالوت کی قیادت میں جالوت اور اس کے لشکر سے جنگ (2:249-251)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:249-251"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition adds that he faced Jalut with a sling and pebbles.",
+                "ur": "روایت میں ہے کہ انہوں نے گوپھن اور کنکروں سے جالوت کا سامنا کیا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Prophet Dawud, MyIslam",
+                "url": "https://myislam.org/?p=275159"
+              }
+            },
+            {
+              "text": {
+                "en": "The Quran says the disbelievers of Bani Israel were cursed on the tongue of Dawud and of Isa (5:78).",
+                "ur": "قرآن کہتا ہے کہ بنی اسرائیل کے کافروں پر داودؑ اور عیسیٰؑ کی زبان سے لعنت کی گئی (5:78)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:78"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "Talut, the king of Bani Israel, and the believers who stayed with him at the river (2:247-249).",
+                "ur": "طالوت، بنی اسرائیل کے بادشاہ، اور وہ مومن جو دریا پر ان کے ساتھ رہے (2:247-249)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:247-249"
+              ]
+            },
+            {
+              "text": {
+                "en": "His son Sulayman, who judged with him and inherited from him (21:78-79, 27:16, 38:30).",
+                "ur": "ان کے بیٹے سلیمانؑ، جنہوں نے ان کے ساتھ فیصلہ کیا اور ان کے وارث بنے (21:78-79، 27:16، 38:30)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:78-79",
+                "27:16",
+                "38:30"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Tradition says he became king of Bani Israel after Talut and was succeeded by Sulayman.",
+                "ur": "روایت کے مطابق وہ طالوت کے بعد بنی اسرائیل کے بادشاہ بنے اور سلیمانؑ ان کے جانشین ہوئے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: David in Islam",
+                "url": "https://en.wikipedia.org/wiki/David_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "The Quran's picture of the mountains and birds praising with David echoes Psalm 148:7-10, and Muslims call the book given to him the Zabur (Psalms).",
+                "ur": "پہاڑوں اور پرندوں کا داودؑ کے ساتھ تسبیح کرنا زبور 148:7-10 سے ملتا ہے، اور مسلمان ان کو دی گئی کتاب کو زبور کہتے ہیں۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: David in Islam",
+                "url": "https://en.wikipedia.org/wiki/David_in_Islam"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:30"
+              ]
+            },
+            {
+              "text": {
+                "en": "The sources we used do not give a reliable age or burial place.",
+                "ur": "ہمارے استعمال کردہ ماخذ قابلِ اعتماد عمر یا مدفن نہیں بتاتے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: David in Islam",
+                "url": "https://en.wikipedia.org/wiki/David_in_Islam"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "He is one of the few given the title khalifa on earth in the Quran, and his name appears sixteen times; Surah Sad tells much of his story (38:17-26).",
+                "ur": "قرآن میں انہیں زمین میں خلیفہ کا لقب ملا اور ان کا نام سولہ بار آیا؛ سورہ ص میں ان کا بیشتر قصہ ہے (38:17-26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:17-26"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ praised his devotion: the most beloved prayer and fasting to Allah are Dawud's.",
+                "ur": "نبی ﷺ نے ان کی عبادت کی تعریف کی: اللہ کو سب سے پسندیدہ نماز اور روزہ داودؑ کا ہے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3420 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3420"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Another narration: no fasting is better than the fasting of Dawud, half of time.",
+                "ur": "ایک اور روایت: داودؑ کے روزے سے بہتر کوئی روزہ نہیں، آدھا زمانہ۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 1980 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:1980"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "sulayman",
@@ -5824,7 +6869,525 @@
             "url": "https://quran.com/27:15/tafsirs/tazkirul-quran-en"
           }
         }
-      ]
+      ],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Solomon in Islam",
+            "url": "https://en.wikipedia.org/wiki/Solomon_in_Islam"
+          },
+          {
+            "title": "Wikiwand: Solomon in Islam",
+            "url": "https://www.wikiwand.com/en/Solomon_in_Islam"
+          },
+          {
+            "title": "WikiShia: Solomon",
+            "url": "https://en.wikishia.net/view/Solomon_in_Islam"
+          }
+        ],
+        "surahs": [
+          2,
+          4,
+          21,
+          27,
+          34,
+          38
+        ],
+        "place": {
+          "text": {
+            "en": "The kingdom of Bani Israel, and Saba (Sheba) to the south, whose queen he wrote to.",
+            "ur": "بنی اسرائیل کی سلطنت، اور جنوب میں سبا، جس کی ملکہ کو انہوں نے خط لکھا۔"
+          },
+          "refs": [
+            "27:22",
+            "34:15"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "A judgment with his father",
+              "ur": "والد کے ساتھ فیصلہ"
+            },
+            "text": {
+              "en": "When Dawud and Sulayman judged about a field in which people's sheep had grazed at night, Allah made Sulayman understand the case, and to each He gave judgment and knowledge (21:78-79).",
+              "ur": "جب داودؑ اور سلیمانؑ نے اس کھیت کا فیصلہ کیا جس میں رات کو لوگوں کی بکریاں چر گئی تھیں تو اللہ نے سلیمانؑ کو معاملہ سمجھا دیا، اور ہر ایک کو حکمت اور علم دیا (21:78-79)۔"
+            },
+            "refs": [
+              "21:78-79"
+            ]
+          },
+          {
+            "title": {
+              "en": "Inheritor of knowledge",
+              "ur": "علم کا وارث"
+            },
+            "text": {
+              "en": "Sulayman inherited from Dawud and said: people, we have been taught the speech of birds and given of everything; this is clear favour (27:16). His armies of jinn, men and birds were kept in ranks (27:17).",
+              "ur": "سلیمانؑ، داودؑ کے وارث ہوئے اور کہا: لوگو، ہمیں پرندوں کی بولی سکھائی گئی اور ہر چیز میں سے دیا گیا؛ یہ کھلا فضل ہے (27:16)۔ ان کے جن، انسان اور پرندوں کے لشکر قطاروں میں رکھے جاتے (27:17)۔"
+            },
+            "refs": [
+              "27:15-17"
+            ]
+          },
+          {
+            "title": {
+              "en": "The valley of the ants",
+              "ur": "چیونٹیوں کی وادی"
+            },
+            "text": {
+              "en": "An ant told the others to enter their homes lest Sulayman's army crush them unknowingly. He smiled and prayed to be enabled to thank Allah for His favour on him and his parents and to do righteous deeds, and to be admitted among the righteous (27:18-19).",
+              "ur": "ایک چیونٹی نے دوسروں سے کہا کہ اپنے گھروں میں گھس جاؤ کہیں سلیمانؑ کا لشکر بے خبری میں کچل نہ دے۔ وہ مسکرائے اور دعا کی کہ مجھے توفیق دے کہ تیری اس نعمت کا شکر کروں جو مجھ پر اور میرے والدین پر کی، نیک عمل کروں اور نیکوں میں داخل ہوں (27:18-19)۔"
+            },
+            "refs": [
+              "27:18-19"
+            ]
+          },
+          {
+            "title": {
+              "en": "The hoopoe and Saba",
+              "ur": "ہدہد اور سبا"
+            },
+            "text": {
+              "en": "He missed the hoopoe, who came with news of a queen of Saba who ruled with a great throne and whose people prostrated to the sun (27:20-26). Sulayman sent her a letter calling her to come in submission (27:28-31).",
+              "ur": "انہوں نے ہدہد کو غائب پایا، وہ سبا کی ایک ملکہ کی خبر لایا جو بڑے تخت کی مالک تھی اور اس کی قوم سورج کو سجدہ کرتی تھی (27:20-26)۔ سلیمانؑ نے اسے خط بھیجا کہ فرماں بردار ہو کر آؤ (27:28-31)۔"
+            },
+            "refs": [
+              "27:20-31"
+            ]
+          },
+          {
+            "title": {
+              "en": "The gift and the throne",
+              "ur": "تحفہ اور تخت"
+            },
+            "text": {
+              "en": "She sent a gift; he said what Allah gave him was better than what she gave, and warned of forces she could not meet (27:35-37). One with knowledge of the Book brought her throne before his glance returned, and Sulayman said: this is from my Lord's favour, to test whether I am grateful or ungrateful (27:38-40).",
+              "ur": "اس نے تحفہ بھیجا؛ انہوں نے کہا کہ جو اللہ نے مجھے دیا وہ اس سے بہتر ہے جو اس نے مجھے دیا، اور ایسے لشکر کی تنبیہ کی جس کا وہ مقابلہ نہ کر سکے (27:35-37)۔ کتاب کا علم رکھنے والے نے پلک جھپکنے سے پہلے اس کا تخت حاضر کر دیا، اور سلیمانؑ نے کہا: یہ میرے رب کا فضل ہے کہ مجھے آزمائے آیا میں شکر کرتا ہوں یا ناشکری (27:38-40)۔"
+            },
+            "refs": [
+              "27:35-40"
+            ]
+          },
+          {
+            "title": {
+              "en": "The glass floor",
+              "ur": "شیشے کا فرش"
+            },
+            "text": {
+              "en": "When she entered the palace she thought the glass floor was water and uncovered her legs; he told her it was polished glass. She said: my Lord, I have wronged myself, and I submit with Sulayman to Allah, Lord of the worlds (27:44).",
+              "ur": "محل میں داخل ہوتے ہوئے اس نے شیشے کے فرش کو پانی سمجھ کر پنڈلیاں کھول دیں؛ انہوں نے بتایا کہ یہ شیشے کا صاف محل ہے۔ اس نے کہا: اے میرے رب، میں نے اپنے اوپر ظلم کیا، اور سلیمان کے ساتھ اللہ، رب العالمین کے آگے سر جھکاتی ہوں (27:44)۔"
+            },
+            "refs": [
+              "27:44"
+            ]
+          },
+          {
+            "title": {
+              "en": "Wind, jinn and the end",
+              "ur": "ہوا، جن اور انجام"
+            },
+            "text": {
+              "en": "Allah gave him the wind, a spring of molten copper and jinn who built for him as he wished (34:12-13, 38:36-38). He died leaning on his staff; the jinn kept working until a creature of the earth ate the staff and he fell, showing them that they did not know the unseen (34:14).",
+              "ur": "اللہ نے انہیں ہوا، پگھلے تانبے کا چشمہ اور وہ جن دیے جو ان کی مرضی سے تعمیر کرتے تھے (34:12-13، 38:36-38)۔ وہ لاٹھی پر ٹیک لگائے فوت ہوئے؛ جن کام کرتے رہے یہاں تک کہ زمین کے کیڑے نے لاٹھی کھا لی اور وہ گر پڑے، تب جنوں پر ظاہر ہوا کہ وہ غیب نہیں جانتے (34:14)۔"
+            },
+            "refs": [
+              "34:12-14",
+              "38:36-38"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Did Solomon build a temple? Britannica describes the biblical King Solomon as the builder of the first Temple in Jerusalem, and WikiShia says the Temple was built by his order. One Muslim source, IslamReligion.com, rejects the idea that he built a temple on the site of Masjid al-Aqsa.",
+              "ur": "کیا سلیمانؑ نے ہیکل بنایا؟ برٹانیکا بائبل کے بادشاہ سلیمان کو یروشلم کے پہلے ہیکل کا معمار بتاتا ہے، اور وکی شیعہ کہتا ہے کہ ہیکل ان کے حکم سے بنا۔ ایک مسلم ماخذ IslamReligion.com اس بات کو رد کرتا ہے کہ انہوں نے مسجد اقصیٰ کی جگہ ہیکل بنایا۔"
+            },
+            "source": {
+              "title": "The Ancient Kingdom of Israel part 6, IslamReligion.com",
+              "url": "https://tel.islamreligion.com/en/articles/2501"
+            }
+          },
+          {
+            "text": {
+              "en": "Idolatry: the biblical account says Solomon's foreign wives introduced idolatry and this led to divine punishment; in Islam Solomon never took part in idolatry, and the Quran says it was the devils who disbelieved, not Solomon (2:102).",
+              "ur": "بت پرستی: بائبل کے مطابق سلیمان کی غیر ملکی بیویوں نے بت پرستی داخل کی اور اس پر عذاب آیا؛ اسلام میں سلیمانؑ نے کبھی بت پرستی میں حصہ نہیں لیا، اور قرآن کہتا ہے کہ کفر شیطانوں نے کیا نہ کہ سلیمانؑ نے (2:102)۔"
+            },
+            "source": {
+              "title": "Wikiwand: Solomon (biblical account)",
+              "url": "https://www.wikiwand.com/en/Solomon"
+            }
+          },
+          {
+            "text": {
+              "en": "Magic: the Quran rejects that Solomon was a magician (2:102).",
+              "ur": "جادو: قرآن اس سے انکار کرتا ہے کہ سلیمانؑ جادوگر تھے (2:102)۔"
+            },
+            "source": {
+              "title": "Wikipedia: Solomon in Islam",
+              "url": "https://en.wikipedia.org/wiki/Solomon_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "Age and reign: some classical scholars say he lived about 52 years and ruled 40, though no authentic Quranic or Prophetic text gives his age.",
+              "ur": "عمر اور حکومت: بعض قدیم علماء کہتے ہیں کہ وہ تقریباً 52 سال جیے اور 40 سال حکومت کی، مگر کسی صحیح قرآنی یا نبوی نص میں ان کی عمر نہیں۔"
+            },
+            "source": {
+              "title": "The Story of Prophet Solomon, Misr Connect",
+              "url": "https://misrconnect.com/en/news/religious-news/story-of-prophet-solomon-sulaiman"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "A prophet: Allah revealed to him as He did to the prophets before (4:163).",
+                "ur": "نبی: اللہ نے ان کی طرف وحی کی جیسے پہلے انبیاء کی طرف (4:163)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "4:163"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah gave him and Dawud knowledge; he inherited from Dawud (27:15-16).",
+                "ur": "اللہ نے انہیں اور داودؑ کو علم دیا؛ وہ داودؑ کے وارث ہوئے (27:15-16)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:15-16"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah called him an excellent servant who often turned back to Him (38:30).",
+                "ur": "اللہ نے انہیں بہترین بندہ کہا جو بہت رجوع کرنے والا تھا (38:30)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:30"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Called the queen of Saba and her people to submit to Allah, and she did (27:28-44).",
+                "ur": "سبا کی ملکہ اور اس کی قوم کو اللہ کی اطاعت کی دعوت دی، اور وہ ایمان لائی (27:28-44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:28-44"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah gave him jinn who made palaces, statues, large bowls and cauldrons for him (34:13).",
+                "ur": "اللہ نے انہیں جن دیے جو ان کے لیے محلات، مجسمے، بڑے لگن اور دیگیں بناتے تھے (34:13)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "34:13"
+              ]
+            },
+            {
+              "text": {
+                "en": "Judged with understanding, with Allah's help (21:79).",
+                "ur": "اللہ کی مدد سے سمجھ بوجھ سے فیصلہ کیا (21:79)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:79"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Taught the speech of birds, and the ant's words reached him (27:16, 27:18-19).",
+                "ur": "پرندوں کی بولی سکھائی گئی اور چیونٹی کی بات انہیں سمجھ آئی (27:16، 27:18-19)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:16",
+                "27:18-19"
+              ]
+            },
+            {
+              "text": {
+                "en": "The wind was subject to him, and a spring of molten copper flowed for him (21:81, 34:12).",
+                "ur": "ہوا ان کے تابع تھی اور ان کے لیے پگھلے تانبے کا چشمہ بہایا گیا (21:81، 34:12)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:81",
+                "34:12"
+              ]
+            },
+            {
+              "text": {
+                "en": "Jinn worked for him by Allah's leave, and the rebels among the devils were bound in shackles (34:12, 38:37-38).",
+                "ur": "جن اللہ کے حکم سے ان کے لیے کام کرتے تھے اور سرکش شیطان زنجیروں میں جکڑے تھے (34:12، 38:37-38)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "34:12",
+                "38:37-38"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "In gratitude: my Lord, enable me to thank You for Your favour on me and on my parents, and to do righteousness that pleases You, and admit me by Your mercy among Your righteous servants (27:19).",
+                "ur": "شکر میں: اے میرے رب، مجھے توفیق دے کہ تیری نعمت کا شکر کروں جو تو نے مجھ پر اور میرے والدین پر کی، اور ایسا نیک عمل کروں جس سے تو راضی ہو، اور اپنی رحمت سے مجھے اپنے نیک بندوں میں داخل کر (27:19)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:19"
+              ],
+              "kind": "gratitude",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "At the sight of the throne: this is from the favour of my Lord, to test whether I am grateful or ungrateful (27:40).",
+                "ur": "تخت کو دیکھ کر: یہ میرے رب کا فضل ہے کہ مجھے آزمائے آیا میں شکر کرتا ہوں یا ناشکری (27:40)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:40"
+              ],
+              "kind": "gratitude"
+            },
+            {
+              "text": {
+                "en": "My Lord, forgive me and grant me a kingdom that will not belong to anyone after me; indeed You are the Bestower (38:35).",
+                "ur": "اے میرے رب، مجھے بخش دے اور مجھے ایسی بادشاہی عطا کر جو میرے بعد کسی کے لائق نہ ہو؛ بے شک تو بڑا عطا کرنے والا ہے (38:35)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:35"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ recalled this dua of his brother Sulayman when a jinn tried to disturb his prayer.",
+                "ur": "نبی ﷺ نے اپنے بھائی سلیمانؑ کی یہ دعا یاد کی جب ایک جن نے ان کی نماز میں خلل ڈالنے کی کوشش کی۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3423 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3423"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              },
+              "kind": "forgiveness"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Do not exalt yourselves against me; come to me in submission (27:31).",
+                "ur": "میرے سامنے سرکشی نہ کرو، فرماں بردار ہو کر آؤ (27:31)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:31"
+              ]
+            },
+            {
+              "text": {
+                "en": "What Allah gave me is better than what He gave you (27:36).",
+                "ur": "جو اللہ نے مجھے دیا وہ اس سے بہتر ہے جو اس نے تمہیں دیا (27:36)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:36"
+              ]
+            },
+            {
+              "text": {
+                "en": "Favours are a test of gratitude (27:40).",
+                "ur": "نعمتیں شکر کی آزمائش ہیں (27:40)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:40"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ narrated that Sulayman resolved to have children who would fight in Allah's cause but did not say 'if Allah wills'; he said that had he said it, it would have been fulfilled. Numbers of wives vary between narrations.",
+                "ur": "نبی ﷺ نے بیان کیا کہ سلیمانؑ نے ارادہ کیا کہ ان کی اولاد اللہ کی راہ میں لڑے مگر 'ان شاء اللہ' نہ کہا؛ فرمایا کہ اگر کہتے تو پورا ہو جاتا۔ بیویوں کی تعداد روایات میں مختلف ہے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3424 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3424"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "He warned Saba of forces they could not meet, but the matter ended in the queen's submission (27:37, 27:44).",
+                "ur": "انہوں نے سبا کو ایسے لشکروں سے خبردار کیا جن کا وہ مقابلہ نہ کر سکتے، مگر معاملہ ملکہ کے اسلام لانے پر ختم ہوا (27:37، 27:44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:37",
+                "27:44"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Quran says the devils taught people magic and falsely claimed it came from his kingdom, though he never disbelieved (2:102).",
+                "ur": "قرآن کہتا ہے کہ شیطانوں نے لوگوں کو جادو سکھایا اور اسے سلیمان کی سلطنت کی طرف منسوب کیا جبکہ انہوں نے کبھی کفر نہ کیا (2:102)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:102"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "Armies of jinn, men and birds (27:17).",
+                "ur": "جنوں، انسانوں اور پرندوں کے لشکر (27:17)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:17"
+              ]
+            },
+            {
+              "text": {
+                "en": "One who had knowledge of the Book (27:40).",
+                "ur": "وہ شخص جس کے پاس کتاب کا علم تھا (27:40)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:40"
+              ]
+            },
+            {
+              "text": {
+                "en": "The queen of Saba, who submitted to Allah with him (27:44); later Muslim sources name her Bilqis.",
+                "ur": "سبا کی ملکہ، جو ان کے ساتھ اللہ کے آگے مطیع ہوئی (27:44)؛ بعد کے مسلم ماخذ اس کا نام بلقیس بتاتے ہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:44"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Son of Dawud, whom he inherited (27:16).",
+                "ur": "داودؑ کے بیٹے، جن کے وارث ہوئے (27:16)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:16"
+              ]
+            },
+            {
+              "text": {
+                "en": "Islamic tradition calls him Sulayman the Wise.",
+                "ur": "اسلامی روایت میں انہیں سلیمان الحکیم کہا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Solomon in Islam",
+                "url": "https://www.wikiwand.com/en/Solomon_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "Some say his burial place is the Haram al-Sharif, Jerusalem; the sources we used give no firm evidence.",
+                "ur": "بعض کہتے ہیں کہ ان کا مدفن حرمِ شریف، یروشلم ہے؛ ہمارے استعمال کردہ ماخذ کوئی پختہ دلیل نہیں دیتے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Solomon in Islam",
+                "url": "https://en.wikipedia.org/wiki/Solomon_in_Islam"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "He died leaning on his staff; the jinn kept working until a creature of the earth ate the staff and he fell (34:14).",
+                "ur": "وہ اپنی لاٹھی پر ٹیک لگائے فوت ہوئے؛ جن کام کرتے رہے یہاں تک کہ زمین کے کیڑے نے لاٹھی کھا لی اور وہ گر پڑے (34:14)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "34:14"
+              ]
+            },
+            {
+              "text": {
+                "en": "Some classical scholars say he lived about 52 years and ruled 40; no authentic text gives his age.",
+                "ur": "بعض قدیم علماء کے مطابق وہ تقریباً 52 سال جیے اور 40 سال حکومت کی؛ کسی صحیح نص میں عمر مذکور نہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Prophet Solomon, Misr Connect",
+                "url": "https://misrconnect.com/en/news/religious-news/story-of-prophet-solomon-sulaiman"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "His kingdom was a special gift, and his death showed that the unseen belongs to Allah alone (38:35, 34:14).",
+                "ur": "ان کی بادشاہی ایک خاص عطا تھی اور ان کی وفات نے دکھایا کہ غیب صرف اللہ کے پاس ہے (38:35، 34:14)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:35",
+                "34:14"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ seized a rebellious jinn during prayer, then let him go out of respect for Sulayman's dua for a kingdom no one else would have.",
+                "ur": "نبی ﷺ نے نماز میں ایک سرکش جن کو پکڑ لیا، پھر سلیمانؑ کی دعا کا احترام کرتے ہوئے اسے چھوڑ دیا کہ ایسی بادشاہی کسی اور کو نہ ملے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 461 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:461"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "ilyas",
@@ -5886,7 +7449,451 @@
         "en": "Delivered from distress after he called upon his Lord (21:87-88). His people are mentioned in 10:98, the surah that carries his name. Named among those Allah preferred over the worlds (6:86).",
         "ur": "اپنے رب کو پکارنے پر انہیں غم سے نجات ملی (21:87-88)۔ ان کی قوم کا ذکر 10:98 میں ہے، جس سورت کا نام ان کے نام پر ہے۔ ان کا نام ان میں ہے جنہیں اللہ نے جہانوں پر فضیلت دی (6:86)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Jonah in Islam",
+            "url": "https://www.wikipedia.org/wiki/Yunus"
+          },
+          {
+            "title": "Wikiwand: Yunus",
+            "url": "https://wikiwand.com/en/Yunus"
+          },
+          {
+            "title": "WikiShia: Yunus",
+            "url": "https://en.wikishia.net/view/Jonah"
+          }
+        ],
+        "surahs": [
+          4,
+          6,
+          10,
+          21,
+          37,
+          68
+        ],
+        "place": {
+          "text": {
+            "en": "A city with a hundred thousand people or more; tradition names it Nineveh near Mosul.",
+            "ur": "ایک لاکھ یا اس سے زیادہ آبادی کا شہر؛ روایت اسے موصل کے قریب نینوا بتاتی ہے۔"
+          },
+          "refs": [
+            "37:147"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Sent to a great city",
+              "ur": "ایک بڑے شہر کی طرف"
+            },
+            "text": {
+              "en": "Yunus was among the messengers (37:139). Allah sent him to a hundred thousand or more people (37:147).",
+              "ur": "یونسؑ رسولوں میں سے تھے (37:139)۔ انہیں ایک لاکھ یا اس سے زیادہ لوگوں کی طرف بھیجا گیا (37:147)۔"
+            },
+            "refs": [
+              "37:139",
+              "37:147"
+            ]
+          },
+          {
+            "title": {
+              "en": "He leaves in anger",
+              "ur": "غصے میں نکلنا"
+            },
+            "text": {
+              "en": "He went off in anger, thinking Allah would not decree against him (21:87). He fled like one escaping to the laden ship (37:140).",
+              "ur": "وہ غصے میں چلے گئے اور سمجھا کہ ہم ان پر تنگی نہ کریں گے (21:87)۔ وہ بھرے ہوئے جہاز کی طرف بھاگ نکلے (37:140)۔"
+            },
+            "refs": [
+              "21:87",
+              "37:139-140"
+            ]
+          },
+          {
+            "title": {
+              "en": "The lots and the fish",
+              "ur": "قرعہ اور مچھلی"
+            },
+            "text": {
+              "en": "Lots were drawn and he was among those who lost (37:141). The fish swallowed him while he was blameworthy (37:142).",
+              "ur": "قرعہ ڈالا گیا اور وہ ہار جانے والوں میں تھے (37:141)۔ مچھلی نے انہیں نگل لیا جبکہ وہ ملامت کے قابل تھے (37:142)۔"
+            },
+            "refs": [
+              "37:141-142"
+            ]
+          },
+          {
+            "title": {
+              "en": "The cry in the darkness",
+              "ur": "اندھیروں میں پکار"
+            },
+            "text": {
+              "en": "He called out in the darknesses: there is no god but You, exalted are You, I have been of the wrongdoers (21:87). Allah answered him and saved him from the distress, as He saves the believers (21:88).",
+              "ur": "انہوں نے اندھیروں میں پکارا: تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ظالموں میں سے تھا (21:87)۔ اللہ نے ان کی دعا قبول کی اور غم سے نجات دی، اور یوں ہم مومنوں کو نجات دیتے ہیں (21:88)۔"
+            },
+            "refs": [
+              "21:87-88",
+              "37:143-144"
+            ]
+          },
+          {
+            "title": {
+              "en": "The shore and the gourd",
+              "ur": "کنارہ اور بیل"
+            },
+            "text": {
+              "en": "He was cast on the bare shore while ill, and a gourd plant was made to grow over him (37:145-146). Had he not been among those who glorify Allah, he would have stayed in the fish until the Day of Resurrection (37:143-144).",
+              "ur": "انہیں بیماری کی حالت میں کھلے کنارے پر ڈال دیا گیا اور ان پر بیل اگا دی گئی (37:145-146)۔ اگر وہ تسبیح کرنے والوں میں نہ ہوتے تو قیامت تک اس کے پیٹ میں رہتے (37:143-144)۔"
+            },
+            "refs": [
+              "37:143-146",
+              "68:49"
+            ]
+          },
+          {
+            "title": {
+              "en": "His people believe",
+              "ur": "قوم کا ایمان"
+            },
+            "text": {
+              "en": "His people believed and Allah removed from them the punishment of disgrace in this life and let them enjoy for a time (10:98, 37:148). No other town's faith benefited it like theirs (10:98).",
+              "ur": "ان کی قوم ایمان لائی تو اللہ نے ان سے دنیا میں رسوائی کا عذاب ہٹا دیا اور کچھ مدت فائدہ اٹھانے دیا (10:98، 37:148)۔ کسی اور بستی کو ایمان نے ایسا فائدہ نہ دیا (10:98)۔"
+            },
+            "refs": [
+              "10:98",
+              "37:147-148"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "How long was he in the fish? The Bible says three days and three nights (Jonah 1:17); the Quran gives no duration.",
+              "ur": "مچھلی کے پیٹ میں کتنا وقت؟ بائبل تین دن اور تین رات کہتی ہے (یونس 1:17)؛ قرآن مدت نہیں بتاتا۔"
+            },
+            "source": {
+              "title": "Christianity Today: Jonah in the Bible and the Quran",
+              "url": "https://www.christianitytoday.com/ct/2022/december/jonah-islam-bible-quran-interfaith-prophet.html"
+            }
+          },
+          {
+            "text": {
+              "en": "Some Muslim accounts fill the gap: WikiShia reports that the fish released him after 40 days. This is not in the Quran.",
+              "ur": "بعض مسلم بیانات یہ خلا پُر کرتے ہیں: وکی شیعہ کے مطابق مچھلی نے 40 دن بعد انہیں چھوڑا۔ یہ قرآن میں نہیں۔"
+            },
+            "source": {
+              "title": "WikiShia: Yunus",
+              "url": "https://en.wikishia.net/view/Prophet_Y%C5%ABnus"
+            }
+          },
+          {
+            "text": {
+              "en": "The Quran does not name the city and gives only a population of 100,000 or more; the Bible names Nineveh, the Assyrian capital.",
+              "ur": "قرآن شہر کا نام نہیں لیتا اور صرف ایک لاکھ یا زیادہ آبادی بتاتا ہے؛ بائبل نینوا کا نام لیتی ہے جو آشوری دارالحکومت تھا۔"
+            },
+            "source": {
+              "title": "Christianity Today: Jonah in the Bible and the Quran",
+              "url": "https://www.christianitytoday.com/ct/2022/december/jonah-islam-bible-quran-interfaith-prophet.html"
+            }
+          },
+          {
+            "text": {
+              "en": "The Quran compares him to a fugitive slave who fled (37:140) and stresses the darkness; the Bible does not.",
+              "ur": "قرآن انہیں بھاگے ہوئے غلام سے تشبیہ دیتا ہے (37:140) اور اندھیرے پر زور دیتا ہے؛ بائبل ایسا نہیں کرتی۔"
+            },
+            "source": {
+              "title": "Christianity Today: Jonah in the Bible and the Quran",
+              "url": "https://www.christianitytoday.com/ct/2022/december/jonah-islam-bible-quran-interfaith-prophet.html"
+            }
+          },
+          {
+            "text": {
+              "en": "Burial: some say Nineveh near Mosul, others near al-Khalil (Hebron), Palestine.",
+              "ur": "مدفن: بعض نینوا (موصل کے قریب) بتاتے ہیں، دوسرے فلسطین میں الخلیل (ہیبرون) کے قریب۔"
+            },
+            "source": {
+              "title": "WikiShia: Yunus",
+              "url": "https://en.wikishia.net/view/Prophet_Y%C5%ABnus"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Among the messengers (37:139, 4:163).",
+                "ur": "رسولوں میں سے (37:139، 4:163)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:139",
+                "4:163"
+              ]
+            },
+            {
+              "text": {
+                "en": "Sent to a hundred thousand or more people (37:147).",
+                "ur": "ایک لاکھ یا اس سے زیادہ لوگوں کی طرف بھیجے گئے (37:147)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:147"
+              ]
+            },
+            {
+              "text": {
+                "en": "Preferred over the worlds (6:86) and chosen and made righteous (68:50).",
+                "ur": "تمام جہانوں پر فضیلت دی گئی (6:86) اور چن کر نیک بنایا گیا (68:50)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:86",
+                "68:50"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "His people believed and were spared the punishment (10:98, 37:148).",
+                "ur": "ان کی قوم ایمان لائی اور عذاب سے بچا لی گئی (10:98، 37:148)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "10:98",
+                "37:148"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Kept alive in the belly of the fish and cast out, with a gourd plant to shade him (37:142-146).",
+                "ur": "مچھلی کے پیٹ میں زندہ رکھے گئے اور باہر ڈالے گئے، سائے کے لیے بیل اگائی گئی (37:142-146)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:142-146"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "There is no god but You, exalted are You; indeed I have been of the wrongdoers (21:87).",
+                "ur": "تیرے سوا کوئی معبود نہیں، تو پاک ہے؛ بے شک میں ظالموں میں سے ہو گیا (21:87)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:87"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said: the dua of Dhun-Nun in the belly of the fish was 'La ilaha illa anta subhanaka inni kuntu minaz-zalimin'; no Muslim prays with it for anything but Allah answers.",
+                "ur": "نبی ﷺ نے فرمایا: ذوالنون کی مچھلی کے پیٹ میں دعا 'لا الہ الا انت سبحانک انی کنت من الظالمین' تھی؛ کوئی مسلمان اس سے کسی بھی چیز کی دعا کرے تو اللہ قبول فرماتا ہے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Jami at-Tirmidhi 3505 (sunnah.com)",
+                "url": "https://sunnah.com/tirmidhi:3505"
+              },
+              "grade": {
+                "en": "Sahih (Darussalam, al-Albani)",
+                "ur": "صحیح (دارالسلام، البانی)"
+              },
+              "kind": "forgiveness"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Glorify Allah: had he not been among those who glorify, he would have stayed in the fish (37:143-144).",
+                "ur": "اللہ کی تسبیح کرو: اگر وہ تسبیح کرنے والوں میں نہ ہوتے تو مچھلی کے پیٹ میں رہتے (37:143-144)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:143-144"
+              ]
+            },
+            {
+              "text": {
+                "en": "Turn to Allah in distress and admit fault; Allah saves the believers (21:87-88).",
+                "ur": "مشکل میں اللہ کی طرف رجوع کرو اور خطا مانو؛ اللہ مومنوں کو نجات دیتا ہے (21:87-88)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:87-88"
+              ]
+            },
+            {
+              "text": {
+                "en": "Be patient for your Lord's decision and do not be like the companion of the fish (68:48).",
+                "ur": "اپنے رب کے فیصلے پر صبر کرو اور مچھلی والے کی طرح نہ ہو (68:48)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "68:48"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. He left his people in anger (21:87) and was cast into the sea at lots (37:141).",
+                "ur": "کوئی جنگ نہیں۔ وہ غصے میں اپنی قوم کو چھوڑ گئے (21:87) اور قرعے پر سمندر میں ڈالے گئے (37:141)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:87",
+                "37:141"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His people, who believed and were spared (10:98).",
+                "ur": "ان کی قوم، جو ایمان لائی اور بچا لی گئی (10:98)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "10:98"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition says he was from the tribe of Benjamin.",
+                "ur": "روایت کے مطابق وہ بن یامین کے قبیلے سے تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Yunus",
+                "url": "https://wikiwand.com/en/Yunus"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Muslim tradition says he was Yunus ibn Matta; the Bible's Jonah is the son of Amittai.",
+                "ur": "مسلم روایت میں وہ یونس بن متی ہیں؛ بائبل کے یونس امتّی کے بیٹے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Jonah in Islam",
+                "url": "https://www.wikipedia.org/wiki/Yunus"
+              }
+            },
+            {
+              "text": {
+                "en": "The Book of Jonah has him flee from God's command to go to Nineveh, be swallowed by a great fish, and then warn Nineveh, which repents.",
+                "ur": "کتابِ یونس کے مطابق وہ نینوا جانے کے حکم سے بھاگے، بڑی مچھلی نے نگل لیا، پھر انہوں نے نینوا کو خبردار کیا اور وہ توبہ کر گئے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Jonah",
+                "url": "https://en.wikipedia.org/wiki/Jonah"
+              }
+            },
+            {
+              "text": {
+                "en": "He is also called Dhu al-Nun, 'the one of the fish'.",
+                "ur": "انہیں ذوالنون، یعنی مچھلی والا بھی کہا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Yunus",
+                "url": "https://wikiwand.com/en/Yunus"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:148"
+              ]
+            },
+            {
+              "text": {
+                "en": "Reports place his burial at Nineveh near Mosul or near al-Khalil; the shrine at Mosul was destroyed in 2014. The sources we used give no age.",
+                "ur": "روایات ان کا مدفن موصل کے قریب نینوا یا الخلیل کے قریب بتاتی ہیں؛ موصل کا مزار 2014 میں تباہ کر دیا گیا۔ ہمارے ماخذ عمر نہیں بتاتے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Jonah in Islam",
+                "url": "https://www.wikipedia.org/wiki/Yunus"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Surah 10 is named after him, as the town that believed and was spared.",
+                "ur": "سورت 10 ان کے نام پر ہے، اس بستی کے حوالے سے جو ایمان لائی اور بچا لی گئی۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "10:98"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said none should say that he is better than Yunus ibn Matta.",
+                "ur": "نبی ﷺ نے فرمایا کہ کوئی یہ نہ کہے کہ میں یونس بن متی سے بہتر ہوں۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3416 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3416"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "In another narration of the same teaching: nobody has the right to claim to be better than Yunus ibn Matta.",
+                "ur": "اسی تعلیم کی ایک اور روایت: کسی کو یہ حق نہیں کہ یونس بن متی سے بہتر ہونے کا دعویٰ کرے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 4804 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:4804"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Tradition has the Prophet ﷺ telling the Christian Addas that Yunus was a prophet of God and that he too was.",
+                "ur": "روایت میں ہے کہ نبی ﷺ نے عیسائی عداس سے فرمایا کہ یونسؑ اللہ کے نبی تھے اور میں بھی نبی ہوں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Yunus",
+                "url": "https://wikiwand.com/en/Yunus"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "zakariyya",
