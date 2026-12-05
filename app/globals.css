@@ -113,3 +113,16 @@ a.chip{text-decoration:none}
 .vtr{margin:6px 0 10px;color:var(--ink)}
 .verse figcaption a{font-size:13px;color:var(--mute)}
 .note{color:var(--mute);font-size:13px}
+.story{list-style:none;counter-reset:s;margin:14px 0 0;padding:0;display:grid;gap:14px;border-inline-start:2px solid var(--line);padding-inline-start:20px}
+.story li{position:relative;counter-increment:s}
+.story li::before{content:counter(s);position:absolute;inset-inline-start:-34px;top:0;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;display:grid;place-items:center}
+.story h3{font-size:18px;margin:0 0 4px;color:var(--green)}
+.story p{margin:0 0 6px}
+.story details{margin-top:8px}
+.story summary{cursor:pointer;color:var(--mute);font-size:14px}
+.chips.inline{display:inline-flex;flex-wrap:wrap;gap:6px;margin-inline-start:4px;vertical-align:middle}
+.place{margin:10px 0 0;color:var(--mute)}
+.differ{border-color:var(--gold)!important;border-style:dashed!important}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:15px}
+.pn a{color:var(--green);font-weight:600;text-decoration:none}
+.basisline a{color:var(--mute)}

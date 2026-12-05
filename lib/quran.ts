@@ -1,6 +1,6 @@
 import "server-only";
 
-export type Verse = { key: string; ar: string; tr?: string };
+export type Verse = { key: string; ar: string; tr?: string; tn?: string };
 
 const ENV = process.env.QF_ENV === "production" ? "production" : "prelive";
 const TOKEN_URL =
@@ -55,7 +55,7 @@ const stripTags = (t: string) => t.replace(/<sup[^>]*>.*?<\/sup>/g, "").replace(
 
 async function getVerse(key: string, token: string): Promise<Verse | null> {
   const tid = process.env.QF_TRANSLATION_ID;
-  const url = `${API}/verses/by_key/${key}?fields=text_uthmani${tid ? `&translations=${tid}` : ""}`;
+  const url = `${API}/verses/by_key/${key}?fields=text_uthmani${tid ? `&translations=${tid}&translation_fields=resource_name` : ""}`;
   try {
     const res = await fetch(url, {
       headers: { "x-auth-token": token, "x-client-id": process.env.QF_CLIENT_ID! },
@@ -63,11 +63,11 @@ async function getVerse(key: string, token: string): Promise<Verse | null> {
     });
     if (!res.ok) return null;
     const { verse } = (await res.json()) as {
-      verse?: { text_uthmani?: string; translations?: { text: string }[] };
+      verse?: { text_uthmani?: string; translations?: { text: string; resource_name?: string }[] };
     };
     if (!verse?.text_uthmani) return null;
     const tr = verse.translations?.[0]?.text;
-    return { key, ar: verse.text_uthmani, tr: tr ? stripTags(tr) : undefined };
+    return { key, ar: verse.text_uthmani, tr: tr ? stripTags(tr) : undefined, tn: verse.translations?.[0]?.resource_name };
   } catch {
     return null;
   }

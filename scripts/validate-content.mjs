@@ -30,6 +30,34 @@ for (const p of data.prophets) {
   checkText(p.summary, `${w} summary`);
   if (!Array.isArray(p.refs) || p.refs.length === 0) fail(`${w}: needs at least one Quran reference`);
   (p.refs || []).forEach((r) => checkRef(r, w));
+  if (p.rich) {
+    const r = p.rich;
+    if (!Array.isArray(r.basis) || r.basis.length === 0) fail(`${w}: rich content needs basis sources`);
+    (r.basis || []).forEach((b) => checkSource(b, `${w} basis`));
+    if (!Array.isArray(r.story) || r.story.length === 0) fail(`${w}: rich content needs a story`);
+    for (const [i, st] of (r.story || []).entries()) {
+      checkText(st.title, `${w} story ${i} title`);
+      checkText(st.text, `${w} story ${i}`);
+      if (!st.refs?.length) fail(`${w} story ${i}: needs Quran references`);
+      (st.refs || []).forEach((x) => checkRef(x, `${w} story ${i}`));
+    }
+    for (const l of r.lessons || []) {
+      checkText(l.text, `${w} lesson`);
+      if (!l.refs?.length) fail(`${w} lesson: needs Quran references`);
+      (l.refs || []).forEach((x) => checkRef(x, `${w} lesson`));
+      checkSource(l.source, `${w} lesson`);
+    }
+    for (const df of r.differences || []) {
+      checkText(df.text, `${w} difference`);
+      checkSource(df.source, `${w} difference`);
+    }
+    for (const n of r.surahs || []) if (!Number.isInteger(n) || n < 1 || n > 114) fail(`${w}: bad surah ${n}`);
+    if (r.place) {
+      checkText(r.place.text, `${w} place`);
+      (r.place.refs || []).forEach((x) => checkRef(x, `${w} place`));
+      if (!r.place.refs?.length) fail(`${w} place: needs Quran references`);
+    }
+  }
   for (const n of p.notes || []) {
     checkText(n.text, `${w} note`);
     checkSource(n.source, `${w} note`);
