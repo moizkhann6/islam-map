@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
+import { useState } from "react";
 import { useLang } from "./LangProvider";
-import { prophetById, prophetData, quranUrl, neighbours, U } from "@/lib/prophets";
+import { prophetById, prophetData, quranUrl, neighbours, U, SECTIONS, type Item } from "@/lib/prophets";
 
 type V = { key: string; ar: string; tr?: string; tn?: string };
 type Verses = Record<string, V[]>;
@@ -40,6 +41,30 @@ function RefChips({ refs, title }: { refs: string[]; title: string }) {
   );
 }
 
+function ProfileItem({ it, verses, L, open }: { it: Item; verses: Verses; L: "en" | "ur"; open: boolean }) {
+  const u = U[L];
+  return (
+    <li className={"pitem " + it.basis}>
+      <div className="pbadges">
+        <span className={"basis " + (it.basis === "quran" ? "quran" : "tradition")}>{u["b_" + it.basis]}</span>
+        {it.kind && <span className="basis kind">{u["k_" + it.kind]}</span>}
+        {it.grade && <span className="basis grade">{u.grade}: {it.grade[L]}</span>}
+      </div>
+      <p>{it.text[L]}</p>
+      {it.refs && <RefChips refs={it.refs} title={u.readVerse} />}
+      {it.source && (
+        <a className="src" href={it.source.url} target="_blank" rel="noopener noreferrer">{u.source}: {it.source.title}</a>
+      )}
+      {it.refs && it.refs.some((r) => verses[r]) && (
+        <details open={open}>
+          <summary>{u.openVerses}</summary>
+          <VerseBlock refs={it.refs} verses={verses} label={u.readVerse} />
+        </details>
+      )}
+    </li>
+  );
+}
+
 export default function ProphetDetail({ id, verses = {} }: { id: string; verses?: Verses }) {
   const { L } = useLang();
   const u = U[L];
@@ -47,6 +72,7 @@ export default function ProphetDetail({ id, verses = {} }: { id: string; verses?
   const rels = prophetData.relations.filter((r) => r.from === id || r.to === id);
   const rich = p.rich;
   const { prev, next } = neighbours(id);
+  const [mode, setMode] = useState<"timeline" | "paragraphs">("timeline");
   const translator = Object.values(verses).flat().find((v) => v.tn)?.tn;
 
   return (
@@ -59,28 +85,72 @@ export default function ProphetDetail({ id, verses = {} }: { id: string; verses?
       <p className="summary">{p.summary[L]}</p>
 
       {rich?.place && (
-        <p className="place"><strong>{u.place}:</strong> {rich.place.text[L]} <RefChips refs={rich.place.refs} title={u.readVerse} /></p>
+        <p className="place"><strong>{u.place}:</strong> {rich.place.text[L]} <RefChips refs={rich.place.refs} title={u.readVerse} />{" "}<Link className="openlink" href={`/prophets#map:${id}`}>{L === "en" ? "See where and when on the map" : "نقشے پر کہاں اور کب دیکھیں"}</Link></p>
       )}
 
       {rich ? (
         <>
-          <h2 className="h2s">{u.story}</h2>
+          <div className="storyhead">
+            <h2 className="h2s">{u.story}</h2>
+            <div className="lang modes" role="group" aria-label="Reading mode">
+              <button aria-pressed={mode === "timeline"} onClick={() => setMode("timeline")}>{u.modeTimeline}</button>
+              <button aria-pressed={mode === "paragraphs"} onClick={() => setMode("paragraphs")}>{u.modeParagraphs}</button>
+            </div>
+          </div>
           <p className="note">{u.storyNote}</p>
-          <ol className="story">
-            {rich.story.map((st, i) => (
-              <li key={i}>
-                <h3>{st.title[L]}</h3>
-                <p>{st.text[L]}</p>
-                <RefChips refs={st.refs} title={u.readVerse} />
-                {st.refs.some((r) => verses[r]) && (
-                  <details>
-                    <summary>{u.openVerses}</summary>
-                    <VerseBlock refs={st.refs} verses={verses} label={u.readVerse} />
-                  </details>
-                )}
-              </li>
-            ))}
-          </ol>
+          {mode === "timeline" ? (
+            <ol className="story">
+              {rich.story.map((st, i) => (
+                <li key={i}>
+                  <h3>{st.title[L]}</h3>
+                  <p>{st.text[L]}</p>
+                  <RefChips refs={st.refs} title={u.readVerse} />
+                  {st.refs.some((r) => verses[r]) && (
+                    <details>
+                      <summary>{u.openVerses}</summary>
+                      <VerseBlock refs={st.refs} verses={verses} label={u.readVerse} />
+                    </details>
+                  )}
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <div className="prose">
+              {rich.story.map((st, i) => (
+                <p key={i}>{st.text[L]}</p>
+              ))}
+              <details>
+                <summary>{u.openVerses}</summary>
+                <VerseBlock refs={[...new Set(rich.story.flatMap((x) => x.refs))]} verses={verses} label={u.readVerse} />
+              </details>
+            </div>
+          )}
+
+          {rich.profile && (
+            <>
+              <h2 className="h2s bigh">{u.profileTitle}</h2>
+              <p className="note">{u.profileNote}</p>
+              <nav className="chips secnav" aria-label="Sections">
+                {SECTIONS.map((k) => (
+                  <a key={k} className="chip" href={`#sec-${k}`}>{u["sec_" + k]}</a>
+                ))}
+              </nav>
+              {SECTIONS.map((k) => (
+                <section key={k} id={`sec-${k}`} className="psec">
+                  <h3 className="h3s">{u["sec_" + k]}</h3>
+                  {rich.profile![k].length === 0 ? (
+                    <p className="note">{u.notStated}</p>
+                  ) : (
+                    <ul className="plist">
+                      {rich.profile![k].map((it, i) => (
+                        <ProfileItem key={i} it={it} verses={verses} L={L} open={k === "duas"} />
+                      ))}
+                    </ul>
+                  )}
+                </section>
+              ))}
+            </>
+          )}
 
           {rich.lessons.length > 0 && (
             <>

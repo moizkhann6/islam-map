@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useLang } from "./LangProvider";
 import { prophetData, prophetById, U } from "@/lib/prophets";
 
-export default function ProphetsTree() {
+export default function ProphetsTree({ map }: { map?: React.ReactNode }) {
   const { L } = useLang();
   const u = U[L];
   const { groups, relations } = prophetData;
@@ -13,6 +13,8 @@ export default function ProphetsTree() {
       <h1 className="ph1">{u.title}</h1>
       <p className="lead">{u.intro}</p>
       <span className="badge">{u.draft}</span>
+
+      {map}
 
       {groups.map((g) => (
         <section className="pgroup" key={g.id}>

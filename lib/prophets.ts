@@ -3,7 +3,19 @@ import type { Lang } from "@/lib/data";
 
 type Bi = { en: string; ur: string };
 export type Source = { title: string; url: string };
+export type Item = {
+  text: Bi;
+  basis: "quran" | "hadith" | "scripture" | "tradition";
+  refs?: string[];
+  source?: Source;
+  grade?: Bi;
+  kind?: "hardship" | "gratitude" | "forgiveness" | "guidance";
+};
+export const SECTIONS = ["sent","accomplished","abilities","duas","teachings","conflicts","companions","life","death","significance"] as const;
+export type Section = (typeof SECTIONS)[number];
+
 export type Rich = {
+  profile?: Record<Section, Item[]>;
   basis: Source[];
   surahs?: number[];
   place?: { text: Bi; refs: string[] };
@@ -68,6 +80,30 @@ export const U: Record<Lang, Record<string, string>> = {
     prev: "Previous",
     next: "Next",
     translator: "Urdu translation",
+    modeTimeline: "Timeline",
+    modeParagraphs: "Paragraphs",
+    profileTitle: "His life, in full",
+    profileNote: "Everything here is labelled by where it comes from: the Quran, hadith (with grading), earlier scripture, or tradition.",
+    notStated: "The sources we used do not say.",
+    sec_sent: "Why he was sent",
+    sec_accomplished: "What he accomplished",
+    sec_abilities: "Abilities and gifts",
+    sec_duas: "His duas, in hardship and in ease",
+    sec_teachings: "What he taught",
+    sec_conflicts: "Conflicts and battles",
+    sec_companions: "Companions and family",
+    sec_life: "His life",
+    sec_death: "His death and resting place",
+    sec_significance: "His significance",
+    b_quran: "Quran",
+    b_hadith: "Hadith",
+    b_scripture: "Earlier scripture",
+    b_tradition: "Tradition",
+    grade: "Grading",
+    k_hardship: "In hardship",
+    k_gratitude: "In gratitude",
+    k_forgiveness: "Seeking forgiveness",
+    k_guidance: "Seeking guidance",
     verses: "The verses",
     verseCredit: "Arabic text and Urdu translation provided by Quran Foundation (Quran.com).",
     relations: "Family and connections",
@@ -107,6 +143,30 @@ export const U: Record<Lang, Record<string, string>> = {
     prev: "پچھلا",
     next: "اگلا",
     translator: "اردو ترجمہ",
+    modeTimeline: "ٹائم لائن",
+    modeParagraphs: "عبارت",
+    profileTitle: "ان کی پوری زندگی",
+    profileNote: "یہاں ہر بات پر لکھا ہے کہ وہ کہاں سے ہے: قرآن، حدیث (درجے کے ساتھ)، سابقہ آسمانی کتاب، یا روایت۔",
+    notStated: "ہمارے استعمال کردہ ماخذ اس بارے میں کچھ نہیں بتاتے۔",
+    sec_sent: "کیوں بھیجے گئے",
+    sec_accomplished: "کیا کارنامے انجام دیے",
+    sec_abilities: "صلاحیتیں اور عطائیں",
+    sec_duas: "ان کی دعائیں، سختی میں اور آسانی میں",
+    sec_teachings: "ان کی تعلیمات",
+    sec_conflicts: "جنگیں اور کشمکش",
+    sec_companions: "ساتھی اور خاندان",
+    sec_life: "ان کی زندگی",
+    sec_death: "وفات اور مدفن",
+    sec_significance: "ان کی اہمیت",
+    b_quran: "قرآن",
+    b_hadith: "حدیث",
+    b_scripture: "سابقہ آسمانی کتاب",
+    b_tradition: "روایت",
+    grade: "درجہ",
+    k_hardship: "سختی میں",
+    k_gratitude: "شکر میں",
+    k_forgiveness: "مغفرت کے لیے",
+    k_guidance: "رہنمائی کے لیے",
     verses: "آیات",
     verseCredit: "عربی متن اور ترجمہ Quran Foundation (Quran.com) کی طرف سے۔",
     relations: "خاندان اور تعلقات",
@@ -134,5 +194,6 @@ export function neighbours(id: string) {
 export function allRefs(p: Prophet): string[] {
   const set = new Set(p.refs);
   p.rich?.story.forEach((s) => s.refs.forEach((r) => set.add(r)));
+  if (p.rich?.profile) for (const sec of SECTIONS) p.rich.profile[sec].forEach((it) => it.refs?.forEach((r) => set.add(r)));
   return [...set];
 }
