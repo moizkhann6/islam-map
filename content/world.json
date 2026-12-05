@@ -1,0 +1,951 @@
+{
+ "snapshots": [
+  {
+   "id": "s1",
+   "era": "e1",
+   "year": {
+    "en": "c. 3400–3000 BCE",
+    "ur": "تقریباً 3400 سے 3000 قبل مسیح"
+   },
+   "title": {
+    "en": "The first writing",
+    "ur": "پہلی تحریر"
+   },
+   "intro": {
+    "en": "Writing is invented in this age, in Mesopotamia and Egypt. Everywhere else, people spoke languages that were never written down, so we know almost nothing about them. This is why no one can say how many languages existed in the earliest ages.",
+    "ur": "اسی دور میں میسوپوٹیمیا اور مصر میں تحریر ایجاد ہوئی۔ باقی ہر جگہ لوگ ایسی زبانیں بولتے تھے جو کبھی لکھی نہیں گئیں، اس لیے ہم ان کے بارے میں تقریباً کچھ نہیں جانتے۔ اسی وجہ سے کوئی نہیں بتا سکتا کہ ابتدائی زمانوں میں کتنی زبانیں تھیں۔"
+   },
+   "dating": null,
+   "entries": [
+    {
+     "id": "sumer",
+     "name": "Sumer (Uruk)",
+     "lat": 31.32,
+     "lng": 45.64,
+     "what": {
+      "en": "The earliest known writing, cuneiform on clay, c. 3400–3200 BCE, for the Sumerian language. Sumerian is no longer spoken.",
+      "ur": "سب سے پرانی معلوم تحریر، مٹی پر میخی خط، تقریباً 3400 سے 3200 قبل مسیح، سمیری زبان کے لیے۔ سمیری اب کوئی نہیں بولتا۔"
+     },
+     "source": {
+      "title": "Getty: Where did writing come from",
+      "url": "https://getty.edu/news/where-did-writing-come-from"
+     }
+    },
+    {
+     "id": "egypt1",
+     "name": "Egypt",
+     "lat": 26.18,
+     "lng": 31.92,
+     "what": {
+      "en": "Hieroglyphs appear between 3400 and 3100 BCE. Scholars debate whether Egypt or Sumer wrote first.",
+      "ur": "ہیروگلیف تحریر 3400 سے 3100 قبل مسیح کے درمیان ظاہر ہوئی۔ ماہرین میں بحث ہے کہ مصر نے پہلے لکھا یا سمیر نے۔"
+     },
+     "source": {
+      "title": "World History Encyclopedia: Writing",
+      "url": "https://www.worldhistory.org/Writing/"
+     }
+    },
+    {
+     "id": "indus1",
+     "name": "Indus Valley",
+     "lat": 30.63,
+     "lng": 72.86,
+     "what": {
+      "en": "Signs on pottery from c. 3500 BCE. The script is still undeciphered, and the language behind it is unknown.",
+      "ur": "تقریباً 3500 قبل مسیح سے مٹی کے برتنوں پر نشانات۔ یہ تحریر آج تک پڑھی نہیں جا سکی اور اس کی زبان معلوم نہیں۔"
+     },
+     "source": {
+      "title": "Wikipedia: Indus script",
+      "url": "https://en.wikipedia.org/wiki/Indus_script"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "era": "e3",
+   "year": {
+    "en": "c. 2000 BCE",
+    "ur": "تقریباً 2000 قبل مسیح"
+   },
+   "title": {
+    "en": "The world of Ibrahim",
+    "ur": "ابراہیم علیہ السلام کی دنیا"
+   },
+   "intro": {
+    "en": "City states and kingdoms with written records already exist. The Semitic languages, the family that later includes Hebrew and Arabic, are attested in this age.",
+    "ur": "اس دور میں شہری ریاستیں اور تحریری ریکارڈ رکھنے والی سلطنتیں موجود ہیں۔ سامی زبانیں، جس خاندان میں بعد میں عبرانی اور عربی آتی ہیں، اسی دور میں ملتی ہیں۔"
+   },
+   "dating": {
+    "text": {
+     "en": "Dating Ibrahim is uncertain. Scholars who follow the Biblical chronology place him roughly between 2100 and 1750 BCE. Many historians say the patriarchs cannot be dated at all. The Quran gives no date.",
+     "ur": "ابراہیم علیہ السلام کا زمانہ طے کرنا مشکل ہے۔ جو ماہرین بائبل کی ترتیب کو مانتے ہیں وہ انہیں تقریباً 2100 سے 1750 قبل مسیح کے درمیان رکھتے ہیں۔ بہت سے مؤرخین کہتے ہیں کہ ان کا زمانہ بالکل طے نہیں ہو سکتا۔ قرآن کوئی تاریخ نہیں دیتا۔"
+    },
+    "sources": [
+     {
+      "title": "BYU RSC: The Wanderings of Abraham",
+      "url": "https://rsc.byu.edu/creation-sinai/wanderings-abraham"
+     },
+     {
+      "title": "COJS: Biblical history from Abraham to Moses",
+      "url": "https://cojs.org/Biblical_History-_From_Abraham_to_Moses-_c-_1850-1200_BCE-_Steven_Feldman-_COJS/"
+     }
+    ]
+   },
+   "entries": [
+    {
+     "id": "mesop2",
+     "name": "Mesopotamia",
+     "lat": 32.54,
+     "lng": 44.42,
+     "what": {
+      "en": "Akkadian is the language of the conquerors of the Sumerians. Sumerian died out as a spoken language around 2000 BCE but lived on as a scholarly language.",
+      "ur": "اکادی سمیریوں کو فتح کرنے والوں کی زبان ہے۔ سمیری بول چال کی زبان کے طور پر تقریباً 2000 قبل مسیح میں ختم ہو گئی مگر علمی زبان کے طور پر باقی رہی۔"
+     },
+     "source": {
+      "title": "Getty: Where did writing come from",
+      "url": "https://getty.edu/news/where-did-writing-come-from"
+     }
+    },
+    {
+     "id": "egypt2",
+     "name": "Egypt",
+     "lat": 29.85,
+     "lng": 31.25,
+     "what": {
+      "en": "Egyptian, written in hieroglyphs, which had about seven hundred signs.",
+      "ur": "مصری زبان، جو ہیروگلیف میں لکھی جاتی تھی جس کے تقریباً سات سو نشان تھے۔"
+     },
+     "source": {
+      "title": "EBSCO: Early writing systems",
+      "url": "https://ebsco.com/research-starters/literature-and-writing/early-writing-systems"
+     }
+    },
+    {
+     "id": "canaan2",
+     "name": "Canaan",
+     "lat": 32.0,
+     "lng": 35.2,
+     "what": {
+      "en": "Early Northwest Semitic is attested from about 2350 to 1200 BCE, including Canaanite names in Akkadian documents. Hebrew is a later form of this language family.",
+      "ur": "ابتدائی شمال مغربی سامی زبان تقریباً 2350 سے 1200 قبل مسیح تک ملتی ہے، جس میں اکادی دستاویزات میں کنعانی نام بھی ہیں۔ عبرانی اسی خاندان کی بعد کی شکل ہے۔"
+     },
+     "source": {
+      "title": "Wikipedia: Biblical Hebrew",
+      "url": "https://en.wikipedia.org/wiki/Biblical_Hebrew"
+     }
+    },
+    {
+     "id": "indus2",
+     "name": "Indus Valley",
+     "lat": 27.3,
+     "lng": 68.1,
+     "what": {
+      "en": "A city civilisation that used an undeciphered script until about 1900 BCE.",
+      "ur": "ایک شہری تہذیب جو تقریباً 1900 قبل مسیح تک ایسی تحریر استعمال کرتی رہی جو پڑھی نہیں جا سکی۔"
+     },
+     "source": {
+      "title": "Wikipedia: Indus script",
+      "url": "https://en.wikipedia.org/wiki/Indus_script"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "era": "e4",
+   "year": {
+    "en": "c. 1250–1200 BCE",
+    "ur": "تقریباً 1250 سے 1200 قبل مسیح"
+   },
+   "title": {
+    "en": "The world of Musa",
+    "ur": "موسیٰ علیہ السلام کی دنیا"
+   },
+   "intro": {
+    "en": "Egypt and the Hittites are great powers, and cuneiform and hieroglyphs are both in use. China's first sure writing appears at the end of this age.",
+    "ur": "مصر اور حتی بڑی طاقتیں ہیں، اور میخی خط اور ہیروگلیف دونوں استعمال میں ہیں۔ چین کی پہلی یقینی تحریر اسی دور کے آخر میں ظاہر ہوتی ہے۔"
+   },
+   "dating": {
+    "text": {
+     "en": "Many scholars identify the Pharaoh of Moses with Ramesses II (about 1279–1213 BCE), but this is debated. The Quran does not name him or give a date.",
+     "ur": "بہت سے ماہرین موسیٰ علیہ السلام کے فرعون کو رعمسیس دوم (تقریباً 1279 سے 1213 قبل مسیح) سمجھتے ہیں، مگر اس پر بحث ہے۔ قرآن نہ اس کا نام بتاتا ہے نہ تاریخ۔"
+    },
+    "sources": [
+     {
+      "title": "National Geographic: The pharaoh of Moses",
+      "url": "https://www.nationalgeographic.com/culture/article/pharaoh-king-punished-god"
+     }
+    ]
+   },
+   "entries": [
+    {
+     "id": "egypt3",
+     "name": "Egypt (Pi-Ramesses)",
+     "lat": 30.8,
+     "lng": 31.83,
+     "what": {
+      "en": "Egyptian under the 19th dynasty, which launched a major military programme in the Levant.",
+      "ur": "انیسویں خاندان کے تحت مصری زبان؛ اس خاندان نے شام و فلسطین میں بڑی فوجی مہم چلائی۔"
+     },
+     "source": {
+      "title": "National Geographic: The pharaoh of Moses",
+      "url": "https://www.nationalgeographic.com/culture/article/pharaoh-king-punished-god"
+     }
+    },
+    {
+     "id": "hittite3",
+     "name": "Hittite lands (Anatolia)",
+     "lat": 40.02,
+     "lng": 34.62,
+     "what": {
+      "en": "Hittite, the earliest written Indo-European language, written in cuneiform.",
+      "ur": "حتی زبان، سب سے پرانی تحریری ہند یورپی زبان، جو میخی خط میں لکھی گئی۔"
+     },
+     "source": {
+      "title": "Discover: What the earliest texts say about the invention of writing",
+      "url": "https://www.discovermagazine.com/what-the-earliest-texts-say-about-the-invention-of-writing-692"
+     }
+    },
+    {
+     "id": "mesop3",
+     "name": "Mesopotamia",
+     "lat": 35.0,
+     "lng": 43.0,
+     "what": {
+      "en": "Akkadian dialects, Babylonian and Assyrian, in cuneiform. Cuneiform was used to write about fifteen languages over three thousand years.",
+      "ur": "اکادی کی بولیاں، بابلی اور آشوری، میخی خط میں۔ میخی خط تین ہزار سال میں تقریباً پندرہ زبانیں لکھنے کے لیے استعمال ہوا۔"
+     },
+     "source": {
+      "title": "EBSCO: Early writing systems",
+      "url": "https://ebsco.com/research-starters/literature-and-writing/early-writing-systems"
+     }
+    },
+    {
+     "id": "china3",
+     "name": "Shang China",
+     "lat": 36.1,
+     "lng": 114.3,
+     "what": {
+      "en": "Oracle bone inscriptions, c. 1200 BCE, the oldest sure Chinese writing, in Old Chinese.",
+      "ur": "کہانت کی ہڈیوں پر تحریر، تقریباً 1200 قبل مسیح، چین کی سب سے پرانی یقینی تحریر، قدیم چینی زبان میں۔"
+     },
+     "source": {
+      "title": "Oxford, Ashmolean: Inscribed oracle bones, 12th century BCE",
+      "url": "https://www.cabinet.ox.ac.uk/node/7176"
+     }
+    },
+    {
+     "id": "canaan3",
+     "name": "Canaan",
+     "lat": 32.0,
+     "lng": 35.2,
+     "what": {
+      "en": "Israel is named as a people in Canaan on an Egyptian stone of 1209 BCE.",
+      "ur": "1209 قبل مسیح کی ایک مصری پتھر کی تختی پر کنعان میں ایک قوم کے طور پر اسرائیل کا نام آتا ہے۔"
+     },
+     "source": {
+      "title": "Palomar College: The Patriarchal Age",
+      "url": "https://www.palomar.edu/pages/gzacharias/wp-content/uploads/sites/46/2011/10/Patriarchal_Age.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "era": "e5",
+   "year": {
+    "en": "c. 1000 BCE",
+    "ur": "تقریباً 1000 قبل مسیح"
+   },
+   "title": {
+    "en": "The world of Dawud and Sulayman",
+    "ur": "داؤد اور سلیمان علیہما السلام کی دنیا"
+   },
+   "intro": {
+    "en": "After the Bronze Age collapse, new kingdoms write in new alphabets. Hebrew, Phoenician and Aramaic first appear in written documents in this age.",
+    "ur": "کانسی کے دور کے زوال کے بعد نئی سلطنتیں نئے حروفِ تہجی میں لکھتی ہیں۔ عبرانی، فونیقی اور آرامی اسی دور میں پہلی بار تحریری دستاویزات میں نظر آتی ہیں۔"
+   },
+   "dating": {
+    "text": {
+     "en": "Dawud is placed in about the 10th century BCE by Biblical chronology. The Quran gives no date.",
+     "ur": "بائبل کی ترتیب کے مطابق داؤد علیہ السلام تقریباً دسویں صدی قبل مسیح میں ہیں۔ قرآن کوئی تاریخ نہیں دیتا۔"
+    },
+    "sources": [
+     {
+      "title": "Palomar College: The Patriarchal Age",
+      "url": "https://www.palomar.edu/pages/gzacharias/wp-content/uploads/sites/46/2011/10/Patriarchal_Age.pdf"
+     }
+    ]
+   },
+   "entries": [
+    {
+     "id": "israel4",
+     "name": "Israel and Judah",
+     "lat": 31.7,
+     "lng": 35.0,
+     "what": {
+      "en": "Hebrew. The oldest known Hebrew inscription dates to about 1000 BCE.",
+      "ur": "عبرانی۔ سب سے پرانا معلوم عبرانی کتبہ تقریباً 1000 قبل مسیح کا ہے۔"
+     },
+     "source": {
+      "title": "Biblical Archaeology Society: What is Biblical Hebrew?",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/what_is_biblical_hebrew/"
+     }
+    },
+    {
+     "id": "phoenicia4",
+     "name": "Phoenicia",
+     "lat": 34.1,
+     "lng": 35.65,
+     "what": {
+      "en": "The Phoenician alphabet spreads. The Paleo-Hebrew script is a close relative of it.",
+      "ur": "فونیقی حروفِ تہجی پھیلتے ہیں۔ قدیم عبرانی رسم الخط اس کا قریبی رشتہ دار ہے۔"
+     },
+     "source": {
+      "title": "Wikipedia: Paleo-Hebrew alphabet",
+      "url": "https://en.wikipedia.org/wiki/Paleo-Hebrew_alphabet"
+     }
+    },
+    {
+     "id": "saba4",
+     "name": "Saba (Yemen)",
+     "lat": 15.43,
+     "lng": 45.33,
+     "what": {
+      "en": "Sabaic, an Old South Arabian language, spoken from about 1000 BCE until the 6th century CE.",
+      "ur": "سبائی، جنوبی عرب کی ایک قدیم زبان، تقریباً 1000 قبل مسیح سے چھٹی صدی عیسوی تک بولی جاتی رہی۔"
+     },
+     "source": {
+      "title": "Wikipedia: Sabaic",
+      "url": "https://en.wikipedia.org/wiki/Sabaic"
+     }
+    },
+    {
+     "id": "china4",
+     "name": "Zhou China",
+     "lat": 34.3,
+     "lng": 108.9,
+     "what": {
+      "en": "The Zhou dynasty, 1122–256 BCE, wrote in a script descended from the oracle bone script.",
+      "ur": "چو خاندان، 1122 سے 256 قبل مسیح، جو اس رسم الخط میں لکھتا تھا جو کہانت کی ہڈیوں کی تحریر سے نکلا تھا۔"
+     },
+     "source": {
+      "title": "Wikipedia: History of the Chinese language",
+      "url": "https://en.wikipedia.org/wiki/History_of_Chinese"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "era": "e6",
+   "year": {
+    "en": "1st century CE",
+    "ur": "پہلی صدی عیسوی"
+   },
+   "title": {
+    "en": "The world just before and during Isa",
+    "ur": "عیسیٰ علیہ السلام سے پہلے اور ان کے زمانے کی دنیا"
+   },
+   "intro": {
+    "en": "Five great powers trade along the Silk Road: Rome, Parthia, the Kushans, the Xiongnu and Han China. In the Roman East, Greek and Aramaic are everywhere.",
+    "ur": "پانچ بڑی طاقتیں ریشم کے راستے پر تجارت کرتی ہیں: روم، پارتھیا، کشان، ہیونگنو اور ہان چین۔ رومی مشرق میں یونانی اور آرامی ہر جگہ ہیں۔"
+   },
+   "dating": null,
+   "entries": [
+    {
+     "id": "rome5",
+     "name": "Roman Empire (west)",
+     "lat": 41.9,
+     "lng": 12.5,
+     "what": {
+      "en": "Latin in the West, Greek in the East. Celtic, Punic, Coptic and Aramaic were still used in their regions.",
+      "ur": "مغرب میں لاطینی، مشرق میں یونانی۔ کیلٹی، پیونک، قبطی اور آرامی اپنے اپنے علاقوں میں بدستور بولی جاتی تھیں۔"
+     },
+     "source": {
+      "title": "Wikipedia: Languages of the Roman Empire",
+      "url": "https://www.wikiwand.com/en/articles/Languages_of_the_Roman_Empire"
+     }
+    },
+    {
+     "id": "levant5",
+     "name": "The Roman East (Judea, Syria)",
+     "lat": 32.0,
+     "lng": 35.5,
+     "what": {
+      "en": "Koine Greek is a shared language across the eastern Mediterranean since Alexander. Jews had increasingly adopted Aramaic as their spoken language.",
+      "ur": "سکندر کے بعد سے مشرقی بحیرۂ روم میں مشترک یونانی (کوئینی) چلتی تھی۔ یہودی بول چال میں آرامی زیادہ اپنا چکے تھے۔"
+     },
+     "source": {
+      "title": "Posen Library: Ancient Israelite languages and writing systems",
+      "url": "https://posenlibrary.com/node/9414"
+     }
+    },
+    {
+     "id": "parthia5",
+     "name": "Parthian Empire",
+     "lat": 33.09,
+     "lng": 44.58,
+     "what": {
+      "en": "Ruled Iran and Iraq from 247 BCE to 224 CE. Parthian and other Iranian languages. A trade partner of both Rome and China.",
+      "ur": "247 قبل مسیح سے 224 عیسوی تک ایران اور عراق پر حکومت۔ پارتھی اور دوسری ایرانی زبانیں۔ روم اور چین دونوں کی تجارتی شریک۔"
+     },
+     "source": {
+      "title": "Met Museum: The Parthian Empire",
+      "url": "https://82nd-and-fifth.metmuseum.org/toah/hd/silk/hd_silk.htm"
+     }
+    },
+    {
+     "id": "kushan5",
+     "name": "Kushan Empire",
+     "lat": 34.0,
+     "lng": 71.5,
+     "what": {
+      "en": "Between Parthia and China. The Kushans adopted a modified Greek alphabet.",
+      "ur": "پارتھیا اور چین کے درمیان۔ کشانوں نے یونانی حروف میں تبدیلی کر کے انہیں اپنایا۔"
+     },
+     "source": {
+      "title": "TheCollector: The four empires of the Silk Road",
+      "url": "https://www.thecollector.com/four-empires-silk-road/"
+     }
+    },
+    {
+     "id": "han5",
+     "name": "Han China",
+     "lat": 34.3,
+     "lng": 108.9,
+     "what": {
+      "en": "The Han dynasty exports silk along the Silk Road. Chinese.",
+      "ur": "ہان خاندان ریشم کے راستے پر ریشم برآمد کرتا ہے۔ چینی زبان۔"
+     },
+     "source": {
+      "title": "TheCollector: The four empires of the Silk Road",
+      "url": "https://www.thecollector.com/four-empires-silk-road/"
+     }
+    },
+    {
+     "id": "aksum5",
+     "name": "Aksum (Ethiopia)",
+     "lat": 14.13,
+     "lng": 38.72,
+     "what": {
+      "en": "A kingdom founded in the 1st century CE. Ge'ez was spoken alongside Greek at its court.",
+      "ur": "پہلی صدی عیسوی میں قائم ہونے والی سلطنت۔ اس کے دربار میں گیز زبان یونانی کے ساتھ بولی جاتی تھی۔"
+     },
+     "source": {
+      "title": "Wikipedia: Kingdom of Aksum",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "era": "e7",
+   "year": {
+    "en": "c. 600 CE",
+    "ur": "تقریباً 600 عیسوی"
+   },
+   "title": {
+    "en": "The world of Muhammad ﷺ",
+    "ur": "محمد ﷺ کی دنیا"
+   },
+   "intro": {
+    "en": "Two empires, Byzantium and Persia, dominate the neighbourhood of Arabia. Aksum lies across the Red Sea. Further east, the Tang dynasty is about to begin in China.",
+    "ur": "عرب کے پڑوس پر دو سلطنتیں، بازنطینی اور فارس، چھائی ہوئی ہیں۔ بحیرۂ احمر کے پار حبشہ کی سلطنت ہے۔ مزید مشرق میں چین میں تانگ خاندان شروع ہونے والا ہے۔"
+   },
+   "dating": null,
+   "entries": [
+    {
+     "id": "byz6",
+     "name": "Byzantine Empire",
+     "lat": 41.0,
+     "lng": 28.98,
+     "what": {
+      "en": "Greek was the language of government in the East. Coptic, Aramaic and Syriac were spoken at home in Egypt and the Levant.",
+      "ur": "مشرق میں سرکاری زبان یونانی تھی۔ مصر اور شام میں گھروں میں قبطی، آرامی اور سریانی بولی جاتی تھی۔"
+     },
+     "source": {
+      "title": "Wikipedia: 7th century",
+      "url": "https://en.wikipedia.org/wiki/7th_century"
+     }
+    },
+    {
+     "id": "sas6",
+     "name": "Sasanian Empire",
+     "lat": 33.09,
+     "lng": 44.58,
+     "what": {
+      "en": "Middle Persian was the official language, and Zoroastrianism the state religion. At its largest, in 619–629, it held parts of Arabia.",
+      "ur": "درمیانی فارسی سرکاری زبان تھی اور زرتشت مذہب ریاستی مذہب۔ سب سے بڑی وسعت (619 سے 629) میں اس کے پاس عرب کے کچھ حصے بھی تھے۔"
+     },
+     "source": {
+      "title": "Wikipedia: Sasanian Empire",
+      "url": "https://en.wikipedia.org/wiki/Sasanian_Empire"
+     }
+    },
+    {
+     "id": "aksum6",
+     "name": "Aksum (Ethiopia)",
+     "lat": 14.13,
+     "lng": 38.72,
+     "what": {
+      "en": "Christian since about 350 CE, and a major trading power. Its language Ge'ez was written in a modified South Arabian script.",
+      "ur": "تقریباً 350 عیسوی سے عیسائی، اور بڑی تجارتی طاقت۔ اس کی زبان گیز ایک تبدیل شدہ جنوبی عربی رسم الخط میں لکھی جاتی تھی۔"
+     },
+     "source": {
+      "title": "World History Encyclopedia: Kingdom of Axum",
+      "url": "https://www.worldhistory.org/Kingdom_of_Axum/"
+     }
+    },
+    {
+     "id": "arabia6",
+     "name": "Arabia",
+     "lat": 24.5,
+     "lng": 43.5,
+     "what": {
+      "en": "Many languages: Old Arabic and its dialects, South Arabian languages, with Aramaic, Greek, Syriac and Middle Persian used in some settings. Arabic should not be assumed to have been the only language of the peninsula.",
+      "ur": "بہت سی زبانیں: قدیم عربی اور اس کی بولیاں، جنوبی عرب کی زبانیں، اور بعض جگہوں پر آرامی، یونانی، سریانی اور درمیانی فارسی۔ یہ فرض نہیں کیا جا سکتا کہ عربی ہی جزیرہ نما کی واحد زبان تھی۔"
+     },
+     "source": {
+      "title": "Wikipedia: Languages of pre-Islamic Arabia",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_pre-Islamic_Arabia"
+     }
+    },
+    {
+     "id": "china6",
+     "name": "Sui and Tang China",
+     "lat": 34.3,
+     "lng": 108.9,
+     "what": {
+      "en": "The Sui dynasty reunified China in 589. The Tang followed in 618. Middle Chinese.",
+      "ur": "سوئی خاندان نے 589 میں چین کو دوبارہ متحد کیا۔ 618 میں تانگ آیا۔ درمیانی چینی زبان۔"
+     },
+     "source": {
+      "title": "Wikipedia: Tang dynasty",
+      "url": "https://en.wikipedia.org/wiki/Tang_dynasty"
+     }
+    },
+    {
+     "id": "india6",
+     "name": "North India (Harsha)",
+     "lat": 27.05,
+     "lng": 79.92,
+     "what": {
+      "en": "Harsha ruled northern India from 606 to 647 after the Gupta Empire fell. He wrote Sanskrit plays.",
+      "ur": "گپتا سلطنت کے زوال کے بعد ہرشا نے 606 سے 647 تک شمالی ہند پر حکومت کی۔ اس نے سنسکرت ڈرامے لکھے۔"
+     },
+     "source": {
+      "title": "OpenStax: The Indian Ocean world in the early Middle Ages",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/12-1-the-indian-ocean-world-in-the-early-middle-ages"
+     }
+    }
+   ]
+  }
+ ],
+ "language": [
+  {
+   "id": "count",
+   "title": {
+    "en": "How many languages were there?",
+    "ur": "کتنی زبانیں تھیں؟"
+   },
+   "intro": {
+    "en": "Nobody knows for the past. This is what can and cannot be said.",
+    "ur": "ماضی کے بارے میں کوئی نہیں جانتا۔ یہاں بتایا ہے کہ کیا کہا جا سکتا ہے اور کیا نہیں۔"
+   },
+   "items": [
+    {
+     "text": {
+      "en": "Today, Ethnologue counts 7,164 languages in use.",
+      "ur": "آج ایتھنولوگ کے مطابق 7,164 زبانیں استعمال میں ہیں۔"
+     },
+     "basis": "research",
+     "source": {
+      "title": "Ethnologue: How many languages are there in the world?",
+      "url": "https://ethnologue.com/insights/how-many-languages"
+     }
+    },
+    {
+     "text": {
+      "en": "For the past there is almost no direct evidence before writing appeared, about 6,000 years ago. Anything earlier is a model estimate.",
+      "ur": "ماضی کے بارے میں تحریر آنے سے پہلے، یعنی تقریباً 6,000 سال پہلے تک، براہِ راست ثبوت تقریباً نہیں ہے۔ اس سے پہلے کی ہر بات اندازہ ہے۔"
+     },
+     "basis": "research",
+     "source": {
+      "title": "Max Planck Society: The lost golden age of language diversity",
+      "url": "https://www.mpg.de/26871018/the-lost-golden-age-of-language-diversity"
+     }
+    },
+    {
+     "text": {
+      "en": "A 2026 study estimates between about 4,500 and 6,200 languages 12,000 years ago, and tens of thousands between 1,000 and 3,000 years ago. The authors say it rests on assumptions. They found that language numbers fell as large states and empires grew.",
+      "ur": "2026 کی ایک تحقیق کا اندازہ ہے کہ 12,000 سال پہلے تقریباً 4,500 سے 6,200 زبانیں تھیں، اور 1,000 سے 3,000 سال پہلے دسیوں ہزار۔ مصنفین کہتے ہیں کہ یہ کچھ مفروضوں پر مبنی ہے۔ انہیں معلوم ہوا کہ بڑی ریاستوں اور سلطنتوں کے پھیلنے سے زبانوں کی تعداد گھٹی۔"
+     },
+     "basis": "research",
+     "source": {
+      "title": "Yale News: Study uncovers lost golden age of languages",
+      "url": "https://news.yale.edu/2026/07/23/study-uncovers-lost-golden-age-languages"
+     }
+    },
+    {
+     "text": {
+      "en": "Another estimate says that if people have spoken for 200,000 years, about half a million languages may have existed in all. Today's languages would be under 2 percent of that.",
+      "ur": "ایک اور اندازہ یہ ہے کہ اگر انسان 2 لاکھ سال سے بول رہا ہے تو مجموعی طور پر شاید پانچ لاکھ زبانیں رہی ہوں۔ آج کی زبانیں اس کے 2 فیصد سے بھی کم ہوں گی۔"
+     },
+     "basis": "research",
+     "source": {
+      "title": "Nautilus: Chasing lost languages (Laura Spinney)",
+      "url": "https://nautil.us/chasing-lost-languages-1221167"
+     }
+    },
+    {
+     "text": {
+      "en": "So the honest answer for any prophet's age is: thousands of languages, and no exact number.",
+      "ur": "اس لیے کسی بھی نبی کے زمانے کے بارے میں سچا جواب یہ ہے: ہزاروں زبانیں، اور کوئی ٹھیک تعداد نہیں۔"
+     },
+     "basis": "research",
+     "source": {
+      "title": "Max Planck Society: The lost golden age of language diversity",
+      "url": "https://www.mpg.de/26871018/the-lost-golden-age-of-language-diversity"
+     }
+    }
+   ]
+  },
+  {
+   "id": "quran",
+   "title": {
+    "en": "What the Quran says about languages and peoples",
+    "ur": "قرآن زبانوں اور قوموں کے بارے میں کیا کہتا ہے"
+   },
+   "intro": {
+    "en": "Verse numbers were not all checked word by word in this project yet. Please check each in the Quran before you rely on it.",
+    "ur": "آیات کے نمبر ابھی اس منصوبے میں لفظ بہ لفظ نہیں جانچے گئے۔ ان پر بھروسا کرنے سے پہلے ہر آیت قرآن میں دیکھ لیں۔"
+   },
+   "items": [
+    {
+     "text": {
+      "en": "The difference of your languages and colours is one of the signs of Allah. Ibn Kathir says only Allah knows the full variety of languages.",
+      "ur": "تمہاری زبانوں اور رنگوں کا فرق اللہ کی نشانیوں میں سے ہے۔ ابنِ کثیر کہتے ہیں کہ زبانوں کی پوری قسمیں صرف اللہ جانتا ہے۔"
+     },
+     "basis": "quran",
+     "refs": [
+      "30:22"
+     ],
+     "source": {
+      "title": "Ibn Kathir on 30:22, Quran.com",
+      "url": "https://quran.com/en/30:22/tafsirs/en-tafisr-ibn-kathir"
+     }
+    },
+    {
+     "text": {
+      "en": "Allah made people into nations and tribes so that they may know one another.",
+      "ur": "اللہ نے لوگوں کو قومیں اور قبیلے بنایا تاکہ وہ ایک دوسرے کو پہچانیں۔"
+     },
+     "basis": "quran",
+     "refs": [
+      "49:13"
+     ]
+    },
+    {
+     "text": {
+      "en": "Every nation had a messenger.",
+      "ur": "ہر قوم میں ایک رسول آیا۔"
+     },
+     "basis": "quran",
+     "refs": [
+      "10:47",
+      "16:36"
+     ]
+    },
+    {
+     "text": {
+      "en": "A messenger is sent in the language of his people, so that he can make things clear to them.",
+      "ur": "ہر رسول اپنی قوم کی زبان میں بھیجا گیا تاکہ وہ انہیں بات واضح کر دے۔"
+     },
+     "basis": "quran",
+     "refs": [
+      "14:4"
+     ]
+    },
+    {
+     "text": {
+      "en": "The Quran describes itself as in clear Arabic.",
+      "ur": "قرآن اپنے بارے میں کہتا ہے کہ وہ صاف عربی زبان میں ہے۔"
+     },
+     "basis": "quran",
+     "refs": [
+      "16:103",
+      "26:195"
+     ]
+    },
+    {
+     "text": {
+      "en": "Muhammad ﷺ was sent to all mankind, not to one people.",
+      "ur": "محمد ﷺ تمام انسانوں کی طرف بھیجے گئے، کسی ایک قوم کی طرف نہیں۔"
+     },
+     "basis": "quran",
+     "refs": [
+      "34:28",
+      "7:158"
+     ]
+    },
+    {
+     "text": {
+      "en": "The Quran says Allah taught Adam the names. It does not say what language Adam spoke.",
+      "ur": "قرآن کہتا ہے کہ اللہ نے آدم کو نام سکھائے۔ وہ یہ نہیں بتاتا کہ آدم کون سی زبان بولتے تھے۔"
+     },
+     "basis": "quran",
+     "refs": [
+      "2:31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prophets",
+   "title": {
+    "en": "Which language did each prophet speak?",
+    "ur": "ہر نبی کون سی زبان بولتا تھا؟"
+   },
+   "intro": {
+    "en": "The Quran gives the principle, but not the list. Later books record different opinions.",
+    "ur": "قرآن اصول بتاتا ہے، فہرست نہیں۔ بعد کی کتابوں میں مختلف آراء ملتی ہیں۔"
+   },
+   "items": [
+    {
+     "text": {
+      "en": "An Islamweb fatwa says Musa's language was Hebrew, and quotes Ibn Taymiyyah that the revelation to Musa was in Hebrew and to Muhammad ﷺ in Arabic.",
+      "ur": "اسلام ویب کا ایک فتویٰ کہتا ہے کہ موسیٰ علیہ السلام کی زبان عبرانی تھی، اور ابنِ تیمیہ کا قول نقل کرتا ہے کہ موسیٰ پر وحی عبرانی میں اور محمد ﷺ پر عربی میں ہوئی۔"
+     },
+     "basis": "scholars",
+     "source": {
+      "title": "Islamweb fatwa 34494",
+      "url": "https://islamweb.net/amp/en/fatwa/34494"
+     }
+    },
+    {
+     "text": {
+      "en": "The same fatwa says that if knowing the language Allah used with Adam and Musa had any benefit, it would have been given in the Quran or the Sunnah, so the question should not be pursued.",
+      "ur": "اسی فتوے میں ہے کہ اگر آدم اور موسیٰ سے اللہ نے جس زبان میں بات کی اس کا جاننا کچھ فائدہ دیتا تو وہ قرآن یا سنت میں آ جاتی، اس لیے اس سوال کے پیچھے نہیں پڑنا چاہیے۔"
+     },
+     "basis": "scholars",
+     "source": {
+      "title": "Islamweb fatwa 34494",
+      "url": "https://islamweb.net/amp/en/fatwa/34494"
+     }
+    },
+    {
+     "text": {
+      "en": "Later reports differ on Adam. Some say he spoke all languages, some Arabic, some Syriac. These are not from the Quran or a sound hadith.",
+      "ur": "آدم کے بارے میں بعد کی روایات مختلف ہیں۔ کوئی کہتا ہے وہ سب زبانیں بولتے تھے، کوئی عربی، کوئی سریانی۔ یہ قرآن یا صحیح حدیث سے نہیں ہیں۔"
+     },
+     "basis": "tradition",
+     "source": {
+      "title": "Wikipedia: Adamic language",
+      "url": "https://en.wikipedia.org/wiki/Adamic_language"
+     }
+    },
+    {
+     "text": {
+      "en": "Arabic as we know it appears in writing only in the first millennium BCE and later, so a claim that Ibrahim spoke Arabic needs care. The oldest forms of the language were spoken in north-west Arabia and the southern Levant.",
+      "ur": "عربی جیسی ہم جانتے ہیں وہ تحریر میں پہلی صدی ہزاریہ قبل مسیح اور اس کے بعد ہی ملتی ہے، اس لیے یہ دعویٰ کہ ابراہیم علیہ السلام عربی بولتے تھے احتیاط چاہتا ہے۔ اس زبان کی قدیم ترین شکلیں شمال مغربی عرب اور جنوبی شام میں بولی جاتی تھیں۔"
+     },
+     "basis": "research",
+     "source": {
+      "title": "Wikipedia: Old Arabic",
+      "url": "https://en.wikipedia.org/wiki/Old_Arabic"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reach",
+   "title": {
+    "en": "How was Islam meant to reach every language?",
+    "ur": "اسلام کو ہر زبان تک کیسے پہنچنا تھا؟"
+   },
+   "intro": {
+    "en": "Earlier prophets came to their own people. Muhammad ﷺ came to everyone. The sources show how that was begun in his own lifetime.",
+    "ur": "پہلے انبیاء اپنی قوم کے پاس آئے۔ محمد ﷺ سب کے پاس آئے۔ ماخذ دکھاتے ہیں کہ ان کی اپنی زندگی میں یہ کام کیسے شروع ہوا۔"
+   },
+   "items": [
+    {
+     "text": {
+      "en": "“Every prophet used to be sent to his nation only but I have been sent to all mankind.”",
+      "ur": "“ہر نبی صرف اپنی قوم کی طرف بھیجا جاتا تھا اور مجھے تمام انسانوں کی طرف بھیجا گیا ہے۔”"
+     },
+     "basis": "hadith",
+     "source": {
+      "title": "Sahih al-Bukhari 335, sunnah.com",
+      "url": "https://sunnah.com/bukhari:335"
+     },
+     "grade": "Sahih"
+    },
+    {
+     "text": {
+      "en": "He wrote to rulers outside Arabia, including Heraclius of Byzantium, Khosrow of Persia, the Negus of Abyssinia and the ruler of Egypt, inviting them to Islam. Muslim records the letter to Heraclius. Some historians have questioned whether letters were sent beyond Arabia.",
+      "ur": "انہوں نے عرب کے باہر کے حکمرانوں کو خط لکھے، جن میں بازنطینی ہرقل، فارس کا خسرو، حبشہ کا نجاشی اور مصر کا حاکم شامل ہیں، اور انہیں اسلام کی دعوت دی۔ مسلم میں ہرقل کے نام خط ہے۔ کچھ مؤرخین نے سوال اٹھایا ہے کہ عرب سے باہر خط بھیجے گئے یا نہیں۔"
+     },
+     "basis": "hadith",
+     "source": {
+      "title": "Sahih Muslim 1773, sunnah.com",
+      "url": "https://sunnah.com/muslim:1773"
+     },
+     "grade": "Sahih"
+    },
+    {
+     "text": {
+      "en": "In the Bukhari account of Heraclius questioning Abu Sufyan, Heraclius speaks through a translator. Languages were crossed with interpreters from the start.",
+      "ur": "بخاری کی اس روایت میں جہاں ہرقل ابو سفیان سے سوال کرتا ہے، ہرقل ترجمان کے ذریعے بات کرتا ہے۔ شروع ہی سے زبانوں کا فاصلہ ترجمانوں سے طے ہوا۔"
+     },
+     "basis": "hadith",
+     "source": {
+      "title": "Sahih al-Bukhari 4553, sunnah.com",
+      "url": "https://sunnah.com/bukhari:4553"
+     },
+     "grade": "Sahih"
+    },
+    {
+     "text": {
+      "en": "The Prophet ﷺ told Zayd ibn Thabit to learn the writing of the Jews, so that he could write to them and read their letters. Zayd said he learned it in under half a month. Another narration says Syriac.",
+      "ur": "نبی ﷺ نے زید بن ثابت کو یہود کی تحریر سیکھنے کا حکم دیا تاکہ وہ ان کو لکھ سکیں اور ان کے خط پڑھ سکیں۔ زید کہتے ہیں کہ انہوں نے آدھے مہینے سے کم میں سیکھ لی۔ ایک اور روایت میں سریانی کا ذکر ہے۔"
+     },
+     "basis": "hadith",
+     "source": {
+      "title": "Jami at-Tirmidhi 2715, sunnah.com",
+      "url": "https://sunnah.com/tirmidhi:2715"
+     },
+     "grade": "Hasan Sahih"
+    },
+    {
+     "text": {
+      "en": "The Quran itself stayed in Arabic. Translations are called translations of its meanings, not the Quran itself.",
+      "ur": "قرآن خود عربی میں ہی رہا۔ ترجموں کو قرآن کے معانی کا ترجمہ کہا جاتا ہے، خود قرآن نہیں۔"
+     },
+     "basis": "scholars",
+     "source": {
+      "title": "Wikipedia: Quran translations",
+      "url": "https://en.wikipedia.org/wiki/Quran_translations"
+     }
+    },
+    {
+     "text": {
+      "en": "A tradition says Salman al-Farisi wrote al-Fatiha in Persian for people who asked. Its strength is disputed: Islamweb says it found no evidence he was the first to translate into Persian, and a critic says no reliable evidence shows the Prophet approved it.",
+      "ur": "ایک روایت ہے کہ سلمان فارسی نے فارسی بولنے والوں کے کہنے پر سورۂ فاتحہ فارسی میں لکھی۔ اس کی سند پر اختلاف ہے: اسلام ویب کہتا ہے کہ اسے ایسا کوئی ثبوت نہیں ملا کہ وہ فارسی میں پہلے مترجم تھے، اور ایک ناقد کہتا ہے کہ کوئی قابلِ اعتماد ثبوت نہیں کہ نبی ﷺ نے اسے پسند کیا۔"
+     },
+     "basis": "tradition",
+     "source": {
+      "title": "Islamweb: The first person to translate the Quran into Persian",
+      "url": "https://islamweb.net/en/printfatwa.php?id=94460"
+     }
+    },
+    {
+     "text": {
+      "en": "The Hanafi school holds that reciting the Quran in Persian in prayer is valid according to Abu Hanifa when a person can recite Arabic. If a person cannot recite Arabic, Abu Hanifa, Abu Yusuf and Muhammad al-Shaybani allowed Persian.",
+      "ur": "حنفی مسلک میں ابو حنیفہ کے مطابق عربی پڑھ سکنے والے کا نماز میں فارسی میں قرآن پڑھنا بھی درست ہے۔ جو عربی نہ پڑھ سکے اس کے لیے ابو حنیفہ، ابو یوسف اور محمد الشیبانی نے فارسی کی اجازت دی۔"
+     },
+     "basis": "scholars",
+     "source": {
+      "title": "Dar al-Ifta (Egypt): Translating the Quran during prayer",
+      "url": "https://dar-alifta.org/en/fatwa/details/23954/translating-the-quran-during-prayer"
+     }
+    },
+    {
+     "text": {
+      "en": "The oldest complete Persian translation that survives, the Tafsir of al-Tabari, was made in the 10th century.",
+      "ur": "فارسی کا سب سے پرانا مکمل ترجمہ جو بچا ہے، تفسیرِ طبری کا ترجمہ، دسویں صدی میں ہوا۔"
+     },
+     "basis": "research",
+     "source": {
+      "title": "Wikipedia: List of translations of the Quran",
+      "url": "https://en.wikipedia.org/wiki/List_of_translations_of_the_Quran"
+     }
+    },
+    {
+     "text": {
+      "en": "Today there are about 2 billion Muslims, 26 percent of the world. A third live in Indonesia, Pakistan and India. In 2020 only about 414 million lived in the Middle East and North Africa.",
+      "ur": "آج تقریباً 2 ارب مسلمان ہیں، دنیا کا 26 فیصد۔ ان کا ایک تہائی انڈونیشیا، پاکستان اور بھارت میں رہتا ہے۔ 2020 میں صرف تقریباً 41 کروڑ 40 لاکھ مشرقِ وسطیٰ اور شمالی افریقہ میں تھے۔"
+     },
+     "basis": "research",
+     "source": {
+      "title": "Pew Research: Muslim population change",
+      "url": "https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "adam",
+   "title": {
+    "en": "What about Adam, and the earliest humans?",
+    "ur": "آدم علیہ السلام اور پہلے انسانوں کا کیا؟"
+   },
+   "intro": {
+    "en": "Islamic sources give no date for Adam. Muslims differ on how to relate Adam to the scientific account of human origins.",
+    "ur": "اسلامی ماخذ آدم علیہ السلام کی کوئی تاریخ نہیں دیتے۔ مسلمان اس بارے میں مختلف رائے رکھتے ہیں کہ آدم کو انسانی ابتدا کے سائنسی بیان سے کیسے جوڑا جائے۔"
+   },
+   "items": [
+    {
+     "text": {
+      "en": "Muslims regard Adam as the first human being and the first prophet.",
+      "ur": "مسلمان آدم کو پہلا انسان اور پہلا نبی مانتے ہیں۔"
+     },
+     "basis": "tradition",
+     "source": {
+      "title": "Simple Wikipedia: Adam in Islam",
+      "url": "https://simple.wikipedia.com/wiki/Adam_in_Islam"
+     }
+    },
+    {
+     "text": {
+      "en": "Most Islamic scholars say that the primary sources affirm a direct creation of Adam and reject evolution as chance causally independent of God. Some scholars separate human from non-human evolution.",
+      "ur": "اکثر اسلامی علماء کہتے ہیں کہ بنیادی ماخذ آدم کی براہِ راست تخلیق ثابت کرتے ہیں، اور ایسے ارتقا کو رد کرتے ہیں جو اتفاق ہو اور اللہ سے آزاد ہو۔ بعض علماء انسانی اور غیر انسانی ارتقا میں فرق کرتے ہیں۔"
+     },
+     "basis": "scholars",
+     "source": {
+      "title": "IslamiCity: Did humans evolve from apes?",
+      "url": "https://islamicity.org/105198/did-humans-evolve-from-apes-the-islamic-view-explained/"
+     }
+    },
+    {
+     "text": {
+      "en": "Other Muslim writers argue that Muslims are not obliged to deny human evolution to remain faithful. Views among Muslims range from theistic evolution to Old Earth creationism.",
+      "ur": "دوسرے مسلم مصنفین کہتے ہیں کہ ایمان پر رہنے کے لیے انسانی ارتقا کا انکار ضروری نہیں۔ مسلمانوں کی آراء خدائی نگرانی میں ارتقا سے لے کر قدیم زمین کی تخلیق تک ہیں۔"
+     },
+     "basis": "scholars",
+     "source": {
+      "title": "Wikipedia: Islamic views on evolution",
+      "url": "https://en.wikipedia.org/wiki/Islamic_views_on_evolution"
+     }
+    },
+    {
+     "text": {
+      "en": "This project does not settle that question. It shows the prophets in the order the sources give, with no dates for the earliest ages.",
+      "ur": "یہ منصوبہ اس سوال کا فیصلہ نہیں کرتا۔ یہ انبیاء کو اسی ترتیب میں دکھاتا ہے جو ماخذ دیتے ہیں، اور ابتدائی زمانوں کی کوئی تاریخ نہیں دیتا۔"
+     },
+     "basis": "scholars",
+     "source": {
+      "title": "Wikipedia: Islamic views on evolution",
+      "url": "https://en.wikipedia.org/wiki/Islamic_views_on_evolution"
+     }
+    }
+   ]
+  }
+ ],
+ "makkah": {
+  "lat": 21.42,
+  "lng": 39.83,
+  "label": {
+   "en": "Makkah",
+   "ur": "مکہ"
+  }
+ },
+ "notes": {
+  "honesty": {
+   "en": "The prophets' ages come from the Quran where it gives an order, and from tradition otherwise. The dates and the pictures of the world come from archaeology and history. They are shown side by side and are not mixed.",
+   "ur": "انبیاء کے زمانے وہاں قرآن سے ہیں جہاں وہ ترتیب بتاتا ہے، ورنہ روایت سے۔ تاریخیں اور دنیا کی تصویر آثارِ قدیمہ اور تاریخ سے ہیں۔ انہیں ساتھ ساتھ دکھایا گیا ہے، آپس میں ملایا نہیں گیا۔"
+  }
+ }
+}

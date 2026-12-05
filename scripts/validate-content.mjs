@@ -164,6 +164,51 @@ for (const r of data.relations) {
   checkSource(map.principle?.source, "map principle");
 }
 
+// ---- world.json: world snapshots and languages
+{
+  const w = JSON.parse(readFileSync(new URL("../content/world.json", import.meta.url), "utf8"));
+  const eraIds = new Set(JSON.parse(readFileSync(new URL("../content/map.json", import.meta.url), "utf8")).eras.map((e) => e.id));
+  const entryIds = new Set();
+  for (const s of w.snapshots) {
+    const sw = `world snapshot ${s.id}`;
+    if (!eraIds.has(s.era)) fail(`${sw}: unknown era ${s.era}`);
+    checkText(s.year, `${sw} year`);
+    checkText(s.title, `${sw} title`);
+    checkText(s.intro, `${sw} intro`);
+    if (s.dating) {
+      checkText(s.dating.text, `${sw} dating`);
+      if (!s.dating.sources?.length) fail(`${sw}: dating needs a source`);
+      s.dating.sources.forEach((x) => checkSource(x, `${sw} dating`));
+    }
+    if (!s.entries?.length) fail(`${sw}: no entries`);
+    for (const e of s.entries) {
+      const ew = `${sw} / ${e.id}`;
+      if (entryIds.has(e.id)) fail(`${ew}: duplicate id`);
+      entryIds.add(e.id);
+      if (!e.name) fail(`${ew}: needs a name`);
+      if (!(e.lat >= -60 && e.lat <= 75 && e.lng >= -180 && e.lng <= 180)) fail(`${ew}: bad coordinates`);
+      checkText(e.what, `${ew} what`);
+      checkSource(e.source, ew);
+    }
+  }
+  for (const sec of w.language) {
+    const sw = `world language ${sec.id}`;
+    checkText(sec.title, `${sw} title`);
+    checkText(sec.intro, `${sw} intro`);
+    for (const [i, it] of sec.items.entries()) {
+      const iw = `${sw} #${i + 1}`;
+      checkText(it.text, iw);
+      if (!["quran", "hadith", "scholars", "tradition", "research"].includes(it.basis)) fail(`${iw}: bad basis`);
+      (it.refs || []).forEach((r) => checkRef(r, iw));
+      if (it.basis === "quran" && !it.refs?.length) fail(`${iw}: Quran-based item needs refs`);
+      if (it.basis !== "quran") checkSource(it.source, iw);
+      if (it.basis === "hadith" && !it.grade) fail(`${iw}: hadith needs a grade`);
+    }
+  }
+  checkText(w.notes?.honesty, "world honesty note");
+  checkText(w.makkah?.label, "world makkah label");
+}
+
 if (errors.length) {
   console.error("Content validation failed:\n- " + errors.join("\n- "));
   process.exit(1);

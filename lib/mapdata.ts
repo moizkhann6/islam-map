@@ -53,3 +53,37 @@ export type Geo = {
   presets: { id: string; vb: [number, number, number, number] }[];
   labels: { x: number; y: number; en: string; ur: string; kind: "sea" | "land" }[];
 };
+
+// ---- world snapshots and languages
+import worldRaw from "@/content/world.json";
+export type WorldEntry = { id: string; name: string; lat: number; lng: number; what: Bi; source: Source };
+export type Snapshot = {
+  id: string;
+  era: string;
+  year: Bi;
+  title: Bi;
+  intro: Bi;
+  dating: { text: Bi; sources: Source[] } | null;
+  entries: WorldEntry[];
+};
+export type LangItem = {
+  text: Bi;
+  basis: "quran" | "hadith" | "scholars" | "tradition" | "research";
+  refs?: string[];
+  source?: Source;
+  grade?: string;
+};
+export type LangSection = { id: string; title: Bi; intro: Bi; items: LangItem[] };
+export const worldData = worldRaw as unknown as {
+  snapshots: Snapshot[];
+  language: LangSection[];
+  makkah: { lat: number; lng: number; label: Bi };
+  notes: { honesty: Bi };
+};
+export type WorldGeo = {
+  W: number;
+  H: number;
+  land: string;
+  pts: Record<string, [number, number]>;
+  makkah: [number, number];
+};

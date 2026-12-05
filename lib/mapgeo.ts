@@ -2,7 +2,8 @@ import "server-only";
 import { geoMercator, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import land50 from "world-atlas/land-50m.json";
-import { mapData, type Geo } from "./mapdata";
+import land110 from "world-atlas/land-110m.json";
+import { mapData, worldData, type Geo, type WorldGeo } from "./mapdata";
 
 const W = 1000;
 // lon0, lat0, lon1, lat1
@@ -60,4 +61,28 @@ export function buildGeo(): Geo {
     return { ...l, x, y };
   });
   return { W, H, land, pins, presets, labels };
+}
+
+export function buildWorldGeo(): WorldGeo {
+  // Europe, Africa and Asia: where every place in the snapshots lies.
+  const box = [-14, -8, 124, 62] as const;
+  const corners = {
+    type: "MultiPoint" as const,
+    coordinates: [[box[0], box[1]], [box[2], box[1]], [box[2], box[3]], [box[0], box[3]]],
+  };
+  const proj = geoMercator().fitWidth(W, corners);
+  const [[, y0], [, y1]] = geoPath(proj).bounds(corners);
+  const H = Math.ceil(y1 - y0);
+  proj.translate([proj.translate()[0], proj.translate()[1] - y0]);
+  proj.clipExtent([[-40, -40], [W + 40, H + 40]]);
+  const topo = land110 as unknown as Parameters<typeof feature>[0];
+  const landFeature = feature(topo, (land110 as any).objects.land);
+  const land = geoPath(proj).digits(1)(landFeature as any) ?? "";
+  const xy = (lng: number, lat: number): [number, number] => {
+    const p = proj([lng, lat])!;
+    return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10];
+  };
+  const pts: WorldGeo["pts"] = {};
+  for (const s of worldData.snapshots) for (const e of s.entries) pts[e.id] = xy(e.lng, e.lat);
+  return { W, H, land, pts, makkah: xy(worldData.makkah.lng, worldData.makkah.lat) };
 }

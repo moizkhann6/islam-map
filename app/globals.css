@@ -205,4 +205,12 @@ html[lang=ur] .pm-name{font-family:'Noto Nastaliq Urdu',serif}
 .pm-table table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
 .pm-table th,.pm-table td{text-align:start;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
 .pm-table th{color:var(--mute);font-weight:600}
+.world h3{font-size:18px;color:var(--green);margin:0 0 6px}
+.world-list li{padding-top:10px;border-top:1px solid var(--line)}
+.world-list li.on{background:var(--soft);border-radius:10px;padding:10px 12px}
+.world-list{list-style:none;padding:0}
+.world-list p{margin:4px 0}
+.lang-sec{border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--card);margin-top:12px}
+.lang-sec .pm-who p{margin:6px 0}
+.pm-pin.quran .pm-dot{fill:var(--green2)}
 @media(max-width:640px){.pm-lbl{min-width:100%}.pm-table table{font-size:13px}}
