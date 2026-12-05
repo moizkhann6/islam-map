@@ -1119,7 +1119,450 @@
         "en": "Sent to the people of ʿAad, described as 'their brother Hud', calling them to worship Allah alone (11:50). Allah saved Hud and the believers with him (11:58).",
         "ur": "قومِ عاد کی طرف بھیجے گئے، جنہیں ان کا بھائی کہا گیا؛ انہوں نے اللہ ہی کی عبادت کی دعوت دی (11:50)۔ اللہ نے ہودؑ اور ان کے ساتھ ایمان والوں کو بچا لیا (11:58)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Hud (prophet)",
+            "url": "https://en.wikipedia.org/wiki/Hud_(prophet)"
+          },
+          {
+            "title": "Wikipedia: Ad",
+            "url": "https://wikipedia.com/wiki/A%27ad"
+          },
+          {
+            "title": "Maarif al-Quran tafsir on 7:65, Quran.com",
+            "url": "https://quran.com/7:65/tafsirs/en-tafsir-maarif-ul-quran"
+          }
+        ],
+        "surahs": [
+          7,
+          11,
+          26,
+          41,
+          46,
+          54,
+          69
+        ],
+        "place": {
+          "text": {
+            "en": "The land of Ahqaf, the sandy plains, which tradition places in south Arabia.",
+            "ur": "احقاف کی سرزمین، یعنی ریتیلے میدان، جسے روایت جنوبی عرب میں بتاتی ہے۔"
+          },
+          "refs": [
+            "46:21"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "A mighty people",
+              "ur": "ایک طاقتور قوم"
+            },
+            "text": {
+              "en": "Allah made 'Ad successors after the people of Nuh and increased them in stature (7:69). They built great monuments and seized people with force (26:128-130), and said: who is mightier than us in strength? (41:15).",
+              "ur": "اللہ نے عاد کو قومِ نوح کے بعد جانشین بنایا اور ان کے جسم کشادہ کیے (7:69)۔ انہوں نے بڑی بڑی عمارتیں بنائیں اور لوگوں کو زور سے پکڑتے تھے (26:128-130)، اور کہا: ہم سے زیادہ طاقتور کون ہے؟ (41:15)۔"
+            },
+            "refs": [
+              "7:69",
+              "26:128-134",
+              "41:15",
+              "89:6-8"
+            ]
+          },
+          {
+            "title": {
+              "en": "The call",
+              "ur": "دعوت"
+            },
+            "text": {
+              "en": "Hud was sent as their brother to tell them to serve Allah, for they had no god but Him (7:65, 11:50). He told them he was a trustworthy messenger and asked no payment (26:125-127).",
+              "ur": "ہودؑ ان کے بھائی بن کر بھیجے گئے کہ اللہ کی عبادت کرو، اس کے سوا کوئی معبود نہیں (7:65، 11:50)۔ انہوں نے کہا کہ میں امانت دار رسول ہوں اور کوئی اجر نہیں مانگتا (26:125-127)۔"
+            },
+            "refs": [
+              "7:65-68",
+              "11:50-52",
+              "26:124-135"
+            ]
+          },
+          {
+            "title": {
+              "en": "Their answer",
+              "ur": "ان کا جواب"
+            },
+            "text": {
+              "en": "The chiefs said they saw him in foolishness and thought him a liar (7:66). They said they would not leave their gods on his word, and that one of their gods had struck him with harm (11:53-54).",
+              "ur": "سرداروں نے کہا کہ ہم تمہیں بے وقوفی میں دیکھتے ہیں اور جھوٹا سمجھتے ہیں (7:66)۔ انہوں نے کہا کہ ہم تمہارے کہنے پر اپنے معبود نہیں چھوڑیں گے، اور ہمارے کسی معبود نے تمہیں آفت پہنچا دی ہے (11:53-54)۔"
+            },
+            "refs": [
+              "7:66-67",
+              "11:53-54",
+              "26:136-138"
+            ]
+          },
+          {
+            "title": {
+              "en": "Hud's stand",
+              "ur": "ہودؑ کا موقف"
+            },
+            "text": {
+              "en": "Hud called Allah to witness that he was free of what they associated with Him, challenged them all to plot against him, and said he relied on Allah, his Lord and theirs (11:54-56).",
+              "ur": "ہودؑ نے اللہ کو گواہ بنایا کہ وہ ان کے شرک سے بری ہیں، سب کو چیلنج کیا کہ میرے خلاف جو کر سکتے ہو کر لو، اور کہا کہ میں نے اللہ پر بھروسا کیا جو میرا اور تمہارا رب ہے (11:54-56)۔"
+            },
+            "refs": [
+              "11:54-56"
+            ]
+          },
+          {
+            "title": {
+              "en": "The cloud and the wind",
+              "ur": "بادل اور آندھی"
+            },
+            "text": {
+              "en": "They saw a cloud coming towards their valleys and said it would bring them rain; it was the wind carrying a painful punishment (46:24-25). It blew on them for seven nights and eight days, leaving them like hollow palm trunks (69:6-7).",
+              "ur": "انہوں نے اپنی وادیوں کی طرف بادل آتا دیکھا اور کہا کہ یہ ہم پر بارش برسائے گا؛ وہ تو ایک آندھی تھی جس میں دردناک عذاب تھا (46:24-25)۔ وہ سات راتیں اور آٹھ دن ان پر چلتی رہی اور وہ کھجور کے کھوکھلے تنوں کی طرح پڑے رہ گئے (69:6-7)۔"
+            },
+            "refs": [
+              "46:24-26",
+              "69:6-8",
+              "41:16",
+              "54:19-20"
+            ]
+          },
+          {
+            "title": {
+              "en": "Saved by mercy",
+              "ur": "رحمت سے نجات"
+            },
+            "text": {
+              "en": "Allah saved Hud and those with him by mercy from Him and cut off the rest (7:72, 11:58). 'Ad were overtaken by a curse in this world and on the Day of Resurrection (11:60).",
+              "ur": "اللہ نے ہودؑ اور ان کے ساتھیوں کو اپنی رحمت سے بچا لیا اور باقیوں کی جڑ کاٹ دی (7:72، 11:58)۔ عاد پر دنیا میں بھی لعنت پڑی اور قیامت کے دن بھی (11:60)۔"
+            },
+            "refs": [
+              "7:72",
+              "11:58-60"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "One account says Hud died at 464.",
+              "ur": "ایک بیان کے مطابق ہودؑ کی وفات 464 سال کی عمر میں ہوئی۔"
+            },
+            "source": {
+              "title": "Prophet Hud, al-islam.org",
+              "url": "https://al-islam.org/fa/node/38945"
+            }
+          },
+          {
+            "text": {
+              "en": "Another account says he lived about 150 years, and notes that neither the Quran nor Muhammad gave a figure.",
+              "ur": "ایک اور بیان کے مطابق وہ تقریباً 150 سال جیے، اور یہ بھی لکھا ہے کہ قرآن اور نبی ﷺ نے کوئی عدد نہیں بتایا۔"
+            },
+            "source": {
+              "title": "Hud (prophet), Religion Wiki",
+              "url": "https://religion.fandom.com/wiki/Hud_(prophet)"
+            }
+          },
+          {
+            "text": {
+              "en": "A third account says his mission alone lasted 760 years.",
+              "ur": "ایک تیسرے بیان کے مطابق صرف ان کی دعوت 760 سال رہی۔"
+            },
+            "source": {
+              "title": "WikiShia: Prophet Hud",
+              "url": "https://en.wikishia.net/view/Prophet_Hud_(a)"
+            }
+          },
+          {
+            "text": {
+              "en": "His burial place is disputed: the traditional site is Qabr Hud in Hadhramaut, Yemen; a Syrian site is also claimed; and WikiShia names the Ahqaf area.",
+              "ur": "ان کے مدفن میں اختلاف ہے: روایتی مقام یمن کے حضرموت میں قبرِ ہود ہے؛ شام کا ایک مقام بھی بتایا جاتا ہے؛ اور وکی شیعہ احقاف کا علاقہ بتاتا ہے۔"
+            },
+            "source": {
+              "title": "Wikipedia: Qabr Hud",
+              "url": "https://en.wikipedia.org/wiki/Qabr_Hud"
+            }
+          },
+          {
+            "text": {
+              "en": "Hud is sometimes identified with the Hebrew Bible's Eber, but this is debated in Islam.",
+              "ur": "ہودؑ کو بعض اوقات عبرانی بائبل کے عیبر (Eber) سے ملایا جاتا ہے، مگر اسلام میں اس پر اختلاف ہے۔"
+            },
+            "source": {
+              "title": "Wikipedia: Hud (prophet)",
+              "url": "https://en.wikipedia.org/wiki/Hud_(prophet)"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Sent to 'Ad as their brother, to tell them to serve Allah alone (7:65, 11:50).",
+                "ur": "عاد کی طرف ان کے بھائی بن کر بھیجے گئے کہ صرف اللہ کی عبادت کرو (7:65، 11:50)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:65",
+                "11:50"
+              ]
+            },
+            {
+              "text": {
+                "en": "He told them he was a trustworthy messenger and a trustworthy adviser (26:125, 7:68).",
+                "ur": "انہوں نے کہا کہ میں امانت دار رسول اور امانت دار خیر خواہ ہوں (26:125، 7:68)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:125",
+                "7:68"
+              ]
+            },
+            {
+              "text": {
+                "en": "The eleventh surah of the Quran is named after him, though only a small part of it is about him.",
+                "ur": "قرآن کی گیارہویں سورت ان کے نام پر ہے، اگرچہ اس کا تھوڑا سا حصہ ان کے بارے میں ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Hud (prophet)",
+                "url": "https://en.wikipedia.org/wiki/Hud_(prophet)"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He delivered the message he was sent with (46:23) and stood alone against his people (11:54-55).",
+                "ur": "انہوں نے وہ پیغام پہنچایا جس کے ساتھ بھیجے گئے (46:23) اور اپنی قوم کے سامنے اکیلے کھڑے رہے (11:54-55)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "46:23",
+                "11:54-55"
+              ]
+            },
+            {
+              "text": {
+                "en": "He and those with him were saved by Allah's mercy (7:72, 11:58).",
+                "ur": "وہ اور ان کے ساتھی اللہ کی رحمت سے بچائے گئے (7:72، 11:58)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:72",
+                "11:58"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The Quran records no sign given to Hud; his people said he had brought no clear proof (11:53).",
+                "ur": "قرآن میں ہودؑ کو دی گئی کسی نشانی کا ذکر نہیں؛ ان کی قوم نے کہا کہ تم کوئی کھلی دلیل نہیں لائے (11:53)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:53"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "No formal dua of Hud is recorded. His recorded words of trust: I have relied on Allah, my Lord and your Lord; no creature but He holds it by the forelock; my Lord is on a straight path (11:56).",
+                "ur": "ہودؑ کی کوئی باقاعدہ دعا مذکور نہیں۔ ان کے توکل کے الفاظ نقل ہیں: میں نے اللہ پر بھروسا کیا جو میرا اور تمہارا رب ہے؛ کوئی جاندار نہیں جسے وہ پیشانی سے نہ پکڑے ہو؛ بے شک میرا رب سیدھی راہ پر ہے (11:56)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:54-56"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Serve Allah; you have no god but Him (7:65).",
+                "ur": "اللہ کی عبادت کرو؛ اس کے سوا تمہارا کوئی معبود نہیں (7:65)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:65"
+              ]
+            },
+            {
+              "text": {
+                "en": "Remember that Allah made you successors after Nuh's people and increased you in stature (7:69).",
+                "ur": "یاد کرو کہ اللہ نے تمہیں قومِ نوح کے بعد جانشین بنایا اور جسمانی طور پر بڑھایا (7:69)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:69"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask forgiveness of your Lord and turn to Him in repentance (11:52).",
+                "ur": "اپنے رب سے مغفرت مانگو، پھر اس کی طرف رجوع کرو (11:52)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:52"
+              ]
+            },
+            {
+              "text": {
+                "en": "Do not turn away as criminals (11:52); do not build for show and seize people harshly (26:128-130).",
+                "ur": "مجرم بن کر منہ نہ پھیرو (11:52)؛ نمود کے لیے عمارتیں نہ بناؤ اور لوگوں کو سختی سے نہ پکڑو (26:128-130)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:52",
+                "26:128-130"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. The conflict was with his people, who called him foolish and a liar (7:66) and said their gods had harmed him (11:54).",
+                "ur": "کوئی جنگ نہیں۔ کشمکش قوم سے تھی جس نے انہیں بے وقوف اور جھوٹا کہا (7:66) اور کہا کہ ہمارے معبودوں نے انہیں آفت پہنچائی (11:54)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:66",
+                "11:54"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "Those who believed with him were saved (7:72, 11:58, 41:18).",
+                "ur": "جو ان کے ساتھ ایمان لائے وہ بچائے گئے (7:72، 11:58، 41:18)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:72",
+                "11:58",
+                "41:18"
+              ]
+            },
+            {
+              "text": {
+                "en": "One account says he settled in Hadhramaut with four thousand believers.",
+                "ur": "ایک بیان کے مطابق وہ چار ہزار مومنوں کے ساتھ حضرموت میں آباد ہوئے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Prophet Hud, al-islam.org",
+                "url": "https://al-islam.org/fa/node/38945"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "In one account he traded in the early part of his life.",
+                "ur": "ایک بیان کے مطابق ان کی ابتدائی زندگی تجارت میں گزری۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Prophet Hud, al-islam.org",
+                "url": "https://al-islam.org/fa/node/38945"
+              }
+            },
+            {
+              "text": {
+                "en": "Tradition says he was a descendant of Nuh.",
+                "ur": "روایت کے مطابق وہ نوحؑ کی نسل سے تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Hud",
+                "url": "https://en.wikishia.net/view/Hud_(a)"
+              }
+            },
+            {
+              "text": {
+                "en": "Some accounts say he was appointed a prophet at forty.",
+                "ur": "بعض بیانات کے مطابق انہیں چالیس سال کی عمر میں نبوت ملی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Hud",
+                "url": "https://en.wikishia.net/view/Hud_(a)"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:58"
+              ]
+            },
+            {
+              "text": {
+                "en": "The traditional burial site is Qabr Hud in Hadhramaut, Yemen.",
+                "ur": "روایتی مدفن یمن کے حضرموت میں قبرِ ہود ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Qabr Hud",
+                "url": "https://en.wikipedia.org/wiki/Qabr_Hud"
+              }
+            },
+            {
+              "text": {
+                "en": "One account says he died at 464; the Quran and Muhammad gave no figure.",
+                "ur": "ایک بیان کے مطابق ان کی وفات 464 سال کی عمر میں ہوئی؛ قرآن اور نبی ﷺ نے کوئی عدد نہیں بتایا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Prophet Hud, al-islam.org",
+                "url": "https://al-islam.org/fa/node/38945"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "His people were called the people of Hud (11:60), and 'Ad's fate is repeated as a warning (41:15-16, 69:6-8).",
+                "ur": "ان کی قوم کو قومِ ہود کہا گیا (11:60) اور عاد کا انجام بار بار تنبیہ کے طور پر آیا (41:15-16، 69:6-8)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:60",
+                "41:15-16",
+                "69:6-8"
+              ]
+            },
+            {
+              "text": {
+                "en": "The story of Hud and 'Ad is told in the Quran and, according to some, not in earlier scripture.",
+                "ur": "ہودؑ اور عاد کا قصہ قرآن میں ہے، اور بعض کے نزدیک پچھلی کتابوں میں نہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Hud",
+                "url": "https://en.wikishia.net/view/Hud_(a)"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "salih",
@@ -1137,7 +1580,442 @@
         "en": "Sent to Thamud, described as 'their brother Salih' (11:61). The she-camel of Allah was a sign for them (11:64); they hamstrung her, and he gave them three days (11:65).",
         "ur": "قومِ ثمود کی طرف بھیجے گئے، جنہیں ان کا بھائی کہا گیا (11:61)۔ اللہ کی اونٹنی ان کے لیے نشانی تھی (11:64)؛ قوم نے اس کی کونچیں کاٹ دیں تو انہوں نے تین دن کی مہلت دی (11:65)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: She-camel of God",
+            "url": "https://en.wikipedia.org/wiki/She-camel_of_God"
+          },
+          {
+            "title": "Wikiwand: Saleh (prophet)",
+            "url": "https://www.wikiwand.com/en/Saleh_(prophet)"
+          },
+          {
+            "title": "WikiShia: Tribe of Salih",
+            "url": "https://en.wikishia.net/view/Tribe_of_Salih"
+          }
+        ],
+        "surahs": [
+          7,
+          11,
+          15,
+          26,
+          27,
+          54,
+          91
+        ],
+        "place": {
+          "text": {
+            "en": "Al-Hijr, in north-west Arabia, where the people of Thamud lived.",
+            "ur": "الحجر، شمال مغربی عرب میں، جہاں ثمود کی قوم رہتی تھی۔"
+          },
+          "refs": [
+            "15:80-84"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Sent to Thamud",
+              "ur": "ثمود کی طرف رسالت"
+            },
+            "text": {
+              "en": "Salih was sent to Thamud as their brother, to tell them to serve Allah (7:73, 11:61). He told them he was a trustworthy messenger, asked no payment, and reminded them that Allah made them successors after 'Ad (26:143-145, 7:74).",
+              "ur": "صالحؑ ثمود کی طرف ان کے بھائی بن کر بھیجے گئے کہ اللہ کی عبادت کرو (7:73، 11:61)۔ انہوں نے کہا کہ میں امانت دار رسول ہوں، کوئی اجر نہیں مانگتا، اور یاد دلایا کہ اللہ نے تمہیں عاد کے بعد جانشین بنایا (26:143-145، 7:74)۔"
+            },
+            "refs": [
+              "7:73-74",
+              "11:61-63",
+              "26:141-152"
+            ]
+          },
+          {
+            "title": {
+              "en": "The she-camel",
+              "ur": "اونٹنی"
+            },
+            "text": {
+              "en": "The people asked for a sign, and the she-camel of Allah was sent as a sign and a trial. They were told to let her graze on Allah's land and not harm her, and that water would be shared, one day for her and one for them (7:73, 26:155, 54:27-28).",
+              "ur": "قوم نے نشانی مانگی تو اللہ کی اونٹنی بھیجی گئی بطور نشانی اور آزمائش۔ انہیں کہا گیا کہ اسے اللہ کی زمین میں چرنے دو اور تکلیف نہ دو، اور پانی کی باری مقرر ہوئی، ایک دن اس کا اور ایک دن ان کا (7:73، 26:155، 54:27-28)۔"
+            },
+            "refs": [
+              "7:73",
+              "26:154-156",
+              "54:27-28",
+              "17:59"
+            ]
+          },
+          {
+            "title": {
+              "en": "Arrogance and a plot",
+              "ur": "تکبر اور سازش"
+            },
+            "text": {
+              "en": "The arrogant chiefs asked the believers whether they really knew Salih was sent, and the believers said they believed (7:75-76). Nine men in the city who spread corruption plotted to attack Salih and his family at night (27:48-49).",
+              "ur": "متکبر سرداروں نے مومنوں سے پوچھا کہ کیا تم جانتے ہو صالحؑ بھیجے گئے ہیں، مومنوں نے کہا ہم ایمان لائے (7:75-76)۔ شہر میں فساد پھیلانے والے نو آدمیوں نے رات کو صالحؑ اور ان کے گھر والوں پر حملے کی سازش کی (27:48-49)۔"
+            },
+            "refs": [
+              "7:75-76",
+              "27:45-53"
+            ]
+          },
+          {
+            "title": {
+              "en": "The she-camel is killed",
+              "ur": "اونٹنی کو مار ڈالنا"
+            },
+            "text": {
+              "en": "They killed the she-camel and defied their Lord's command, and said: bring what you threaten us with (7:77). The most wretched among them went forth to do it (91:12-14, 54:29).",
+              "ur": "انہوں نے اونٹنی کو مار ڈالا اور اپنے رب کے حکم سے سرکشی کی، اور کہا کہ لے آؤ جس کی دھمکی دیتے ہو (7:77)۔ ان میں کا سب سے بدبخت اٹھ کھڑا ہوا (91:12-14، 54:29)۔"
+            },
+            "refs": [
+              "7:77",
+              "54:29-31",
+              "91:12-14"
+            ]
+          },
+          {
+            "title": {
+              "en": "Three days, and the blast",
+              "ur": "تین دن اور چیخ"
+            },
+            "text": {
+              "en": "Salih told them to enjoy themselves in their homes for three days (11:65). A blast seized the wrongdoers and they lay lifeless in their homes (11:67, 7:78).",
+              "ur": "صالحؑ نے کہا کہ اپنے گھروں میں تین دن مزے کر لو (11:65)۔ چیخ نے ظالموں کو آ لیا اور وہ اپنے گھروں میں اوندھے پڑے رہ گئے (11:67، 7:78)۔"
+            },
+            "refs": [
+              "11:65-68",
+              "7:78",
+              "54:31",
+              "91:14-15"
+            ]
+          },
+          {
+            "title": {
+              "en": "Salih turns away",
+              "ur": "صالحؑ کا رخ موڑنا"
+            },
+            "text": {
+              "en": "Salih turned away from them and said he had delivered his Lord's message and given them advice, but they did not like those who advise (7:79). Allah saved those who believed and feared Him (27:53).",
+              "ur": "صالحؑ ان سے رخ موڑ کر بولے کہ میں نے اپنے رب کا پیغام پہنچایا اور تمہیں نصیحت کی، مگر تم نصیحت کرنے والوں کو پسند نہیں کرتے (7:79)۔ اللہ نے ایمان لانے والوں اور ڈرنے والوں کو بچا لیا (27:53)۔"
+            },
+            "refs": [
+              "7:79",
+              "27:53"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "The Quran does not say how long Salih lived or where he is buried, and the sources we used give no reliable figure for either.",
+              "ur": "قرآن نہیں بتاتا کہ صالحؑ کتنا جیے اور کہاں مدفون ہیں، اور ہمارے استعمال کردہ ماخذ دونوں کے لیے کوئی قابلِ اعتماد بیان نہیں دیتے۔"
+            },
+            "source": {
+              "title": "Wikiwand: Saleh (prophet)",
+              "url": "https://www.wikiwand.com/en/Saleh_(prophet)"
+            }
+          },
+          {
+            "text": {
+              "en": "According to hadiths, the people asked Salih to bring a she-camel out of a mountain; the Quran itself only says the she-camel was sent as a sign.",
+              "ur": "احادیث کے مطابق قوم نے صالحؑ سے پہاڑ سے اونٹنی نکالنے کا مطالبہ کیا؛ قرآن صرف یہ کہتا ہے کہ اونٹنی نشانی بنا کر بھیجی گئی۔"
+            },
+            "source": {
+              "title": "WikiShia: Tribe of Salih",
+              "url": "https://en.wikishia.net/view/Tribe_of_Salih"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Sent to Thamud as their brother, to tell them to worship Allah, who had given them a clear proof (7:73).",
+                "ur": "ثمود کی طرف ان کے بھائی بن کر بھیجے گئے کہ اللہ کی عبادت کرو، جس نے تمہیں کھلی دلیل دی (7:73)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:73"
+              ]
+            },
+            {
+              "text": {
+                "en": "He said he was a trustworthy messenger and asked no reward (26:143-145).",
+                "ur": "انہوں نے کہا کہ میں امانت دار رسول ہوں اور کوئی اجر نہیں مانگتا (26:143-145)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:143-145"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He delivered the message and advised his people (7:79).",
+                "ur": "انہوں نے پیغام پہنچایا اور قوم کو نصیحت کی (7:79)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:79"
+              ]
+            },
+            {
+              "text": {
+                "en": "He and the believers were saved from the punishment (27:53, 11:66).",
+                "ur": "وہ اور ایمان والے عذاب سے بچائے گئے (27:53، 11:66)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:53",
+                "11:66"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The she-camel of Allah, sent as a sign and a trial, drank water on her day (7:73, 26:155, 54:27).",
+                "ur": "اللہ کی اونٹنی، جو نشانی اور آزمائش بنا کر بھیجی گئی، اپنی باری کے دن پانی پیتی تھی (7:73، 26:155، 54:27)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:73",
+                "26:155",
+                "54:27"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "No formal dua of Salih is recorded. His words of hope: my Lord is near and responsive (11:61).",
+                "ur": "صالحؑ کی کوئی باقاعدہ دعا مذکور نہیں۔ ان کے امید کے الفاظ: بے شک میرا رب قریب اور دعا قبول کرنے والا ہے (11:61)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:61"
+              ],
+              "kind": "guidance"
+            },
+            {
+              "text": {
+                "en": "He asked who would help him against Allah if he disobeyed Him (11:63).",
+                "ur": "انہوں نے کہا کہ اگر میں اللہ کی نافرمانی کروں تو اس کے مقابل میری مدد کون کرے گا (11:63)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:63"
+              ],
+              "kind": "hardship"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Worship Allah; do not harm the she-camel (7:73).",
+                "ur": "اللہ کی عبادت کرو؛ اونٹنی کو تکلیف نہ دو (7:73)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:73"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask His forgiveness, then turn to Him in repentance (11:61).",
+                "ur": "اس سے مغفرت مانگو، پھر اس کی طرف لوٹو (11:61)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:61"
+              ]
+            },
+            {
+              "text": {
+                "en": "Do not obey the transgressors who spread corruption (26:151-152).",
+                "ur": "حد سے بڑھنے والوں کی بات نہ مانو جو فساد پھیلاتے ہیں (26:151-152)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:151-152"
+              ]
+            },
+            {
+              "text": {
+                "en": "Remember that Allah made you successors after 'Ad (7:74).",
+                "ur": "یاد کرو کہ اللہ نے تمہیں عاد کے بعد جانشین بنایا (7:74)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:74"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. His people rejected him, killed the she-camel (7:77), and nine men plotted to kill him and his family (27:48-49).",
+                "ur": "کوئی جنگ نہیں۔ قوم نے انکار کیا، اونٹنی کو مار ڈالا (7:77) اور نو آدمیوں نے ان کے اور ان کے گھر والوں کے قتل کی سازش کی (27:48-49)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:77",
+                "27:48-49"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said the man who hamstrung the she-camel was a man of honour and power in his nation, like Abu Zam'a.",
+                "ur": "نبی ﷺ نے فرمایا کہ جس نے اونٹنی کی کونچیں کاٹیں وہ اپنی قوم میں عزت اور طاقت والا آدمی تھا، ابو زمعہ کی طرح۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari, Book of Prophets, chapter on Thamud (hadithunlocked.com)",
+                "url": "https://hadithunlocked.com/bukhari/60/17"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "The believers who followed him, whom the arrogant chiefs mocked (7:75-76) and Allah saved (27:53).",
+                "ur": "وہ مومن جو ان کے ساتھ تھے، جنہیں متکبر سرداروں نے حقیر جانا (7:75-76) اور اللہ نے بچایا (27:53)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:75-76",
+                "27:53"
+              ]
+            },
+            {
+              "text": {
+                "en": "His family, whom the nine plotters meant to attack (27:49).",
+                "ur": "ان کا خاندان، جس پر نو سازشی حملہ کرنا چاہتے تھے (27:49)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "27:49"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "According to Islamic historical sources, Salih's prophethood came before Abraham's.",
+                "ur": "اسلامی تاریخی ماخذ کے مطابق صالحؑ کی نبوت ابراہیمؑ سے پہلے کی تھی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Tribe of Salih",
+                "url": "https://en.wikishia.net/view/Tribe_of_Salih"
+              }
+            },
+            {
+              "text": {
+                "en": "Al-Hijr is today the archaeological site of Mada'in Salih, recognised by UNESCO.",
+                "ur": "الحجر آج مدائنِ صالح کا آثارِ قدیمہ مقام ہے جسے یونیسکو نے تسلیم کیا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: She-camel of God",
+                "url": "https://en.wikipedia.org/wiki/She-camel_of_God"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death; it says he turned away from them after the punishment (7:79).",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا؛ صرف یہ کہتا ہے کہ عذاب کے بعد وہ ان سے رخ موڑ کر چلے گئے (7:79)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:79"
+              ]
+            },
+            {
+              "text": {
+                "en": "Salih and the few believers who followed him are said to have survived the destruction of Al-Hijr.",
+                "ur": "کہا جاتا ہے کہ صالحؑ اور چند ماننے والے الحجر کی تباہی سے بچ گئے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Saleh (prophet)",
+                "url": "https://www.wikiwand.com/en/Saleh_(prophet)"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Passing Al-Hijr on the way to Tabuk, the Prophet ﷺ said: do not enter the dwellings of those who wronged themselves, unless you enter weeping, lest what struck them strike you. He covered his head and quickened his pace until he crossed the valley.",
+                "ur": "تبوک کے راستے میں الحجر سے گزرتے ہوئے نبی ﷺ نے فرمایا: ان لوگوں کے گھروں میں داخل نہ ہو جنہوں نے اپنے اوپر ظلم کیا، مگر روتے ہوئے، کہیں تم پر وہی نہ آ پڑے جو ان پر آیا۔ آپ ﷺ نے سر ڈھانپا اور تیزی سے چلتے ہوئے وادی پار کر لی۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 4419 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:4419"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "In another report he covered his face with his cloak while on his mount.",
+                "ur": "ایک اور روایت میں ہے کہ آپ ﷺ نے اپنی سواری پر چادر سے چہرہ ڈھانپ لیا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3380 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3380"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "He ordered the people to pour out the water taken from those wells, and to take water from the well the she-camel used to drink from.",
+                "ur": "آپ ﷺ نے حکم دیا کہ ان کنوؤں سے لیا ہوا پانی بہا دو، اور اس کنویں سے پانی لو جس سے اونٹنی پیتی تھی۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari, Book of Prophets, chapter on Thamud (hadithunlocked.com)",
+                "url": "https://hadithunlocked.com/bukhari/60/17"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The story is told in several surahs and the she-camel is a lasting sign (7:73-79, 11:61-68, 26:141-159, 54:23-32, 91:11-15).",
+                "ur": "یہ قصہ کئی سورتوں میں آیا ہے اور اونٹنی ایک دائمی نشانی ہے (7:73-79، 11:61-68، 26:141-159، 54:23-32، 91:11-15)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:73-79",
+                "11:61-68",
+                "26:141-159",
+                "54:23-32",
+                "91:11-15"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "ibrahim",
@@ -1903,7 +2781,488 @@
             "url": "https://islamtics.com/prophet-stories/"
           }
         }
-      ]
+      ],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Lot in Islam",
+            "url": "https://en.wikipedia.org/wiki/Lot_in_Islam"
+          },
+          {
+            "title": "WikiShia: Lut",
+            "url": "https://en.wikishia.net/view/Lut"
+          },
+          {
+            "title": "Lot (Lut) in the Quran, Routledge Encyclopaedia chapter",
+            "url": "https://www.taylorfrancis.com/books/9780203176443/chapters/10.4324/9780203176443-57"
+          }
+        ],
+        "surahs": [
+          7,
+          11,
+          15,
+          21,
+          26,
+          27,
+          29,
+          37,
+          51,
+          54,
+          66
+        ],
+        "place": {
+          "text": {
+            "en": "The city of Sodom, which tradition places in the Dead Sea region; he had come from the land of Ibrahim.",
+            "ur": "سدوم کا شہر، جسے روایت بحیرۂ مردار کے علاقے میں بتاتی ہے؛ وہ ابراہیمؑ کی سرزمین سے آئے تھے۔"
+          },
+          "refs": [
+            "21:74",
+            "29:31",
+            "15:76-77"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Believing with Ibrahim",
+              "ur": "ابراہیمؑ پر ایمان"
+            },
+            "text": {
+              "en": "Lut believed in Ibrahim, who said he would emigrate to his Lord (29:26). Allah delivered them to the land He had blessed (21:71).",
+              "ur": "لوطؑ ابراہیمؑ پر ایمان لائے، جنہوں نے کہا کہ میں اپنے رب کی طرف ہجرت کرتا ہوں (29:26)۔ اللہ نے انہیں اس سرزمین کی طرف نجات دی جس میں برکت رکھی تھی (21:71)۔"
+            },
+            "refs": [
+              "29:26",
+              "21:71"
+            ]
+          },
+          {
+            "title": {
+              "en": "Sent to his people",
+              "ur": "اپنی قوم کی طرف رسالت"
+            },
+            "text": {
+              "en": "Lut was given judgement and knowledge (21:74). He told his people to fear Allah and obey him, asked no reward, and rebuked them for an act no one in the worlds had done before them (26:161-166, 7:80-81).",
+              "ur": "لوطؑ کو حکمت اور علم دیا گیا (21:74)۔ انہوں نے قوم سے کہا کہ اللہ سے ڈرو اور میری اطاعت کرو، کوئی اجر نہیں مانگتا، اور انہیں اس فحش کام پر ٹوکا جو ان سے پہلے جہانوں میں کسی نے نہ کیا (26:161-166، 7:80-81)۔"
+            },
+            "refs": [
+              "21:74",
+              "26:160-166",
+              "7:80-81",
+              "29:28-29"
+            ]
+          },
+          {
+            "title": {
+              "en": "Their answer",
+              "ur": "ان کا جواب"
+            },
+            "text": {
+              "en": "They said: expel Lut's family from your town, they are people who keep themselves pure (7:82). They threatened him with expulsion (26:167).",
+              "ur": "انہوں نے کہا کہ لوط کے گھر والوں کو اپنی بستی سے نکال دو، یہ لوگ بڑے پاک بنتے ہیں (7:82)۔ انہوں نے انہیں جلاوطن کرنے کی دھمکی دی (26:167)۔"
+            },
+            "refs": [
+              "7:82",
+              "26:167-168",
+              "27:56"
+            ]
+          },
+          {
+            "title": {
+              "en": "The angels visit Ibrahim, then Lut",
+              "ur": "فرشتے ابراہیمؑ کے پاس، پھر لوطؑ کے پاس"
+            },
+            "text": {
+              "en": "The messenger angels came to Ibrahim with news of a son and told him they were sent to a guilty people (11:69-76, 15:57-60, 51:31-34). Ibrahim pleaded for Lut's people and was told the command had come (11:74-76).",
+              "ur": "فرشتے ابراہیمؑ کے پاس بیٹے کی خوشخبری لے کر آئے اور بتایا کہ ہمیں مجرم قوم کی طرف بھیجا گیا ہے (11:69-76، 15:57-60، 51:31-34)۔ ابراہیمؑ نے لوطؑ کی قوم کے بارے میں بحث کی تو بتایا گیا کہ حکم آ چکا ہے (11:74-76)۔"
+            },
+            "refs": [
+              "11:69-76",
+              "15:57-60",
+              "51:31-34",
+              "29:31-32"
+            ]
+          },
+          {
+            "title": {
+              "en": "Guests and the crowd",
+              "ur": "مہمان اور ہجوم"
+            },
+            "text": {
+              "en": "Lut was distressed for his guests and said it was a terrible day (11:77). His people came rushing. He told them to fear Allah and not disgrace him in front of his guests (11:78), and said: if only I had strength against you or a strong support (11:80). The angels told him they were messengers of his Lord and the crowd could not reach him (11:81).",
+              "ur": "لوطؑ اپنے مہمانوں کی وجہ سے پریشان ہوئے اور کہا کہ یہ سخت دن ہے (11:77)۔ ان کی قوم دوڑتی ہوئی آئی۔ انہوں نے کہا کہ اللہ سے ڈرو اور مہمانوں کے سامنے مجھے رسوا نہ کرو (11:78)، اور کہا: کاش مجھ میں تم پر قابو پانے کی طاقت ہوتی یا کوئی مضبوط سہارا ہوتا (11:80)۔ فرشتوں نے بتایا کہ ہم تمہارے رب کے بھیجے ہوئے ہیں، یہ تم تک نہیں پہنچ سکیں گے (11:81)۔"
+            },
+            "refs": [
+              "11:77-81",
+              "15:61-71"
+            ]
+          },
+          {
+            "title": {
+              "en": "The night departure and punishment",
+              "ur": "رات کا نکلنا اور عذاب"
+            },
+            "text": {
+              "en": "Lut was told to leave with his family at night except his wife, and not to look back (11:81). The town was turned upside down and a rain of baked clay fell (11:82, 15:73-74), leaving a sign on a standing road (15:76-77).",
+              "ur": "لوطؑ کو حکم ہوا کہ رات کو اپنے گھر والوں کے ساتھ نکلو سوائے بیوی کے، اور پیچھے مڑ کر نہ دیکھو (11:81)۔ بستی کو الٹ دیا گیا اور پکی مٹی کے پتھروں کی بارش ہوئی (11:82، 15:73-74)، اور ایک آباد راستے پر نشانی باقی رہ گئی (15:76-77)۔"
+            },
+            "refs": [
+              "11:81-83",
+              "15:73-77",
+              "26:170-173",
+              "54:34-38"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "The Bible and the Quran differ on Lut's wife and family: Genesis has Lot's wife turn to a pillar of salt (Genesis 19) and later describes Lot with his daughters (Genesis 19:30-38), which conflicts with the Islamic belief that prophets are sinless; the Quran says his wife was among those who stayed behind and betrayed him (7:83, 66:10).",
+              "ur": "لوطؑ کی بیوی اور گھر والوں کے بارے میں بائبل اور قرآن میں فرق ہے: پیدائش (Genesis) میں لوط کی بیوی نمک کا ستون بن جاتی ہے (باب 19) اور بعد میں لوط کو بیٹیوں کے ساتھ بیان کیا گیا ہے (19:30-38)، جو انبیاء کے معصوم ہونے کے اسلامی عقیدے سے ٹکراتا ہے؛ قرآن کہتا ہے کہ ان کی بیوی پیچھے رہ جانے والوں میں تھی اور اس نے خیانت کی (7:83، 66:10)۔"
+            },
+            "source": {
+              "title": "WikiShia: Lut",
+              "url": "https://en.wikishia.net/view/Lut"
+            }
+          },
+          {
+            "text": {
+              "en": "The Quran does not name the cities; Genesis names Sodom and Gomorrah and says they were destroyed by sulphur and fire (Genesis 19:24).",
+              "ur": "قرآن بستیوں کے نام نہیں لیتا؛ پیدائش (Genesis) سدوم اور عمورہ کے نام لیتی ہے اور کہتی ہے کہ وہ گندھک اور آگ سے تباہ ہوئے (19:24)۔"
+            },
+            "source": {
+              "title": "Britannica: Sodom and Gomorrah",
+              "url": "https://www.britannica.com/EBchecked/topic/552322"
+            }
+          },
+          {
+            "text": {
+              "en": "His offer of his daughters (11:78, 15:71) is understood by some as pointing his people to lawful marriage with women, since a prophet is like a father to his people.",
+              "ur": "ان کا اپنی بیٹیوں کا ذکر (11:78، 15:71) بعض کے نزدیک قوم کو عورتوں سے جائز نکاح کی طرف توجہ دلانا ہے، کیونکہ نبی اپنی قوم کا باپ ہوتا ہے۔"
+            },
+            "source": {
+              "title": "Wikipedia: Lot in Islam",
+              "url": "https://en.wikipedia.org/wiki/Lot_in_Islam"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Allah gave him judgement and knowledge (21:74), and preferred him over the worlds (6:86).",
+                "ur": "اللہ نے انہیں حکمت اور علم دیا (21:74) اور انہیں تمام جہانوں پر فضیلت دی (6:86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:74",
+                "6:86"
+              ]
+            },
+            {
+              "text": {
+                "en": "Sent to his people, whom he called his brothers, as a trustworthy messenger (26:160-162).",
+                "ur": "اپنی قوم کی طرف بھیجے گئے، جنہیں وہ اپنے بھائی کہتے تھے، امانت دار رسول کے طور پر (26:160-162)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:160-162"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslim commentators say he was Ibrahim's nephew, son of his brother Haran, who travelled with him and settled in Sodom.",
+                "ur": "مسلم مفسرین کہتے ہیں کہ وہ ابراہیمؑ کے بھتیجے، ہاران کے بیٹے، تھے جو ان کے ساتھ سفر کر کے سدوم میں آباد ہوئے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Lot (Lut) in the Quran, Routledge Encyclopaedia chapter",
+                "url": "https://www.taylorfrancis.com/books/9780203176443/chapters/10.4324/9780203176443-57"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He called his people to fear Allah and refused any reward (26:163-164).",
+                "ur": "انہوں نے قوم کو اللہ سے ڈرنے کی دعوت دی اور کوئی اجر لینے سے انکار کیا (26:163-164)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:163-164"
+              ]
+            },
+            {
+              "text": {
+                "en": "He and his family, except his wife, were saved (26:170-171, 7:83).",
+                "ur": "وہ اور ان کے گھر والے، سوائے بیوی کے، بچائے گئے (26:170-171، 7:83)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:170-171",
+                "7:83"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The Quran records no sign given to Lut; the angels, not his own power, protected him (11:81).",
+                "ur": "قرآن میں لوطؑ کو دی گئی کسی نشانی کا ذکر نہیں؛ ان کی حفاظت فرشتوں نے کی، ان کی اپنی طاقت نے نہیں (11:81)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:81"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "My Lord, save me and my family from what they do (26:169).",
+                "ur": "اے میرے رب، مجھے اور میرے گھر والوں کو ان کے کاموں سے بچا (26:169)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:169"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas of Prophet Lut, Quran.com",
+                "url": "https://quran.com/duas/prophet-lut"
+              }
+            },
+            {
+              "text": {
+                "en": "My Lord, help me against the corrupting people (29:30).",
+                "ur": "اے میرے رب، فساد کرنے والی قوم کے خلاف میری مدد فرما (29:30)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "29:30"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas of Prophet Lut, Quran.com",
+                "url": "https://quran.com/duas/prophet-lut"
+              }
+            },
+            {
+              "text": {
+                "en": "If only I had strength to resist you or a strong support (11:80).",
+                "ur": "کاش مجھ میں تم پر قابو پانے کی طاقت ہوتی یا کوئی مضبوط سہارا ہوتا (11:80)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:80"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said of Lut: may Allah forgive him, he wanted to have a powerful support.",
+                "ur": "نبی ﷺ نے لوطؑ کے بارے میں فرمایا: اللہ لوط کو بخشے، وہ مضبوط سہارا چاہتے تھے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3375 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3375"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              },
+              "kind": "hardship"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Fear Allah and obey me; I ask no reward for it (26:163-164).",
+                "ur": "اللہ سے ڈرو اور میری اطاعت کرو؛ میں اس پر کوئی اجر نہیں مانگتا (26:163-164)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:163-164"
+              ]
+            },
+            {
+              "text": {
+                "en": "He rebuked an act no one in the worlds had done before them (7:80, 26:165-166).",
+                "ur": "انہوں نے اس فحش کام پر ٹوکا جو ان سے پہلے جہانوں میں کسی نے نہ کیا تھا (7:80، 26:165-166)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:80",
+                "26:165-166"
+              ]
+            },
+            {
+              "text": {
+                "en": "Fear Allah and do not disgrace me in front of my guests (11:78).",
+                "ur": "اللہ سے ڈرو اور میرے مہمانوں کے بارے میں مجھے رسوا نہ کرو (11:78)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:78"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ added that after Lut, Allah sent every prophet among a strong people of his own.",
+                "ur": "نبی ﷺ نے مزید فرمایا کہ لوطؑ کے بعد اللہ نے جو نبی بھی بھیجا اسے اس کی قوم کے مضبوط گروہ میں بھیجا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Mention of the Prophet Lut, al-Fath al-Rabbani (tohed.com)",
+                "url": "https://en.tohed.com/hadith/al-fath-al-rabbani/chapter/1618/sub/50674"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. His conflict was with his people, who threatened to expel him and his family (7:82, 26:167).",
+                "ur": "کوئی جنگ نہیں۔ ان کی کشمکش اپنی قوم سے تھی جس نے انہیں اور ان کے گھر والوں کو نکالنے کی دھمکی دی (7:82، 26:167)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:82",
+                "26:167"
+              ]
+            },
+            {
+              "text": {
+                "en": "His wife, who betrayed him though married to a righteous servant (66:10).",
+                "ur": "ان کی بیوی، جس نے نیک بندے کے نکاح میں ہوتے ہوئے خیانت کی (66:10)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "66:10"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "Ibrahim, whom he believed and travelled with (29:26, 11:74-76).",
+                "ur": "ابراہیمؑ، جن پر وہ ایمان لائے اور جن کے ساتھ سفر کیا (29:26، 11:74-76)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "29:26",
+                "11:74-76"
+              ]
+            },
+            {
+              "text": {
+                "en": "The angels who came to him as guests and delivered him (11:81).",
+                "ur": "وہ فرشتے جو مہمان بن کر آئے اور انہیں بچایا (11:81)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:81"
+              ]
+            },
+            {
+              "text": {
+                "en": "Only one household of Muslims was found there (51:35-36).",
+                "ur": "وہاں صرف ایک گھرانہ مسلمانوں کا ملا (51:35-36)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "51:35-36"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Genesis tells of Lot journeying with his uncle Abraham, being taken captive in Genesis 14, and living in Sodom (Genesis 11-14, 19).",
+                "ur": "پیدائش (Genesis) میں لوط کا اپنے چچا ابراہیمؑ کے ساتھ سفر، باب 14 میں قید، اور سدوم میں قیام مذکور ہے (باب 11 تا 14، 19)۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Lot in Islam",
+                "url": "https://en.wikipedia.org/wiki/Lot_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "Islamic tradition says he was commissioned to the cities of Sodom and Gomorrah.",
+                "ur": "اسلامی روایت کے مطابق انہیں سدوم اور عمورہ کی بستیوں کی طرف بھیجا گیا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Lot in Islam",
+                "url": "https://en.wikipedia.org/wiki/Lot_in_Islam"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death. The last it records of him is his rescue (26:170-171).",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔ ان کے بارے میں آخری بات ان کی نجات ہے (26:170-171)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:170-171"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis continues his story after the destruction (Genesis 19:30-38), in a passage that conflicts with the Islamic belief that prophets are sinless.",
+                "ur": "پیدائش (Genesis) تباہی کے بعد بھی ان کا قصہ جاری رکھتی ہے (19:30-38)، ایک ایسے حصے میں جو انبیاء کے معصوم ہونے کے اسلامی عقیدے سے ٹکراتا ہے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "WikiShia: Lut",
+                "url": "https://en.wikishia.net/view/Lut"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "The Quran draws on his wife as an example for disbelievers (66:10).",
+                "ur": "قرآن ان کی بیوی کو کافروں کے لیے مثال بناتا ہے (66:10)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "66:10"
+              ]
+            },
+            {
+              "text": {
+                "en": "The ruins are a sign for those who believe (15:75-77, 29:35).",
+                "ur": "ان کے کھنڈر ایمان والوں کے لیے نشانی ہیں (15:75-77، 29:35)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "15:75-77",
+                "29:35"
+              ]
+            },
+            {
+              "text": {
+                "en": "Lut is named twenty-seven times in the Quran, with several long passages telling his story.",
+                "ur": "قرآن میں لوطؑ کا نام ستائیس بار آیا ہے اور کئی طویل مقامات پر ان کا قصہ بیان ہوا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Lot (Lut) in the Quran, Routledge Encyclopaedia chapter",
+                "url": "https://www.taylorfrancis.com/books/9780203176443/chapters/10.4324/9780203176443-57"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "ismail",
@@ -3126,7 +4485,439 @@
         "en": "Sent to the people of Madyan, 'their brother Shuayb', calling them to worship Allah alone (11:84) and reproaching them for dishonest weights and measures (11:84-86).",
         "ur": "اہلِ مدین کی طرف بھیجے گئے، جنہیں ان کا بھائی کہا گیا؛ انہوں نے اللہ ہی کی عبادت کی دعوت دی (11:84) اور ناپ تول میں بددیانتی پر انہیں ٹوکا (11:84-86)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Shuayb",
+            "url": "https://www.Wikipedia.org/wiki/Shuayb"
+          },
+          {
+            "title": "WikiShia: Shu'ayb",
+            "url": "https://en.wikishia.net/view/Prophet_Shuaib_(a)"
+          },
+          {
+            "title": "Story of Shuayb and the land of Madyan (Ibn Kathir), Quran.com",
+            "url": "https://quran.com/al-aaraf/85"
+          }
+        ],
+        "surahs": [
+          7,
+          11,
+          15,
+          26,
+          28,
+          29
+        ],
+        "place": {
+          "text": {
+            "en": "Madyan (Midian) and Aykah, the thicket.",
+            "ur": "مدین اور ایکہ، یعنی جھاڑیوں والا علاقہ۔"
+          },
+          "refs": [
+            "7:85",
+            "15:78",
+            "26:176"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Sent to Madyan",
+              "ur": "مدین کی طرف رسالت"
+            },
+            "text": {
+              "en": "Shuayb was sent as the brother of Madyan, to tell them to serve Allah and to give full measure and weight and not to cheat people or spread corruption after it had been set right (7:85, 11:84-85).",
+              "ur": "شعیبؑ مدین کے بھائی بن کر بھیجے گئے کہ اللہ کی عبادت کرو، ناپ اور تول پورا کرو، لوگوں کو ان کی چیزیں گھٹا کر نہ دو، اور اصلاح کے بعد زمین میں فساد نہ کرو (7:85، 11:84-85)۔"
+            },
+            "refs": [
+              "7:85-87",
+              "11:84-86",
+              "26:176-183",
+              "29:36"
+            ]
+          },
+          {
+            "title": {
+              "en": "Not sitting on the roads",
+              "ur": "راستوں پر نہ بیٹھو"
+            },
+            "text": {
+              "en": "He told them not to sit on every road threatening people and turning believers away from Allah's path (7:86). He reminded them they had been few and Allah had increased them (7:86).",
+              "ur": "انہوں نے کہا کہ ہر راستے پر بیٹھ کر دھمکیاں نہ دو اور ایمان والوں کو اللہ کی راہ سے نہ روکو (7:86)۔ انہوں نے یاد دلایا کہ تم تھوڑے تھے تو اللہ نے تمہیں بڑھایا (7:86)۔"
+            },
+            "refs": [
+              "7:86"
+            ]
+          },
+          {
+            "title": {
+              "en": "Mockery and threats",
+              "ur": "مذاق اور دھمکیاں"
+            },
+            "text": {
+              "en": "They asked mockingly whether his prayer commanded them to leave what their fathers worshipped (11:87). The chiefs threatened to expel him and the believers unless they returned to their religion (7:88), and said that without his family they would have stoned him (11:91).",
+              "ur": "انہوں نے مذاق میں پوچھا کہ کیا تمہاری نماز تمہیں حکم دیتی ہے کہ ہم اپنے باپ دادا کے معبودوں کو چھوڑ دیں (11:87)۔ سرداروں نے دھمکی دی کہ تمہیں اور ایمان والوں کو نکال دیں گے جب تک ہمارے دین میں نہ لوٹو (7:88)، اور کہا کہ اگر تمہارا خاندان نہ ہوتا تو ہم تمہیں سنگسار کر دیتے (11:91)۔"
+            },
+            "refs": [
+              "7:88-89",
+              "11:87-91"
+            ]
+          },
+          {
+            "title": {
+              "en": "His reply",
+              "ur": "ان کا جواب"
+            },
+            "text": {
+              "en": "He said he only wanted reform as far as he was able, that his success was only through Allah, and that in Him he trusted and to Him he turned (11:88). He asked Allah to decide between them in truth (7:89).",
+              "ur": "انہوں نے کہا کہ میں تو جہاں تک ہو سکے اصلاح ہی چاہتا ہوں، میری کامیابی صرف اللہ سے ہے، اسی پر بھروسا کیا اور اسی کی طرف رجوع کیا (11:88)۔ انہوں نے اللہ سے دعا کی کہ ہمارے اور ہماری قوم کے درمیان حق کے ساتھ فیصلہ فرما (7:89)۔"
+            },
+            "refs": [
+              "11:88-90",
+              "7:89"
+            ]
+          },
+          {
+            "title": {
+              "en": "The punishment",
+              "ur": "عذاب"
+            },
+            "text": {
+              "en": "An earthquake seized them and they lay in their homes (7:91); a Shout took the wrongdoers (11:94). For Aykah it was the punishment of the day of the shadow (26:189).",
+              "ur": "زلزلے نے انہیں پکڑ لیا اور وہ اپنے گھروں میں اوندھے پڑے رہ گئے (7:91)؛ چیخ نے ظالموں کو لے لیا (11:94)۔ ایکہ والوں پر سائبان والے دن کا عذاب آیا (26:189)۔"
+            },
+            "refs": [
+              "7:91-93",
+              "11:94-95",
+              "26:189-191",
+              "29:37"
+            ]
+          },
+          {
+            "title": {
+              "en": "Shuayb turns away",
+              "ur": "شعیبؑ کا رخ موڑنا"
+            },
+            "text": {
+              "en": "He turned away and said he had delivered his Lord's messages and advised them, and asked how he could grieve for a disbelieving people (7:93). Allah saved Shuayb and those with him by mercy (11:94).",
+              "ur": "وہ ان سے رخ موڑ کر بولے کہ میں نے اپنے رب کے پیغام پہنچائے اور نصیحت کی، اب کافر قوم پر کیا غم کروں (7:93)۔ اللہ نے شعیبؑ اور ان کے ساتھیوں کو اپنی رحمت سے بچا لیا (11:94)۔"
+            },
+            "refs": [
+              "7:93",
+              "11:94"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Is Shuayb the Bible's Jethro, Moses' father-in-law? He is traditionally identified with him, but most modern scholars reject this, and classical commentators such as Ibn Kathir make him a great-grandson of Abraham, which would place him centuries earlier.",
+              "ur": "کیا شعیبؑ بائبل کے یتھرو (Jethro)، موسیٰؑ کے سسر، ہیں؟ روایتی طور پر ان سے ملایا جاتا ہے، مگر جدید محققین کی اکثریت اسے رد کرتی ہے، اور ابن کثیر جیسے مفسرین انہیں ابراہیمؑ کا پڑپوتا بتاتے ہیں جو انہیں صدیوں پہلے کا ٹھہراتا ہے۔"
+            },
+            "source": {
+              "title": "Wikipedia: Shuayb",
+              "url": "https://www.Wikipedia.org/wiki/Shuayb"
+            }
+          },
+          {
+            "text": {
+              "en": "His age is given as 242 in one source, and his burial place as Mecca, Yemen, Palestine or Tustar.",
+              "ur": "ایک ماخذ میں ان کی عمر 242 سال اور مدفن مکہ، یمن، فلسطین یا تستر بتایا گیا ہے۔"
+            },
+            "source": {
+              "title": "WikiShia: Shu'ayb",
+              "url": "https://en.wikishia.net/view/Prophet_Shuaib_(a)"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Sent to Madyan as their brother, with a clear proof from their Lord (7:85).",
+                "ur": "مدین کی طرف ان کے بھائی بن کر بھیجے گئے، رب کی طرف سے کھلی دلیل کے ساتھ (7:85)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:85"
+              ]
+            },
+            {
+              "text": {
+                "en": "He told them he was a trustworthy messenger (26:178), and to hope for the Last Day (29:36).",
+                "ur": "انہوں نے کہا کہ میں امانت دار رسول ہوں (26:178) اور آخرت کے دن کی امید رکھو (29:36)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:178",
+                "29:36"
+              ]
+            },
+            {
+              "text": {
+                "en": "Also sent to the people of Aykah (26:176-177).",
+                "ur": "وہ اہلِ ایکہ کی طرف بھی بھیجے گئے (26:176-177)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:176-177"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He called Madyan to honest trade and to Allah alone (7:85, 11:84-85).",
+                "ur": "انہوں نے مدین کو دیانت دار تجارت اور صرف اللہ کی طرف بلایا (7:85، 11:84-85)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:85",
+                "11:84-85"
+              ]
+            },
+            {
+              "text": {
+                "en": "He and those with him were saved by Allah's mercy (11:94).",
+                "ur": "وہ اور ان کے ساتھی اللہ کی رحمت سے بچائے گئے (11:94)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:94"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "He is called the orator of the prophets in the tradition.",
+                "ur": "روایت میں انہیں خطیبِ انبیاء کہا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Shu'ayb and His People, Dubai Awqaf",
+                "url": "https://freejna.dewa.gov.ae/ramadan/shuaib-story-english.html"
+              }
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "When threatened with expulsion: we have relied on Allah; our Lord, decide between us and our people in truth, and You are the best of deciders (7:89).",
+                "ur": "جلاوطنی کی دھمکی پر: ہم نے اللہ پر بھروسا کیا؛ اے ہمارے رب، ہمارے اور ہماری قوم کے درمیان حق کے ساتھ فیصلہ فرما، اور تو سب سے بہتر فیصلہ کرنے والا ہے (7:89)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:89"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "My success is only through Allah; in Him I trust and to Him I turn (11:88).",
+                "ur": "میری کامیابی صرف اللہ سے ہے؛ میں نے اسی پر بھروسا کیا اور اسی کی طرف رجوع کرتا ہوں (11:88)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:88"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "Seek forgiveness of your Lord and turn to Him; my Lord is merciful and loving (11:90).",
+                "ur": "اپنے رب سے مغفرت مانگو، پھر اس کی طرف لوٹو؛ بے شک میرا رب مہربان اور محبت کرنے والا ہے (11:90)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:90"
+              ],
+              "kind": "forgiveness"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Give full measure and weight, do not cheat people of their things, and do not spread corruption (7:85, 11:85, 26:181-183).",
+                "ur": "ناپ اور تول پورا کرو، لوگوں کو ان کی چیزیں گھٹا کر نہ دو، اور فساد نہ پھیلاؤ (7:85، 11:85، 26:181-183)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:85",
+                "11:85",
+                "26:181-183"
+              ]
+            },
+            {
+              "text": {
+                "en": "What Allah leaves for you is better, if you are believers (11:86).",
+                "ur": "جو اللہ کی طرف سے بچ رہے وہ تمہارے لیے بہتر ہے اگر تم مومن ہو (11:86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:86"
+              ]
+            },
+            {
+              "text": {
+                "en": "Do not sit on every path threatening people and barring them from Allah's way (7:86).",
+                "ur": "ہر راستے پر بیٹھ کر دھمکیاں نہ دو اور اللہ کی راہ سے نہ روکو (7:86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:86"
+              ]
+            },
+            {
+              "text": {
+                "en": "I want only reform as far as I am able (11:88).",
+                "ur": "میں تو جہاں تک ہو سکے اصلاح ہی چاہتا ہوں (11:88)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:88"
+              ]
+            },
+            {
+              "text": {
+                "en": "Do not let your opposition to me bring on you what struck the people of Nuh, Hud or Salih (11:89).",
+                "ur": "میری مخالفت تمہیں اس کا مستحق نہ بنا دے جو قومِ نوح، ہود یا صالح پر آیا (11:89)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:89"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. His people mocked his prayer (11:87), threatened to expel him and the believers (7:88), and said only his family kept them from stoning him (11:91).",
+                "ur": "کوئی جنگ نہیں۔ قوم نے ان کی نماز کا مذاق اڑایا (11:87)، انہیں اور ایمان والوں کو نکالنے کی دھمکی دی (7:88)، اور کہا کہ صرف ان کا خاندان انہیں سنگسار کرنے سے روکتا ہے (11:91)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:87",
+                "7:88",
+                "11:91"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "The believers who followed him (7:88, 11:94).",
+                "ur": "وہ مومن جو ان کے ساتھ تھے (7:88، 11:94)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:88",
+                "11:94"
+              ]
+            },
+            {
+              "text": {
+                "en": "His family, whose standing among the people protected him (11:91).",
+                "ur": "ان کا خاندان، جس کے رسوخ نے انہیں بچائے رکھا (11:91)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:91"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition describes him as Moses' father-in-law.",
+                "ur": "روایت میں انہیں موسیٰؑ کا سسر بتایا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Shu'ayb",
+                "url": "https://en.wikishia.net/view/Prophet_Shuaib_(a)"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Ibn Ishaq and Ibn Kathir say the people of Madyan descended from Madyan, son of Ibrahim, and that Shuayb was the son of Mikil.",
+                "ur": "ابن اسحاق اور ابن کثیر کے مطابق اہلِ مدین مدین بن ابراہیمؑ کی نسل سے تھے اور شعیبؑ میکیل کے بیٹے تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Story of Shuayb and the land of Madyan (Ibn Kathir), Quran.com",
+                "url": "https://quran.com/al-aaraf/85"
+              }
+            },
+            {
+              "text": {
+                "en": "The Bible mentions a priest of Midian, Jethro, as Moses' father-in-law (Exodus 3:1); it does not tell the story of Shuayb and his people.",
+                "ur": "بائبل مدین کے ایک کاہن یتھرو کو موسیٰؑ کا سسر بتاتی ہے (خروج 3:1)؛ شعیبؑ اور ان کی قوم کا قصہ اس میں نہیں۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Shuayb",
+                "url": "https://www.Wikipedia.org/wiki/Shuayb"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:93"
+              ]
+            },
+            {
+              "text": {
+                "en": "Reports of his age and burial place differ (see the differences above).",
+                "ur": "ان کی عمر اور مدفن کے بارے میں روایات مختلف ہیں (اوپر اختلاف دیکھیں)۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Shu'ayb",
+                "url": "https://en.wikishia.net/view/Prophet_Shuaib_(a)"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "His story is repeated in Surahs 7, 11, 26 and 29 as one of the warnings after Nuh, Hud and Salih.",
+                "ur": "ان کا قصہ سورتوں 7، 11، 26 اور 29 میں نوحؑ، ہودؑ اور صالحؑ کے بعد تنبیہ کے طور پر آیا ہے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:85-93",
+                "11:84-95",
+                "26:176-191",
+                "29:36-37"
+              ]
+            },
+            {
+              "text": {
+                "en": "Fair dealing in trade is central to his message (7:85, 11:84-85).",
+                "ur": "تجارت میں انصاف ان کے پیغام کا مرکز ہے (7:85، 11:84-85)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:85",
+                "11:84-85"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "dhulkifl",
