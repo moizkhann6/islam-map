@@ -107,3 +107,9 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mute);fo
 .h2s{font-size:20px;color:var(--green);margin:26px 0 8px}
 .openlink{display:inline-block;margin-top:14px;color:var(--green);font-weight:600}
 a.chip{text-decoration:none}
+.verse{margin:12px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.vtext{font-family:'Noto Nastaliq Urdu',serif;font-size:26px;line-height:2.2}
+.vno{font-size:14px;color:var(--mute)}
+.vtr{margin:6px 0 10px;color:var(--ink)}
+.verse figcaption a{font-size:13px;color:var(--mute)}
+.note{color:var(--mute);font-size:13px}
