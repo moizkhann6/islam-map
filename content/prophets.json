@@ -310,7 +310,366 @@
               "url": "https://www.wikipedia.com/wiki/Noah_in_Islam"
             }
           }
-        ]
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Sent to his people as a plain warner, to tell them to serve none but Allah and to warn them of the punishment of a painful day (11:25-26).",
+                "ur": "اپنی قوم کی طرف کھلے خبردار کرنے والے بن کر بھیجے گئے تاکہ انہیں اللہ کے سوا کسی کی بندگی نہ کرنے کو کہیں اور دردناک دن کے عذاب سے ڈرائیں (11:25-26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:25-26"
+              ]
+            },
+            {
+              "text": {
+                "en": "In the long hadith of intercession he is called the first messenger Allah sent to the people of the earth.",
+                "ur": "شفاعت کی طویل حدیث میں انہیں زمین والوں کی طرف اللہ کے بھیجے ہوئے پہلے رسول کہا گیا ہے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3340 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3340"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Allah chose Nuh, along with Adam, the family of Ibrahim and the family of Imran (3:33).",
+                "ur": "اللہ نے نوحؑ کو، آدمؑ، آلِ ابراہیم اور آلِ عمران کے ساتھ، منتخب فرمایا (3:33)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:33"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "The Prophet ﷺ said that on the Day of Resurrection Nuh will be asked whether he conveyed the message, and he will answer yes.",
+                "ur": "نبی ﷺ نے فرمایا کہ قیامت کے دن نوحؑ سے پوچھا جائے گا کہ کیا تم نے پیغام پہنچایا، تو وہ کہیں گے: ہاں۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3338-3339 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari/60/12-60"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "He kept calling his people for 950 years (29:14).",
+                "ur": "انہوں نے 950 سال تک اپنی قوم کو دعوت دی (29:14)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "29:14"
+              ]
+            },
+            {
+              "text": {
+                "en": "He built the ark as Allah directed and boarded it with those who were with him (23:27-28).",
+                "ur": "اللہ کے حکم کے مطابق کشتی بنائی اور اپنے ساتھ والوں کے ساتھ اس میں سوار ہوئے (23:27-28)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "23:27-28"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Guided by revelation, he built the ark before Allah's eyes (23:27).",
+                "ur": "وحی کی رہنمائی میں، اللہ کی نگاہوں کے سامنے کشتی تیار کی (23:27)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "23:27"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "When his people called him a liar, he asked Allah to help him against their denial (23:26).",
+                "ur": "جب قوم نے جھٹلایا تو دعا کی کہ اے میرے رب، میری مدد فرما کیونکہ یہ مجھے جھٹلاتے ہیں (23:26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "23:26"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas of Prophet Nuh, Quran.com",
+                "url": "https://quran.com/duas/prophet-nuh"
+              }
+            },
+            {
+              "text": {
+                "en": "Feeling overpowered, he called on his Lord: I am overcome, so help me (54:10).",
+                "ur": "خود کو مغلوب پا کر اپنے رب کو پکارا کہ میں مغلوب ہوں، تو میری مدد فرما (54:10)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "54:10"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas of Prophet Nuh, Quran.com",
+                "url": "https://quran.com/duas/prophet-nuh"
+              }
+            },
+            {
+              "text": {
+                "en": "He asked Allah to judge between him and his people, and to save him and the believers with him (26:118).",
+                "ur": "اللہ سے دعا کی کہ میرے اور ان کے درمیان فیصلہ فرما اور مجھے اور میرے ساتھ مومنوں کو نجات دے (26:118)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:118"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "Boarding the ark: in Allah's name be its sailing and its mooring; my Lord is Forgiving, Merciful (11:41).",
+                "ur": "کشتی میں سوار ہوتے وقت: اللہ کے نام سے اس کا چلنا اور ٹھہرنا ہے، بے شک میرا رب بخشنے والا مہربان ہے (11:41)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:41"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas of Prophet Nuh, Quran.com",
+                "url": "https://quran.com/duas/prophet-nuh"
+              }
+            },
+            {
+              "text": {
+                "en": "Once settled in the ark, he was told to say: praise be to Allah who saved us from the unjust people (23:28).",
+                "ur": "کشتی میں بیٹھ جانے پر حکم ہوا کہ کہو: شکر ہے اس اللہ کا جس نے ہمیں ظالم قوم سے نجات دی (23:28)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "23:28"
+              ],
+              "kind": "gratitude",
+              "source": {
+                "title": "Duas of Prophet Nuh, Quran.com",
+                "url": "https://quran.com/duas/prophet-nuh"
+              }
+            },
+            {
+              "text": {
+                "en": "He was also told to ask: my Lord, let me land at a blessed landing place, for You are the best of those who bring to land (23:29).",
+                "ur": "اور یہ دعا بھی سکھائی گئی کہ اے میرے رب، مجھے برکت والی جگہ اتار، اور تو سب سے بہتر اتارنے والا ہے (23:29)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "23:29"
+              ],
+              "kind": "gratitude",
+              "source": {
+                "title": "Duas of Prophet Nuh, Quran.com",
+                "url": "https://quran.com/duas/prophet-nuh"
+              }
+            },
+            {
+              "text": {
+                "en": "After asking about his son, he sought refuge in Allah from asking what he had no knowledge of, and asked for forgiveness and mercy (11:47).",
+                "ur": "بیٹے کے بارے میں سوال کرنے کے بعد انہوں نے اللہ کی پناہ مانگی کہ ایسی چیز مانگوں جس کا مجھے علم نہیں، اور مغفرت و رحمت کی دعا کی (11:47)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:47"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas of Prophet Nuh, Quran.com",
+                "url": "https://quran.com/duas/prophet-nuh"
+              }
+            },
+            {
+              "text": {
+                "en": "He prayed against the disbelievers and asked forgiveness for his parents and the believers (71:26-28).",
+                "ur": "انہوں نے کافروں کے خلاف دعا کی اور اپنے والدین اور مومنوں کی مغفرت مانگی (71:26-28)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "71:26-28"
+              ],
+              "kind": "forgiveness"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Serve none but Allah (11:25-26).",
+                "ur": "اللہ کے سوا کسی کی بندگی نہ کرو (11:25-26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:25-26"
+              ]
+            },
+            {
+              "text": {
+                "en": "He asked no payment for his message, saying his reward was with Allah, and that he would not drive away the believers (11:29).",
+                "ur": "انہوں نے پیغام کا کوئی معاوضہ نہیں مانگا اور کہا کہ میرا اجر اللہ کے پاس ہے، اور وہ ایمان والوں کو اپنے سے دور نہیں کریں گے (11:29)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:29"
+              ]
+            },
+            {
+              "text": {
+                "en": "He did not claim to hold Allah's treasures, to know the unseen, or to be an angel (11:31).",
+                "ur": "انہوں نے یہ دعویٰ نہیں کیا کہ ان کے پاس اللہ کے خزانے ہیں، یا وہ غیب جانتے ہیں، یا فرشتہ ہیں (11:31)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:31"
+              ]
+            },
+            {
+              "text": {
+                "en": "His reward is with Allah alone, and he was commanded to be among those who submit (10:72).",
+                "ur": "ان کا اجر صرف اللہ کے ذمے ہے اور انہیں حکم ملا کہ فرماں برداروں میں رہیں (10:72)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "10:72"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said that every prophet warned his people about the Dajjal, and that he warns about him as Nuh warned his people.",
+                "ur": "نبی ﷺ نے فرمایا کہ ہر نبی نے اپنی قوم کو دجال سے ڈرایا، اور میں تمہیں اس سے ڈراتا ہوں جیسے نوحؑ نے اپنی قوم کو ڈرایا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3338-3339 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari/60/12-60"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles are mentioned in the sources we used. The conflict was rejection: his people called him a madman (23:25, 54:9), and the flood ended it (11:42-48).",
+                "ur": "ہمارے استعمال کردہ ماخذ میں کسی جنگ کا ذکر نہیں۔ کشمکش انکار کی تھی: قوم نے انہیں دیوانہ کہا (23:25، 54:9)، اور طوفان نے اس کا خاتمہ کیا (11:42-48)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "23:25",
+                "54:9",
+                "11:42-48"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "He boarded the ark with those who were with him (23:28).",
+                "ur": "وہ اپنے ساتھ والوں کے ساتھ کشتی میں سوار ہوئے (23:28)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "23:28"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah gives the wife of Nuh and the wife of Lut as an example for the disbelievers: each was married to a righteous servant and betrayed them, and their husbands could not help them against Allah (66:10). Ibn Abbas is reported to have said they betrayed them by not following their religion.",
+                "ur": "اللہ نے نوحؑ کی بیوی اور لوطؑ کی بیوی کو کافروں کے لیے مثال بنایا: دونوں نیک بندوں کے نکاح میں تھیں مگر انہوں نے خیانت کی، اور ان کے شوہر انہیں اللہ سے نہ بچا سکے (66:10)۔ ابن عباسؓ سے مروی ہے کہ خیانت یہ تھی کہ انہوں نے ان کے دین کی پیروی نہ کی۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "66:10"
+              ],
+              "source": {
+                "title": "Quran.com 66:10 with Ibn Kathir tafsir",
+                "url": "https://quran.com/66/10"
+              }
+            },
+            {
+              "text": {
+                "en": "His son was among those drowned, even though Nuh asked about him (11:42-48).",
+                "ur": "ان کا بیٹا غرق ہونے والوں میں تھا، حالانکہ نوحؑ نے اس کے بارے میں سوال کیا تھا (11:42-48)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:42-48"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "His mission spanned 950 years (29:14). The sources we used do not tell us where he lived or how his life was before his mission.",
+                "ur": "ان کی دعوت 950 سال پر محیط تھی (29:14)۔ ہمارے استعمال کردہ ماخذ یہ نہیں بتاتے کہ وہ کہاں رہتے تھے یا دعوت سے پہلے ان کی زندگی کیسی تھی۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "29:14"
+              ]
+            }
+          ],
+          "death": [],
+          "significance": [
+            {
+              "text": {
+                "en": "Allah calls Nuh a grateful servant (17:3).",
+                "ur": "اللہ نوحؑ کو شکر گزار بندہ کہتا ہے (17:3)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "17:3"
+              ]
+            },
+            {
+              "text": {
+                "en": "In the hadith of intercession, people come to Nuh and say that Allah has named him a thankful servant.",
+                "ur": "شفاعت کی حدیث میں لوگ نوحؑ کے پاس آ کر کہتے ہیں کہ اللہ نے آپ کو شکر گزار بندہ کہا ہے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 4712 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:4712"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "A whole surah, Surah 71, is named after him and given to his call (71:1-4).",
+                "ur": "ایک پوری سورت، سورۂ نوح (71)، ان کے نام پر ہے اور ان کی دعوت کے بیان پر مشتمل ہے (71:1-4)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "71:1-4"
+              ]
+            }
+          ]
+        }
       }
     },
     {
@@ -729,7 +1088,410 @@
             }
           }
         ],
-        "differences": []
+        "differences": [
+          {
+            "text": {
+              "en": "Reports of his age at death differ: 110 years in Genesis and one Wikipedia account, 120 years in a classical commentary and in WikiShia.",
+              "ur": "ان کی وفات کی عمر کے بارے میں روایات مختلف ہیں: پیدائش (Genesis) اور ایک وکی پیڈیا بیان میں 110 سال، جبکہ ایک کلاسیکی تفسیر اور وکی شیعہ میں 120 سال۔"
+            },
+            "source": {
+              "title": "WikiShia: Joseph (prophet)",
+              "url": "https://en.wikishia.net/view/Joseph_(prophet)"
+            }
+          },
+          {
+            "text": {
+              "en": "Accounts of his burial place differ: the Cave of the Patriarchs in Hebron, somewhere in Palestine, or a coffin near the Nile in Egypt.",
+              "ur": "ان کے مدفن کے بارے میں بیانات مختلف ہیں: حبرون میں غارِ آبا، فلسطین میں کوئی مقام، یا مصر میں دریائے نیل کے پاس تابوت۔"
+            },
+            "source": {
+              "title": "Wikipedia: Joseph in Islam",
+              "url": "https://en.wikipedia.org/wiki/Joseph_in_Islam"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "His father told him that Allah would choose him (12:6).",
+                "ur": "ان کے والد نے فرمایا کہ اللہ انہیں منتخب فرمائے گا (12:6)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:6"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ is reported to have called him Yusuf, the Prophet of Allah, son of the Prophet of Allah.",
+                "ur": "نبی ﷺ سے مروی ہے کہ آپ نے انہیں اللہ کے نبی یوسفؑ، اللہ کے نبی کے بیٹے فرمایا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "al-Mustadrak of al-Hakim 3365 (tohed.com)",
+                "url": "https://en.tohed.com/hadith/mustadrak-hakim/3365/"
+              },
+              "grade": {
+                "en": "Sahih on the condition of Muslim (al-Hakim)",
+                "ur": "امام مسلم کی شرط پر صحیح (حاکم)"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He interpreted the king's dream (12:43-49) and was appointed to the king's cabinet (12:53-57).",
+                "ur": "انہوں نے بادشاہ کے خواب کی تعبیر بتائی (12:43-49) اور بادشاہ کی کابینہ میں مقرر ہوئے (12:53-57)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:43-49",
+                "12:53-57"
+              ]
+            },
+            {
+              "text": {
+                "en": "The king examined the case and declared him innocent (12:50-52).",
+                "ur": "بادشاہ نے معاملے کی تحقیق کی اور انہیں بے قصور قرار دیا (12:50-52)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:50-52"
+              ]
+            },
+            {
+              "text": {
+                "en": "He forgave the brothers who had wronged him (12:88-93).",
+                "ur": "انہوں نے ان بھائیوں کو معاف کر دیا جنہوں نے ان پر ظلم کیا تھا (12:88-93)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:88-93"
+              ]
+            },
+            {
+              "text": {
+                "en": "He brought his family from Canaan to Egypt and was reunited with his father (12:94-104).",
+                "ur": "انہوں نے اپنے خاندان کو کنعان سے مصر بلایا اور والد سے ملے (12:94-104)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:94-98",
+                "12:99-104"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "He could interpret dreams (12:36-49). The surah presents this as knowledge that Allah gives to whom He wills.",
+                "ur": "وہ خوابوں کی تعبیر بتا سکتے تھے (12:36-49)۔ سورت اسے ایسا علم بتاتی ہے جو اللہ جسے چاہے دیتا ہے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:36-42",
+                "12:43-49"
+              ],
+              "source": {
+                "title": "Quran.com Surah Info for Surah 12 (adapted from Tafsir Ibn Ashur)",
+                "url": "https://quran.com/surah/12/info"
+              }
+            },
+            {
+              "text": {
+                "en": "Allah protected him when his master's wife tried to seduce him (12:23-29).",
+                "ur": "جب ان کے آقا کی بیوی نے انہیں اپنی طرف مائل کرنا چاہا تو اللہ نے انہیں بچا لیا (12:23-29)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:23-29"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "Facing temptation, he said: my Lord, prison is dearer to me than what they invite me to, and unless You turn their plot away from me I may incline to them and be among the ignorant (12:33).",
+                "ur": "آزمائش کے وقت دعا کی کہ اے میرے رب، قید مجھے اس سے زیادہ پسند ہے جس کی طرف یہ مجھے بلاتی ہیں؛ اور اگر تو ان کی چال مجھ سے نہ ہٹائے تو میں ان کی طرف جھک جاؤں گا اور نادانوں میں سے ہو جاؤں گا (12:33)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:33"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "At the height of his life he prayed to die as a Muslim and to be joined with the righteous (12:101).",
+                "ur": "زندگی کی بلندی پر دعا کی کہ مجھے مسلمان ہونے کی حالت میں وفات دے اور نیک لوگوں سے ملا دے (12:101)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:101"
+              ],
+              "kind": "gratitude"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "In prison he gave an address to his fellow prisoners as well as interpreting their dreams (12:36-42).",
+                "ur": "قید میں انہوں نے اپنے ساتھی قیدیوں سے خطاب کیا اور ان کے خوابوں کی تعبیر بھی بتائی (12:36-42)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:36-42"
+              ],
+              "source": {
+                "title": "Surah 12 verse outline, islamicstudies.info",
+                "url": "https://islamicstudies.info/reference.php?sura=12"
+              }
+            },
+            {
+              "text": {
+                "en": "He taught by example: he preferred prison to what he was invited to (12:33).",
+                "ur": "انہوں نے عملی مثال سے سکھایا: انہوں نے اس چیز پر قید کو ترجیح دی جس کی انہیں دعوت دی گئی (12:33)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:33"
+              ]
+            },
+            {
+              "text": {
+                "en": "He forgave his brothers when he had power over them (12:88-93).",
+                "ur": "اختیار ہونے کے باوجود انہوں نے اپنے بھائیوں کو معاف کر دیا (12:88-93)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:88-93"
+              ]
+            },
+            {
+              "text": {
+                "en": "Patience under trial is a theme the surah draws out through him and his father (12:18, 12:83, 12:90).",
+                "ur": "آزمائش میں صبر ایک ایسا موضوع ہے جسے سورت ان کے اور ان کے والد کے ذریعے نمایاں کرتی ہے (12:18، 12:83، 12:90)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:18",
+                "12:83",
+                "12:90"
+              ],
+              "source": {
+                "title": "Quran.com Surah Info for Surah 12 (adapted from Tafsir Ibn Ashur)",
+                "url": "https://quran.com/surah/12/info"
+              }
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles are mentioned in Yusuf's story. The struggles were personal: his brothers' jealousy (12:8-18), temptation (12:23-29) and prison (12:30-35).",
+                "ur": "یوسفؑ کے قصے میں کسی جنگ کا ذکر نہیں۔ آزمائشیں ذاتی تھیں: بھائیوں کا حسد (12:8-18)، گناہ کی ترغیب (12:23-29) اور قید (12:30-35)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:8",
+                "12:23-29",
+                "12:30-35"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His father Yaqub, who heard his dream (12:4-6) and was reunited with him (12:94-98).",
+                "ur": "ان کے والد یعقوبؑ، جنہوں نے ان کا خواب سنا (12:4-6) اور جن سے وہ دوبارہ ملے (12:94-98)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:4-6",
+                "12:94-98"
+              ]
+            },
+            {
+              "text": {
+                "en": "His brother Benjamin, whom Yusuf asked his brothers to bring (12:58-62) and kept with him (12:69-79).",
+                "ur": "ان کے بھائی بن یامین، جنہیں یوسفؑ نے بلوایا (12:58-62) اور اپنے پاس روک لیا (12:69-79)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:58-62",
+                "12:69-79"
+              ]
+            },
+            {
+              "text": {
+                "en": "Two fellow prisoners, whose dreams he interpreted (12:36-42).",
+                "ur": "قید کے دو ساتھی، جن کے خوابوں کی انہوں نے تعبیر بتائی (12:36-42)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:36-42"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Egyptian who bought him and treated him kindly (12:21-22).",
+                "ur": "وہ مصری جس نے انہیں خریدا اور ان کے ساتھ اچھا سلوک کیا (12:21-22)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:21-22"
+              ]
+            },
+            {
+              "text": {
+                "en": "The king of Egypt, who cleared his name and appointed him (12:50-57).",
+                "ur": "مصر کا بادشاہ، جس نے ان کا نام صاف کیا اور انہیں مقرر کیا (12:50-57)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:50-52",
+                "12:53-57"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "He was Yaqub's son. Islamic tradition does not confirm the name of his wife.",
+                "ur": "وہ یعقوبؑ کے بیٹے تھے۔ اسلامی روایت میں ان کی بیوی کے نام کی تصدیق نہیں ملتی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Joseph in Islam",
+                "url": "https://en.wikipedia.org/wiki/Joseph_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "A commentary introduction on Quran.com says he was about seventeen when he was taken to Egypt.",
+                "ur": "Quran.com پر موجود تفسیری تمہید کے مطابق جب انہیں مصر لے جایا گیا تو وہ تقریباً سترہ سال کے تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Quran.com Surah Info for Surah 12",
+                "url": "https://quran.com/surah/12/info"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran records his prayer to die as a Muslim and to be joined with the righteous (12:101), but does not narrate his death.",
+                "ur": "قرآن ان کی یہ دعا بیان کرتا ہے کہ وہ مسلمان ہونے کی حالت میں وفات پائیں اور نیکوں سے ملیں (12:101)، مگر ان کی وفات کا واقعہ بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:101"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis says Joseph died at the age of 110 and was placed in a casket in Egypt.",
+                "ur": "پیدائش (Genesis) کے مطابق یوسف 110 سال کی عمر میں فوت ہوئے اور مصر میں تابوت میں رکھے گئے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Genesis 50:26 (bible.com)",
+                "url": "https://bible.com/bible/110/GEN.50.26"
+              }
+            },
+            {
+              "text": {
+                "en": "A Wikipedia account gives his death in Egypt at age 110, with his resting place at the Cave of the Patriarchs in Hebron.",
+                "ur": "وکی پیڈیا کے بیان کے مطابق ان کی وفات مصر میں 110 سال کی عمر میں ہوئی اور مدفن حبرون میں غارِ آبا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Joseph in Islam",
+                "url": "https://en.wikipedia.org/wiki/Joseph_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "A classical commentary on 12:101 says he died at 120, and that the Egyptians placed him in a marble coffin near the Nile.",
+                "ur": "12:101 پر ایک کلاسیکی تفسیری بیان کے مطابق ان کی وفات 120 سال کی عمر میں ہوئی اور مصریوں نے انہیں دریائے نیل کے پاس سنگِ مرمر کے تابوت میں رکھا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Classical tafsir commentary on 12:101 (hadithunlocked.com)",
+                "url": "https://hadithunlocked.com/quran/12/22"
+              }
+            },
+            {
+              "text": {
+                "en": "WikiShia reports that he lived 120 years and is buried in Palestine.",
+                "ur": "وکی شیعہ کے مطابق وہ 120 سال جیے اور فلسطین میں مدفون ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Joseph (prophet)",
+                "url": "https://en.wikishia.net/view/Joseph_(prophet)"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "The Prophet ﷺ said: the noble, son of the noble, son of the noble, son of the noble is Yusuf, son of Yaqub, son of Ishaq, son of Ibrahim.",
+                "ur": "نبی ﷺ نے فرمایا: کریم، کریم کے بیٹے، کریم کے بیٹے، کریم کے بیٹے یوسف بن یعقوب بن اسحاق بن ابراہیم ہیں۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3382, hadeethenc.com",
+                "url": "https://hadeethenc.com/en/browse/hadith/10996"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said: had I stayed in prison as long as Yusuf stayed, and then the summoner came, I would have responded.",
+                "ur": "نبی ﷺ نے فرمایا: اگر میں اتنی مدت قید میں رہتا جتنی یوسفؑ رہے، پھر بلانے والا آتا تو میں اس کی بات مان لیتا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 6992 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari/91/11"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The Quran calls his account the best of narratives (12:3), and it is told in full and in order in this one surah, unlike other prophets whose stories are spread across several.",
+                "ur": "قرآن اس بیان کو بہترین قصہ کہتا ہے (12:3)، اور یہ پوری ترتیب کے ساتھ صرف اسی ایک سورت میں آیا ہے، جبکہ دیگر انبیاء کے قصے کئی سورتوں میں بکھرے ہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:3"
+              ],
+              "source": {
+                "title": "Wikipedia: Yusuf (surah)",
+                "url": "https://en.wikipedia.org/wiki/Yusuf_(surah)"
+              }
+            },
+            {
+              "text": {
+                "en": "Yusuf corresponds to Joseph in the Hebrew and Christian Bible.",
+                "ur": "یوسفؑ عبرانی اور مسیحی بائبل کے یوسف (Joseph) سے مطابقت رکھتے ہیں۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Joseph in Islam",
+                "url": "https://en.wikipedia.org/wiki/Joseph_in_Islam"
+              }
+            }
+          ]
+        }
       }
     },
     {

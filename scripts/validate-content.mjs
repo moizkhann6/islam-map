@@ -47,6 +47,24 @@ for (const p of data.prophets) {
       (l.refs || []).forEach((x) => checkRef(x, `${w} lesson`));
       checkSource(l.source, `${w} lesson`);
     }
+    const SECTIONS = ["sent","accomplished","abilities","duas","teachings","conflicts","companions","life","death","significance"];
+    if (r.profile) {
+      for (const key of SECTIONS) if (!Array.isArray(r.profile[key])) fail(`${w} profile: missing section ${key}`);
+      for (const key of Object.keys(r.profile)) if (!SECTIONS.includes(key)) fail(`${w} profile: unknown section ${key}`);
+      for (const key of SECTIONS) for (const [i, it] of (r.profile[key] || []).entries()) {
+        const ww = `${w} profile.${key}[${i}]`;
+        checkText(it.text, ww);
+        if (it.basis === "quran") {
+          if (!it.refs?.length) fail(`${ww}: Quran-based item needs refs`);
+          (it.refs || []).forEach((x) => checkRef(x, ww));
+          if (it.source) checkSource(it.source, ww);
+        } else if (["hadith", "scripture", "tradition"].includes(it.basis)) {
+          checkSource(it.source, ww);
+          if (it.basis === "hadith") checkText(it.grade, `${ww} grade`);
+        } else fail(`${ww}: bad basis "${it.basis}"`);
+        if (key === "duas" && !["hardship","gratitude","forgiveness","guidance"].includes(it.kind)) fail(`${ww}: dua needs a kind`);
+      }
+    }
     for (const df of r.differences || []) {
       checkText(df.text, `${w} difference`);
       checkSource(df.source, `${w} difference`);
