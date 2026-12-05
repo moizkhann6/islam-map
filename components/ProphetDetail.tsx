@@ -85,7 +85,7 @@ export default function ProphetDetail({ id, verses = {} }: { id: string; verses?
       <p className="summary">{p.summary[L]}</p>
 
       {rich?.place && (
-        <p className="place"><strong>{u.place}:</strong> {rich.place.text[L]} <RefChips refs={rich.place.refs} title={u.readVerse} /></p>
+        <p className="place"><strong>{u.place}:</strong> {rich.place.text[L]} <RefChips refs={rich.place.refs} title={u.readVerse} />{" "}<Link className="openlink" href={`/prophets#map:${id}`}>{L === "en" ? "See where and when on the map" : "نقشے پر کہاں اور کب دیکھیں"}</Link></p>
       )}
 
       {rich ? (

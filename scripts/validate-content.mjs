@@ -105,6 +105,65 @@ for (const r of data.relations) {
   } else fail(`${w}: basis must be "quran" or "tradition"`);
 }
 
+// ---- map.json: where and when each prophet was sent
+{
+  const map = JSON.parse(readFileSync(new URL("../content/map.json", import.meta.url), "utf8"));
+  const eraIds = new Set();
+  for (const e of map.eras) {
+    if (eraIds.has(e.id)) fail(`map era ${e.id}: duplicate`);
+    eraIds.add(e.id);
+    if (!["quran", "mixed", "tradition", "none"].includes(e.basis)) fail(`map era ${e.id}: bad basis`);
+    checkText(e.title, `map era ${e.id} title`);
+    checkText(e.note, `map era ${e.id} note`);
+    (e.refs || []).forEach((r) => checkRef(r, `map era ${e.id}`));
+    (e.sources || []).forEach((s) => checkSource(s, `map era ${e.id}`));
+  }
+  const pinned = new Set();
+  const placeIds = new Set();
+  for (const pl of map.places) {
+    const w = `map place ${pl.id}`;
+    if (placeIds.has(pl.id)) fail(`${w}: duplicate`);
+    placeIds.add(pl.id);
+    checkText(pl.label, `${w} label`);
+    if (pl.note) checkText(pl.note, `${w} note`);
+    if (!(pl.lat >= 11 && pl.lat <= 39 && pl.lng >= 24 && pl.lng <= 58)) fail(`${w}: outside the map area`);
+    if (!["quran", "tradition", "disputed"].includes(pl.certainty)) fail(`${w}: bad certainty`);
+    if (!["exact", "area", "region"].includes(pl.precision)) fail(`${w}: bad precision`);
+    (pl.refs || []).forEach((r) => checkRef(r, w));
+    (pl.sources || []).forEach((s) => checkSource(s, w));
+    if (pl.certainty !== "quran" && !(pl.sources || []).length) fail(`${w}: tradition or disputed places need a source`);
+    if (pl.certainty !== "quran" && pl.precision !== "exact" && !pl.note) fail(`${w}: approximate places need a note saying why`);
+    if (!pl.who?.length) fail(`${w}: nobody is placed here`);
+    for (const x of pl.who || []) {
+      const ww = `${w} / ${x.prophet}`;
+      if (!ids.has(x.prophet)) fail(`${ww}: unknown prophet`);
+      pinned.add(x.prophet);
+      checkText(x.note, `${ww} note`);
+      if (!["mission", "home", "event", "burial"].includes(x.kind)) fail(`${ww}: bad kind`);
+      (x.refs || []).forEach((r) => checkRef(r, ww));
+      if (x.basis === "quran") {
+        if (!x.refs?.length) fail(`${ww}: Quran-based entry needs refs`);
+      } else if (["tradition", "scripture"].includes(x.basis)) {
+        checkSource(x.source, ww);
+      } else fail(`${ww}: bad basis`);
+    }
+  }
+  for (const id of ids) {
+    const m = map.prophets[id];
+    if (!m) { fail(`map: prophet ${id} has no entry`); continue; }
+    const w = `map prophet ${id}`;
+    if (!eraIds.has(m.era)) fail(`${w}: unknown era ${m.era}`);
+    if (!["quran", "tradition"].includes(m.eraBasis)) fail(`${w}: bad eraBasis`);
+    checkText(m.people, `${w} people`);
+    (m.peopleRefs || []).forEach((r) => checkRef(r, w));
+    if (m.peopleBasis === "quran" && !m.peopleRefs?.length) fail(`${w}: Quran-based people need refs`);
+    if (m.peopleBasis === "tradition") checkSource(m.peopleSource, w);
+    if (!pinned.has(id)) checkText(m.noPlace, `${w} noPlace`);
+  }
+  (map.principle?.refs || []).forEach((r) => checkRef(r, "map principle"));
+  checkSource(map.principle?.source, "map principle");
+}
+
 if (errors.length) {
   console.error("Content validation failed:\n- " + errors.join("\n- "));
   process.exit(1);

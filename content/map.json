@@ -1,0 +1,1367 @@
+{
+  "eras": [
+    {
+      "id": "e1",
+      "basis": "mixed",
+      "title": {
+        "en": "The earliest ages",
+        "ur": "ابتدائی زمانے"
+      },
+      "note": {
+        "en": "No dates are known. The Quran says Nuh came before Ibrahim (6:84). The order Adam, Idris, Nuh is from tradition.",
+        "ur": "کوئی تاریخ معلوم نہیں۔ قرآن بتاتا ہے کہ نوحؑ ابراہیمؑ سے پہلے تھے (6:84)۔ آدمؑ، ادریسؑ، نوحؑ کی ترتیب روایت سے ہے۔"
+      },
+      "refs": [
+        "6:84"
+      ],
+      "sources": []
+    },
+    {
+      "id": "e2",
+      "basis": "quran",
+      "title": {
+        "en": "The Arabian peoples",
+        "ur": "عرب کی قدیم قومیں"
+      },
+      "note": {
+        "en": "No dates are known. The Quran says 'Ad were made successors after the people of Nuh (7:69), and Thamud after 'Ad (7:74).",
+        "ur": "کوئی تاریخ معلوم نہیں۔ قرآن کے مطابق عاد قومِ نوحؑ کے بعد جانشین بنے (7:69) اور ثمود عاد کے بعد (7:74)۔"
+      },
+      "refs": [
+        "7:69",
+        "7:74"
+      ],
+      "sources": []
+    },
+    {
+      "id": "e3",
+      "basis": "mixed",
+      "title": {
+        "en": "Ibrahim and his family",
+        "ur": "ابراہیمؑ اور ان کا خاندان"
+      },
+      "note": {
+        "en": "No dates are known. The Quran links Ibrahim with Lut (29:26) and with Ishaq and Yaqub in the story of Yusuf (12:6). Shuayb is placed here by tradition: he is believed to have lived after Ibrahim.",
+        "ur": "کوئی تاریخ معلوم نہیں۔ قرآن ابراہیمؑ کو لوطؑ (29:26) اور یوسفؑ کے قصے میں اسحاقؑ و یعقوبؑ (12:6) سے جوڑتا ہے۔ شعیبؑ کو روایت کی بنا پر یہاں رکھا گیا ہے: خیال ہے کہ وہ ابراہیمؑ کے بعد ہوئے۔"
+      },
+      "refs": [
+        "29:26",
+        "12:6"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Shuayb",
+          "url": "https://www.Wikipedia.org/wiki/Shuayb"
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "basis": "tradition",
+      "title": {
+        "en": "Musa and Harun",
+        "ur": "موسیٰؑ اور ہارونؑ"
+      },
+      "note": {
+        "en": "No dates are known. Musa and Harun were sent to Pharaoh and the Children of Israel.",
+        "ur": "کوئی تاریخ معلوم نہیں۔ موسیٰؑ اور ہارونؑ فرعون اور بنی اسرائیل کی طرف بھیجے گئے۔"
+      },
+      "refs": [
+        "20:42-44",
+        "14:5"
+      ],
+      "sources": []
+    },
+    {
+      "id": "e5",
+      "basis": "mixed",
+      "title": {
+        "en": "The kings and later prophets of Bani Israel",
+        "ur": "بنی اسرائیل کے بادشاہ اور بعد کے انبیاء"
+      },
+      "note": {
+        "en": "The Quran places Dawud after Musa, in the time when the leaders of Bani Israel asked for a king (2:246-251). Bible-based history dates Solomon to about 900 BCE and Elijah to the 9th century BCE; the Quran itself gives no dates. Yunus and Elisha are placed here by tradition.",
+        "ur": "قرآن داؤدؑ کو موسیٰؑ کے بعد اس وقت بتاتا ہے جب بنی اسرائیل کے سرداروں نے بادشاہ مانگا (2:246-251)۔ بائبل پر مبنی تاریخ سلیمانؑ کو تقریباً 900 قبل مسیح اور الیاسؑ کو نویں صدی قبل مسیح میں رکھتی ہے؛ قرآن خود تاریخیں نہیں دیتا۔ یونسؑ اور الیسعؑ کو روایت کی بنا پر یہاں رکھا گیا ہے۔"
+      },
+      "refs": [
+        "2:246-251"
+      ],
+      "sources": [
+        {
+          "title": "EBSCO: Queen of Sheba",
+          "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/queen-sheba"
+        },
+        {
+          "title": "Wikipedia: Elijah",
+          "url": "https://en.wikipedia.org/wiki/Elijah"
+        }
+      ]
+    },
+    {
+      "id": "e6",
+      "basis": "mixed",
+      "title": {
+        "en": "Just before Isa",
+        "ur": "عیسیٰؑ سے پہلے"
+      },
+      "note": {
+        "en": "The Quran says Isa came after earlier prophets, confirming the Torah (5:46). Wikipedia dates Yahya's death to about 30 AD; the Quran gives no dates.",
+        "ur": "قرآن کے مطابق عیسیٰؑ پہلے انبیاء کے بعد آئے اور تورات کی تصدیق کی (5:46)۔ وکی پیڈیا یحییٰؑ کی وفات تقریباً 30 عیسوی بتاتا ہے؛ قرآن تاریخیں نہیں دیتا۔"
+      },
+      "refs": [
+        "5:46"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: John the Baptist in Islam",
+          "url": "https://en.wikipedia.org/wiki/John_the_Baptist_in_Islam"
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "basis": "quran",
+      "title": {
+        "en": "The last prophet",
+        "ur": "آخری نبی"
+      },
+      "note": {
+        "en": "The Quran calls Muhammad the seal of the prophets (33:40). Wikipedia gives his birth about 570 CE and death in 632 CE.",
+        "ur": "قرآن محمد ﷺ کو خاتم النبیین کہتا ہے (33:40)۔ وکی پیڈیا کے مطابق ولادت تقریباً 570 عیسوی اور وفات 632 عیسوی میں ہوئی۔"
+      },
+      "refs": [
+        "33:40"
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Muhammad in Islam",
+          "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+        }
+      ]
+    },
+    {
+      "id": "e0",
+      "basis": "none",
+      "title": {
+        "en": "Time not stated",
+        "ur": "زمانہ مذکور نہیں"
+      },
+      "note": {
+        "en": "The Quran does not say when these prophets lived, and the sources we used give no firm date.",
+        "ur": "قرآن نہیں بتاتا کہ یہ انبیاء کب ہوئے، اور ہمارے ماخذ کوئی پختہ تاریخ نہیں دیتے۔"
+      },
+      "refs": [
+        "21:85",
+        "38:41"
+      ],
+      "sources": []
+    }
+  ],
+  "prophets": {
+    "adam": {
+      "era": "e1",
+      "eraBasis": "tradition",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      },
+      "noPlace": {
+        "en": "The Quran says Adam was placed in Paradise and then sent down to the earth (2:35-38); the sources we used name no place on the map.",
+        "ur": "قرآن کے مطابق آدمؑ کو جنت میں رکھا گیا پھر زمین پر اتارا گیا (2:35-38)؛ ہمارے ماخذ نقشے پر کوئی جگہ نہیں بتاتے۔"
+      }
+    },
+    "idris": {
+      "era": "e1",
+      "eraBasis": "tradition",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      },
+      "noPlace": {
+        "en": "The Quran gives no place for Idris (19:56-57).",
+        "ur": "قرآن ادریسؑ کے لیے کوئی جگہ نہیں بتاتا (19:56-57)۔"
+      }
+    },
+    "nuh": {
+      "era": "e1",
+      "eraBasis": "quran",
+      "people": {
+        "en": "His own people.",
+        "ur": "ان کی اپنی قوم۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "11:25-26",
+        "71:1"
+      ]
+    },
+    "hud": {
+      "era": "e2",
+      "eraBasis": "quran",
+      "people": {
+        "en": "'Ad, their brother.",
+        "ur": "عاد، جن کے وہ بھائی تھے۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "7:65",
+        "11:50"
+      ]
+    },
+    "salih": {
+      "era": "e2",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Thamud, their brother.",
+        "ur": "ثمود، جن کے وہ بھائی تھے۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "7:73"
+      ]
+    },
+    "ibrahim": {
+      "era": "e3",
+      "eraBasis": "quran",
+      "people": {
+        "en": "His father and his people, whom he called away from idols.",
+        "ur": "اپنے باپ اور قوم کو، جنہیں انہوں نے بتوں سے ہٹا کر اللہ کی طرف بلایا۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "26:69-77"
+      ]
+    },
+    "lut": {
+      "era": "e3",
+      "eraBasis": "quran",
+      "people": {
+        "en": "His people, whom he called his brothers.",
+        "ur": "اپنی قوم کو، جنہیں وہ اپنے بھائی کہتے تھے۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "26:160-162"
+      ]
+    },
+    "ismail": {
+      "era": "e3",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      }
+    },
+    "ishaq": {
+      "era": "e3",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      }
+    },
+    "yaqub": {
+      "era": "e3",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      }
+    },
+    "yusuf": {
+      "era": "e3",
+      "eraBasis": "quran",
+      "people": {
+        "en": "The Quran says Yusuf came to the Egyptians with clear signs.",
+        "ur": "قرآن کہتا ہے کہ یوسفؑ اہلِ مصر کے پاس واضح نشانیاں لے کر آئے۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "40:34"
+      ]
+    },
+    "shuayb": {
+      "era": "e3",
+      "eraBasis": "tradition",
+      "people": {
+        "en": "Madyan, their brother, and also the people of Aykah.",
+        "ur": "مدین، جن کے وہ بھائی تھے، اور اصحابِ ایکہ بھی۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "7:85",
+        "26:176-177"
+      ]
+    },
+    "musa": {
+      "era": "e4",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Pharaoh and his chiefs, and the Children of Israel.",
+        "ur": "فرعون اور اس کے سرداروں اور بنی اسرائیل کو۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "20:43-44",
+        "14:5"
+      ]
+    },
+    "harun": {
+      "era": "e4",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Sent with Musa to Pharaoh.",
+        "ur": "موسیٰؑ کے ساتھ فرعون کی طرف۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "20:42-43"
+      ]
+    },
+    "dawud": {
+      "era": "e5",
+      "eraBasis": "quran",
+      "people": {
+        "en": "The Children of Israel, in whose kingdom he ruled.",
+        "ur": "بنی اسرائیل، جن کی سلطنت میں انہوں نے حکومت کی۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "2:246-251",
+        "38:26"
+      ]
+    },
+    "sulayman": {
+      "era": "e5",
+      "eraBasis": "quran",
+      "people": {
+        "en": "The kingdom of Dawud he inherited, and the queen of Saba and her people.",
+        "ur": "داؤدؑ کی سلطنت جس کے وہ وارث بنے، اور ملکۂ سبا اور اس کی قوم۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "27:16",
+        "27:28-44"
+      ]
+    },
+    "ilyas": {
+      "era": "e5",
+      "eraBasis": "tradition",
+      "people": {
+        "en": "His people, who called on Ba'l.",
+        "ur": "ان کی قوم، جو بعل کو پکارتی تھی۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "37:123-126"
+      ]
+    },
+    "alyasa": {
+      "era": "e5",
+      "eraBasis": "tradition",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      }
+    },
+    "yunus": {
+      "era": "e5",
+      "eraBasis": "tradition",
+      "people": {
+        "en": "A hundred thousand or more people.",
+        "ur": "ایک لاکھ یا اس سے زیادہ لوگ۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "37:147"
+      ]
+    },
+    "ayyub": {
+      "era": "e0",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      },
+      "noPlace": {
+        "en": "The Quran gives no place for Ayyub (38:41).",
+        "ur": "قرآن ایوبؑ کے لیے کوئی جگہ نہیں بتاتا (38:41)۔"
+      }
+    },
+    "dhulkifl": {
+      "era": "e0",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      },
+      "noPlace": {
+        "en": "The Quran gives no place for Dhul-Kifl (21:85-86).",
+        "ur": "قرآن ذوالکفل کے لیے کوئی جگہ نہیں بتاتا (21:85-86)۔"
+      }
+    },
+    "zakariyya": {
+      "era": "e6",
+      "eraBasis": "quran",
+      "people": {
+        "en": "Not stated in the sources we used.",
+        "ur": "ہمارے استعمال شدہ ماخذ میں مذکور نہیں۔"
+      }
+    },
+    "yahya": {
+      "era": "e6",
+      "eraBasis": "quran",
+      "people": {
+        "en": "The Children of Israel.",
+        "ur": "بنی اسرائیل۔"
+      },
+      "peopleBasis": "tradition",
+      "peopleSource": {
+        "title": "Wikiwand: John the Baptist in Islam",
+        "url": "https://wikiwand.com/en/Yahya_ibn_Zakariya"
+      }
+    },
+    "isa": {
+      "era": "e6",
+      "eraBasis": "quran",
+      "people": {
+        "en": "The Children of Israel.",
+        "ur": "بنی اسرائیل۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "3:49"
+      ]
+    },
+    "muhammad": {
+      "era": "e7",
+      "eraBasis": "quran",
+      "people": {
+        "en": "All of mankind.",
+        "ur": "تمام انسانیت۔"
+      },
+      "peopleBasis": "quran",
+      "peopleRefs": [
+        "34:28",
+        "7:158"
+      ]
+    }
+  },
+  "places": [
+    {
+      "id": "judi",
+      "lat": 37.369,
+      "lng": 42.344,
+      "label": {
+        "en": "Mount Judi",
+        "ur": "جبلِ جودی"
+      },
+      "precision": "area",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "nuh",
+          "kind": "event",
+          "note": {
+            "en": "The Ark rested on al-Judi (11:44). The Quran does not say where Nuh's people lived.",
+            "ur": "کشتی جودی پر ٹھہری (11:44)۔ قرآن نہیں بتاتا کہ نوحؑ کی قوم کہاں رہتی تھی۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "11:44"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Mount Judi",
+          "url": "https://en.wikipedia.org/wiki/Mount_Judi"
+        }
+      ],
+      "refs": [
+        "11:44"
+      ],
+      "note": {
+        "en": "The Quran names al-Judi. Early Islamic and Christian tradition identifies it with a peak near Cizre in south-east Turkey; another tradition says Mount Ararat.",
+        "ur": "قرآن جودی کا نام لیتا ہے۔ ابتدائی اسلامی اور عیسائی روایت اسے جنوب مشرقی ترکی میں جزیرہ ابن عمر (سیزرے) کے قریب کی چوٹی بتاتی ہے؛ ایک اور روایت کوہِ ارارات کہتی ہے۔"
+      }
+    },
+    {
+      "id": "ahqaf",
+      "lat": 16.0,
+      "lng": 49.0,
+      "label": {
+        "en": "Al-Ahqaf (the sand dunes)",
+        "ur": "الاحقاف (ریت کے ٹیلے)"
+      },
+      "precision": "region",
+      "certainty": "disputed",
+      "who": [
+        {
+          "prophet": "hud",
+          "kind": "mission",
+          "note": {
+            "en": "Sent to 'Ad, 'who lived by the sand dunes' (46:21).",
+            "ur": "عاد کی طرف بھیجے گئے، جو ریت کے ٹیلوں میں رہتے تھے (46:21)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "46:21",
+            "7:65"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Hud (prophet)",
+          "url": "https://www.wikipedia.org/wiki/H%C3%BAd"
+        },
+        {
+          "title": "WikiShia: Ahqaf",
+          "url": "https://en.wikishia.net/view/Ahqaf"
+        }
+      ],
+      "refs": [
+        "46:21"
+      ],
+      "note": {
+        "en": "The Quran names al-Ahqaf but not where it was. Sources say south Arabia, possibly eastern Yemen (Hadramawt) and/or western Oman; WikiShia notes the disagreement. The pin marks the general area.",
+        "ur": "قرآن احقاف کا نام لیتا ہے مگر مقام نہیں بتاتا۔ ماخذ جنوبی عرب بتاتے ہیں، ممکنہ طور پر مشرقی یمن (حضرموت) اور/یا مغربی عمان؛ وکی شیعہ اختلاف کا ذکر کرتا ہے۔ نشان عمومی علاقے کو ظاہر کرتا ہے۔"
+      }
+    },
+    {
+      "id": "hijr",
+      "lat": 26.79,
+      "lng": 37.95,
+      "label": {
+        "en": "Al-Hijr (Mada'in Salih)",
+        "ur": "الحِجر (مدائنِ صالح)"
+      },
+      "precision": "exact",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "salih",
+          "kind": "mission",
+          "note": {
+            "en": "Sent to Thamud, the people of al-Hijr (7:73, 15:80).",
+            "ur": "ثمود کی طرف بھیجے گئے، جو اہلِ حجر تھے (7:73، 15:80)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "7:73",
+            "15:80"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Hegra (Mada'in Salih)",
+          "url": "https://en.wikipedia.org/wiki/Hegra"
+        }
+      ],
+      "refs": [
+        "15:80"
+      ],
+      "note": {
+        "en": "The Quran names al-Hijr. Islamic exegetical tradition identifies it with Hegra (Mada'in Salih) in north-west Arabia.",
+        "ur": "قرآن حجر کا نام لیتا ہے۔ اسلامی تفسیری روایت اسے شمال مغربی عرب کے مدائنِ صالح (الحجر) سے پہچانتی ہے۔"
+      }
+    },
+    {
+      "id": "madyan",
+      "lat": 28.3,
+      "lng": 35.6,
+      "label": {
+        "en": "Madyan (Midian)",
+        "ur": "مدین"
+      },
+      "precision": "region",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "shuayb",
+          "kind": "mission",
+          "note": {
+            "en": "Sent to Madyan as their brother (7:85), and later to the people of Aykah (26:176-177).",
+            "ur": "مدین کی طرف بھیجے گئے جن کے وہ بھائی تھے (7:85)، اور بعد میں اصحابِ ایکہ کی طرف (26:176-177)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "7:85",
+            "26:176-177"
+          ]
+        },
+        {
+          "prophet": "musa",
+          "kind": "home",
+          "note": {
+            "en": "Musa fled here from Egypt, drew water for the two women, and stayed for the agreed term (28:22-29).",
+            "ur": "موسیٰؑ مصر سے یہاں آئے، دو عورتوں کے لیے پانی نکالا اور طے شدہ مدت تک ٹھہرے (28:22-29)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "28:22-29"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Midian",
+          "url": "https://en.wikipedia.org/wiki/Midian"
+        },
+        {
+          "title": "WikiShia: Madyan (tribe)",
+          "url": "https://en.wikishia.net/view/Madyan_(tribe)"
+        }
+      ],
+      "refs": [
+        "7:85",
+        "28:23"
+      ],
+      "note": {
+        "en": "The Quran names Madyan. Scholars place it in north-west Arabia, east of the Gulf of Aqaba; the exact site is debated. The pin marks the general area.",
+        "ur": "قرآن مدین کا نام لیتا ہے۔ علماء اسے شمال مغربی عرب میں خلیجِ عقبہ کے مشرق میں بتاتے ہیں؛ عین مقام میں اختلاف ہے۔ نشان عمومی علاقے کو ظاہر کرتا ہے۔"
+      }
+    },
+    {
+      "id": "iraq",
+      "lat": 32.0,
+      "lng": 45.0,
+      "label": {
+        "en": "Iraq (Mesopotamia)",
+        "ur": "عراق (بین النہرین)"
+      },
+      "precision": "region",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "ibrahim",
+          "kind": "home",
+          "note": {
+            "en": "One account says he was born in Iraq. The Quran does not name his birthplace.",
+            "ur": "ایک بیان کے مطابق وہ عراق میں پیدا ہوئے۔ قرآن ان کی جائے پیدائش نہیں بتاتا۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Islamweb: Ibrahim",
+            "url": "https://islamweb.net/en/print.php?id=246025"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Islamweb: Ibrahim",
+          "url": "https://islamweb.net/en/print.php?id=246025"
+        }
+      ],
+      "note": {
+        "en": "Only the region is shown; the sources we used do not name a town.",
+        "ur": "صرف علاقہ دکھایا گیا ہے؛ ہمارے ماخذ کسی شہر کا نام نہیں بتاتے۔"
+      }
+    },
+    {
+      "id": "makkah",
+      "lat": 21.42,
+      "lng": 39.83,
+      "label": {
+        "en": "Makkah",
+        "ur": "مکہ"
+      },
+      "precision": "exact",
+      "certainty": "quran",
+      "who": [
+        {
+          "prophet": "ibrahim",
+          "kind": "event",
+          "note": {
+            "en": "Left his family in a valley without crops by the Sacred House and prayed for them (14:37); raised the foundations of the House with Ismail (2:127).",
+            "ur": "اپنے اہلِ خانہ کو بیت الحرام کے پاس بے کھیتی وادی میں چھوڑا اور ان کے لیے دعا کی (14:37)؛ اسماعیلؑ کے ساتھ بیت اللہ کی بنیادیں اٹھائیں (2:127)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "14:37",
+            "2:127"
+          ]
+        },
+        {
+          "prophet": "ismail",
+          "kind": "home",
+          "note": {
+            "en": "Settled as a child with his mother by the Sacred House (14:37).",
+            "ur": "بچپن میں اپنی والدہ کے ساتھ بیت الحرام کے پاس بسائے گئے (14:37)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "14:37"
+          ]
+        },
+        {
+          "prophet": "muhammad",
+          "kind": "home",
+          "note": {
+            "en": "Born in Makkah about 570 CE according to Wikipedia; the Quran names Makkah in 48:24.",
+            "ur": "وکی پیڈیا کے مطابق تقریباً 570 عیسوی میں مکہ میں پیدا ہوئے؛ قرآن مکہ کا نام 48:24 میں لیتا ہے۔"
+          },
+          "basis": "tradition",
+          "refs": [
+            "48:24"
+          ],
+          "source": {
+            "title": "Wikipedia: Muhammad in Islam",
+            "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+          }
+        }
+      ],
+      "sources": [],
+      "refs": [
+        "48:24",
+        "14:37"
+      ]
+    },
+    {
+      "id": "madinah",
+      "lat": 24.47,
+      "lng": 39.61,
+      "label": {
+        "en": "Madinah",
+        "ur": "مدینہ"
+      },
+      "precision": "exact",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "muhammad",
+          "kind": "home",
+          "note": {
+            "en": "Migrated here and built a community of emigrants and helpers (9:100); died here in 632 CE and is buried under the Green Dome of the Prophet's Mosque.",
+            "ur": "یہاں ہجرت کی اور مہاجرین و انصار کی جماعت بنائی (9:100)؛ 632 عیسوی میں یہیں وفات پائی اور مسجدِ نبوی کے گنبدِ خضرا کے نیچے مدفون ہیں۔"
+          },
+          "basis": "tradition",
+          "refs": [
+            "9:100"
+          ],
+          "source": {
+            "title": "Wikipedia: Muhammad in Islam",
+            "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Muhammad in Islam",
+          "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+        }
+      ],
+      "refs": [
+        "9:100"
+      ]
+    },
+    {
+      "id": "hebron",
+      "lat": 31.5239,
+      "lng": 35.11,
+      "label": {
+        "en": "Hebron (Cave of the Patriarchs)",
+        "ur": "الخلیل (غارِ آبائے کرام)"
+      },
+      "precision": "exact",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "ibrahim",
+          "kind": "burial",
+          "note": {
+            "en": "Islamic tradition places his tomb in the Ibrahimi Mosque (Cave of the Patriarchs).",
+            "ur": "اسلامی روایت ان کی قبر مسجدِ ابراہیمی (غارِ آبائے کرام) میں بتاتی ہے۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Wikipedia: Cave of the Patriarchs",
+            "url": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs"
+          }
+        },
+        {
+          "prophet": "ishaq",
+          "kind": "burial",
+          "note": {
+            "en": "Muslim accounts give burial in Hebron, in the Cave of the Patriarchs.",
+            "ur": "مسلم بیانات کے مطابق خلیل میں غارِ آبائے کرام میں دفن ہوئے۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Muhammad Encyclopedia: Isaac",
+            "url": "https://muhammadencyclopedia.com/article/en/prophet-isaac"
+          }
+        },
+        {
+          "prophet": "yaqub",
+          "kind": "burial",
+          "note": {
+            "en": "Tradition says he died in Egypt and was buried in Hebron.",
+            "ur": "روایت ہے کہ مصر میں وفات ہوئی اور خلیل میں دفن ہوئے۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "WikiShia: Jacob in Islam",
+            "url": "https://en.wikishia.net/view/Jacob_in_Islam"
+          }
+        },
+        {
+          "prophet": "yusuf",
+          "kind": "burial",
+          "note": {
+            "en": "A Wikipedia account gives his resting place at the Cave of the Patriarchs; another commentary says the Egyptians placed him in a coffin near the Nile.",
+            "ur": "وکی پیڈیا کے ایک بیان میں ان کی آرام گاہ غارِ آبائے کرام ہے؛ ایک اور تفسیر کہتی ہے کہ اہلِ مصر نے انہیں نیل کے قریب تابوت میں رکھا۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Wikipedia: Joseph in Islam",
+            "url": "https://en.wikipedia.org/wiki/Joseph_in_Islam"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Cave of the Patriarchs",
+          "url": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs"
+        }
+      ]
+    },
+    {
+      "id": "sodom",
+      "lat": 31.1,
+      "lng": 35.45,
+      "label": {
+        "en": "Sodom (Dead Sea region)",
+        "ur": "سدوم (بحرِ مردار کا علاقہ)"
+      },
+      "precision": "region",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "lut",
+          "kind": "mission",
+          "note": {
+            "en": "Islamic tradition says he was commissioned to the cities of Sodom and Gomorrah (the Quran says he was sent to his people, 26:160-162).",
+            "ur": "اسلامی روایت کے مطابق انہیں سدوم اور عمورہ کے شہروں کی طرف بھیجا گیا (قرآن کہتا ہے کہ انہیں ان کی قوم کی طرف بھیجا گیا، 26:160-162)۔"
+          },
+          "basis": "tradition",
+          "refs": [
+            "26:160-162"
+          ],
+          "source": {
+            "title": "Wikipedia: Lot in Islam",
+            "url": "https://en.wikipedia.org/wiki/Lot_in_Islam"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Lot in Islam",
+          "url": "https://en.wikipedia.org/wiki/Lot_in_Islam"
+        }
+      ],
+      "note": {
+        "en": "The Quran does not name the city. The pin marks the general Dead Sea region where tradition places Sodom.",
+        "ur": "قرآن شہر کا نام نہیں لیتا۔ نشان بحرِ مردار کے عمومی علاقے کو ظاہر کرتا ہے جہاں روایت سدوم کو رکھتی ہے۔"
+      }
+    },
+    {
+      "id": "egypt",
+      "lat": 30.1,
+      "lng": 31.2,
+      "label": {
+        "en": "Egypt",
+        "ur": "مصر"
+      },
+      "precision": "region",
+      "certainty": "quran",
+      "who": [
+        {
+          "prophet": "yusuf",
+          "kind": "home",
+          "note": {
+            "en": "Taken to Egypt as a boy, rose to office there, and brought his family to join him (12:21, 12:99-104).",
+            "ur": "بچپن میں مصر لے جائے گئے، وہاں منصب تک پہنچے اور اپنے خاندان کو بلایا (12:21، 12:99-104)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "12:21",
+            "12:99-104"
+          ]
+        },
+        {
+          "prophet": "yaqub",
+          "kind": "home",
+          "note": {
+            "en": "Came to Egypt in his last years to join Yusuf (12:99-100).",
+            "ur": "آخری برسوں میں یوسفؑ کے پاس مصر آئے (12:99-100)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "12:99-100"
+          ]
+        },
+        {
+          "prophet": "musa",
+          "kind": "mission",
+          "note": {
+            "en": "Sent to Pharaoh (20:43-44); led the Israelites out through the sea (26:52-66).",
+            "ur": "فرعون کی طرف بھیجے گئے (20:43-44)؛ بنی اسرائیل کو سمندر کے پار لے گئے (26:52-66)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "20:43-44",
+            "26:52-66"
+          ]
+        },
+        {
+          "prophet": "harun",
+          "kind": "mission",
+          "note": {
+            "en": "Sent with Musa to Pharaoh (20:42-43); told with him to settle the people in Egypt (10:87).",
+            "ur": "موسیٰؑ کے ساتھ فرعون کی طرف بھیجے گئے (20:42-43)؛ ان کے ساتھ حکم ملا کہ قوم کو مصر میں بسائیں (10:87)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "20:42-43",
+            "10:87"
+          ]
+        }
+      ],
+      "sources": [],
+      "refs": [
+        "12:99",
+        "10:87"
+      ],
+      "note": {
+        "en": "The Quran names Egypt. The pin is the Nile delta area, not a specific city.",
+        "ur": "قرآن مصر کا نام لیتا ہے۔ نشان نیل کے ڈیلٹا کے علاقے میں ہے، کسی مخصوص شہر پر نہیں۔"
+      }
+    },
+    {
+      "id": "sinai",
+      "lat": 28.54,
+      "lng": 33.97,
+      "label": {
+        "en": "Mount Tur (Sinai)",
+        "ur": "طور (سینا)"
+      },
+      "precision": "area",
+      "certainty": "quran",
+      "who": [
+        {
+          "prophet": "musa",
+          "kind": "event",
+          "note": {
+            "en": "Called from the right side of the mountain (Tur) (28:29, 20:80).",
+            "ur": "طور کے دائیں جانب سے پکارے گئے (28:29، 20:80)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "28:29",
+            "20:80"
+          ]
+        },
+        {
+          "prophet": "harun",
+          "kind": "event",
+          "note": {
+            "en": "Left with the people at the foot of the mountain while Musa went for the appointed time (7:142).",
+            "ur": "جب موسیٰؑ مقررہ وقت کے لیے گئے تو قوم کے ساتھ رہے (7:142)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "7:142"
+          ]
+        }
+      ],
+      "sources": [],
+      "refs": [
+        "28:29",
+        "20:80"
+      ],
+      "note": {
+        "en": "The Quran names Mount Tur but does not fix the peak. The pin marks the traditional Sinai area.",
+        "ur": "قرآن طور کا نام لیتا ہے مگر چوٹی متعین نہیں کرتا۔ نشان روایتی سینا کے علاقے کو ظاہر کرتا ہے۔"
+      }
+    },
+    {
+      "id": "israel",
+      "lat": 32.2,
+      "lng": 35.2,
+      "label": {
+        "en": "Land of the Children of Israel",
+        "ur": "بنی اسرائیل کی سرزمین"
+      },
+      "precision": "region",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "dawud",
+          "kind": "mission",
+          "note": {
+            "en": "The Children of Israel's king, who killed Jalut and was given kingship and wisdom (2:251).",
+            "ur": "بنی اسرائیل کے بادشاہ، جنہوں نے جالوت کو قتل کیا اور بادشاہی اور حکمت پائی (2:251)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "2:246-251"
+          ]
+        },
+        {
+          "prophet": "sulayman",
+          "kind": "home",
+          "note": {
+            "en": "Inherited from Dawud (27:16); tradition places the kingdom in this land.",
+            "ur": "داؤدؑ کے وارث بنے (27:16)؛ روایت اس سلطنت کو اسی سرزمین میں بتاتی ہے۔"
+          },
+          "basis": "tradition",
+          "refs": [
+            "27:16"
+          ],
+          "source": {
+            "title": "Wikipedia: Solomon in Islam",
+            "url": "https://en.wikipedia.org/wiki/Solomon_in_Islam"
+          }
+        },
+        {
+          "prophet": "ilyas",
+          "kind": "mission",
+          "note": {
+            "en": "The Bible places Elijah in the northern kingdom of Israel, in the reigns of Ahab and Ahaziah; the Quran names only Ba'l (37:125).",
+            "ur": "بائبل الیاس کو اخیاب اور اخزیاہ کے دور میں شمالی اسرائیلی سلطنت میں بتاتی ہے؛ قرآن صرف بعل کا نام لیتا ہے (37:125)۔"
+          },
+          "basis": "scripture",
+          "source": {
+            "title": "Britannica: Elijah",
+            "url": "https://britannica.com/EBchecked/topic/184625/Elijah"
+          }
+        },
+        {
+          "prophet": "yahya",
+          "kind": "mission",
+          "note": {
+            "en": "Muslim sources say he was sent to guide the Children of Israel.",
+            "ur": "مسلم ماخذ کے مطابق انہیں بنی اسرائیل کی ہدایت کے لیے بھیجا گیا۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Wikiwand: John the Baptist in Islam",
+            "url": "https://wikiwand.com/en/Yahya_ibn_Zakariya"
+          }
+        },
+        {
+          "prophet": "isa",
+          "kind": "mission",
+          "note": {
+            "en": "Made a messenger to the Children of Israel (3:49).",
+            "ur": "بنی اسرائیل کی طرف رسول بنائے گئے (3:49)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "3:49"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Britannica: Elijah",
+          "url": "https://britannica.com/EBchecked/topic/184625/Elijah"
+        }
+      ],
+      "refs": [
+        "3:49",
+        "2:246-251"
+      ],
+      "note": {
+        "en": "The Quran names the Children of Israel, not their land. The pin marks the broad area of today's Israel and Palestine where tradition places these prophets.",
+        "ur": "قرآن بنی اسرائیل کا نام لیتا ہے، ان کی سرزمین کا نہیں۔ نشان آج کے اسرائیل و فلسطین کے وسیع علاقے کو ظاہر کرتا ہے جہاں روایت ان انبیاء کو رکھتی ہے۔"
+      }
+    },
+    {
+      "id": "jerusalem",
+      "lat": 31.78,
+      "lng": 35.23,
+      "label": {
+        "en": "Jerusalem",
+        "ur": "یروشلم (القدس)"
+      },
+      "precision": "exact",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "zakariyya",
+          "kind": "home",
+          "note": {
+            "en": "Tradition says he served in the Second Temple and managed its services; the Quran says he cared for Maryam in the sanctuary (3:37).",
+            "ur": "روایت کے مطابق وہ دوسرے ہیکل میں خدمت اور انتظام سنبھالتے تھے؛ قرآن کہتا ہے وہ محراب میں مریمؑ کی نگہداشت کرتے تھے (3:37)۔"
+          },
+          "basis": "tradition",
+          "refs": [
+            "3:37"
+          ],
+          "source": {
+            "title": "Wikipedia: Zechariah in Islam",
+            "url": "https://en.wikipedia.org/wiki/Zechariah_in_Islam"
+          }
+        },
+        {
+          "prophet": "sulayman",
+          "kind": "burial",
+          "note": {
+            "en": "Some say his burial place is the Haram al-Sharif; the sources we used give no firm evidence.",
+            "ur": "بعض کہتے ہیں ان کی قبر حرمِ شریف میں ہے؛ ہمارے ماخذ کوئی پختہ ثبوت نہیں دیتے۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Wikipedia: Solomon in Islam",
+            "url": "https://en.wikipedia.org/wiki/Solomon_in_Islam"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Zechariah in Islam",
+          "url": "https://en.wikipedia.org/wiki/Zechariah_in_Islam"
+        }
+      ]
+    },
+    {
+      "id": "damascus",
+      "lat": 33.51,
+      "lng": 36.31,
+      "label": {
+        "en": "Damascus (Umayyad Mosque)",
+        "ur": "دمشق (جامع اموی)"
+      },
+      "precision": "exact",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "yahya",
+          "kind": "burial",
+          "note": {
+            "en": "His grave is attributed to the Umayyad Mosque in Damascus.",
+            "ur": "ان کی قبر دمشق کی جامع اموی سے منسوب ہے۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Prophet John (Yahya), Islam101",
+            "url": "https://islam101.com/history/people/prophets/john.htm"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Prophet John (Yahya), Islam101",
+          "url": "https://islam101.com/history/people/prophets/john.htm"
+        }
+      ]
+    },
+    {
+      "id": "aleppo",
+      "lat": 36.2,
+      "lng": 37.16,
+      "label": {
+        "en": "Aleppo (Great Mosque)",
+        "ur": "حلب (جامع مسجد)"
+      },
+      "precision": "exact",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "zakariyya",
+          "kind": "burial",
+          "note": {
+            "en": "A tomb attributed to him is in the Great Mosque of Aleppo.",
+            "ur": "ان سے منسوب مقبرہ حلب کی جامع مسجد میں ہے۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Islamic view of Zechariah, Religion Wiki",
+            "url": "https://religion.fandom.com/wiki/Islamic_view_of_Zechariah"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Islamic view of Zechariah, Religion Wiki",
+          "url": "https://religion.fandom.com/wiki/Islamic_view_of_Zechariah"
+        }
+      ]
+    },
+    {
+      "id": "ashsham",
+      "lat": 34.2,
+      "lng": 37.4,
+      "label": {
+        "en": "Ash-Sham (Greater Syria)",
+        "ur": "الشام (بلادِ شام)"
+      },
+      "precision": "region",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "alyasa",
+          "kind": "home",
+          "note": {
+            "en": "Wikipedia gives his birth and death place as Ash-Sham; the Quran names no place (6:86, 38:48).",
+            "ur": "وکی پیڈیا ان کی جائے پیدائش اور وفات الشام بتاتا ہے؛ قرآن کوئی جگہ نہیں بتاتا (6:86، 38:48)۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Wikipedia: Elisha in Islam",
+            "url": "https://en.wikipedia.org/wiki/Elisha_in_Islam"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Elisha in Islam",
+          "url": "https://en.wikipedia.org/wiki/Elisha_in_Islam"
+        }
+      ],
+      "note": {
+        "en": "Only the broad region is named by the source.",
+        "ur": "ماخذ صرف وسیع علاقے کا نام لیتا ہے۔"
+      }
+    },
+    {
+      "id": "baalbek",
+      "lat": 34.0,
+      "lng": 36.21,
+      "label": {
+        "en": "Baalbek (disputed)",
+        "ur": "بعلبک (اختلافی)"
+      },
+      "precision": "area",
+      "certainty": "disputed",
+      "who": [
+        {
+          "prophet": "ilyas",
+          "kind": "mission",
+          "note": {
+            "en": "Some identify the town of his people with Baalbek; other scholars reject this, since Baalbek is named neither in the Quran nor in the Hebrew Bible.",
+            "ur": "بعض ان کی قوم کی بستی کو بعلبک سے پہچانتے ہیں؛ دوسرے علماء اسے رد کرتے ہیں کیونکہ بعلبک کا نام نہ قرآن میں ہے نہ عبرانی بائبل میں۔"
+          },
+          "basis": "tradition",
+          "source": {
+            "title": "Wikiwand: Elijah in Islam",
+            "url": "https://www.wikiwand.com/en/articles/Elijah_in_Islam"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikiwand: Elijah in Islam",
+          "url": "https://www.wikiwand.com/en/articles/Elijah_in_Islam"
+        }
+      ],
+      "note": {
+        "en": "Shown only because some sources suggest it. This identification is disputed.",
+        "ur": "صرف اس لیے دکھایا گیا کہ بعض ماخذ اسے تجویز کرتے ہیں۔ یہ شناخت اختلافی ہے۔"
+      }
+    },
+    {
+      "id": "nineveh",
+      "lat": 36.36,
+      "lng": 43.15,
+      "label": {
+        "en": "Nineveh (near Mosul)",
+        "ur": "نینوا (موصل کے قریب)"
+      },
+      "precision": "area",
+      "certainty": "tradition",
+      "who": [
+        {
+          "prophet": "yunus",
+          "kind": "mission",
+          "note": {
+            "en": "Tradition names Nineveh as the city of the 'hundred thousand or more' (37:147).",
+            "ur": "روایت 'ایک لاکھ یا اس سے زیادہ' لوگوں کے شہر کو نینوا بتاتی ہے (37:147)۔"
+          },
+          "basis": "tradition",
+          "refs": [
+            "37:147"
+          ],
+          "source": {
+            "title": "Wikipedia: Yunus",
+            "url": "https://www.wikipedia.org/wiki/Yunus"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Yunus",
+          "url": "https://www.wikipedia.org/wiki/Yunus"
+        }
+      ],
+      "refs": [
+        "37:147"
+      ],
+      "note": {
+        "en": "The Quran does not name the city; the identification with Nineveh comes from tradition and the Book of Jonah.",
+        "ur": "قرآن شہر کا نام نہیں لیتا؛ نینوا سے شناخت روایت اور کتابِ یونس سے ہے۔"
+      }
+    },
+    {
+      "id": "saba",
+      "lat": 15.46,
+      "lng": 45.33,
+      "label": {
+        "en": "Saba (Sheba), Marib",
+        "ur": "سبا، مارب"
+      },
+      "precision": "region",
+      "certainty": "disputed",
+      "who": [
+        {
+          "prophet": "sulayman",
+          "kind": "mission",
+          "note": {
+            "en": "Wrote to the queen of Saba and called her and her people to submit to Allah (27:22-44).",
+            "ur": "ملکۂ سبا کو خط لکھا اور اسے اور اس کی قوم کو اللہ کی اطاعت کی دعوت دی (27:22-44)۔"
+          },
+          "basis": "quran",
+          "refs": [
+            "27:22-44"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Sheba",
+          "url": "https://en.wikipedia.org/wiki/Sheba"
+        },
+        {
+          "title": "National Geographic: Where did the Queen of Sheba rule?",
+          "url": "https://www.nationalgeographic.com/history/history-magazine/article/where-queen-sheba-rule-arabia-africa"
+        }
+      ],
+      "refs": [
+        "27:22",
+        "34:15"
+      ],
+      "note": {
+        "en": "The Quran names Saba. Modern historians place the Sabaean heartland around Marib in Yemen; some medieval traditions place Sheba in Ethiopia. The pin shows the Yemen reading.",
+        "ur": "قرآن سبا کا نام لیتا ہے۔ جدید مؤرخین سبائی تہذیب کا مرکز یمن میں مارب کے آس پاس بتاتے ہیں؛ بعض قرونِ وسطیٰ کی روایات سبا کو حبشہ میں رکھتی ہیں۔ نشان یمن والی رائے دکھاتا ہے۔"
+      }
+    }
+  ],
+  "principle": {
+    "refs": [
+      "10:47",
+      "16:36",
+      "14:4",
+      "34:28",
+      "4:164",
+      "40:78"
+    ],
+    "source": {
+      "title": "Ibn Kathir on 14:4, Quran.com",
+      "url": "https://quran.com/14/4/tafsirs"
+    }
+  }
+}

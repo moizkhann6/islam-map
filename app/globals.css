@@ -147,3 +147,62 @@ a.chip{text-decoration:none}
 .basis.grade{border:1px solid var(--gold);color:var(--gold)}
 .pitem details{margin-top:8px}
 .pitem summary{cursor:pointer;color:var(--mute);font-size:14px}
+
+/* ---- prophets map ---- */
+.pmap{margin-top:30px}
+.pmap h2{font-size:24px;color:var(--green)}
+.pm-principle{max-width:760px}
+.pm-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.pm-lbl{font-size:13px;color:var(--mute);min-width:64px}
+.pm-btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 14px;font:inherit;font-size:14px;line-height:1.4;cursor:pointer}
+.pm-btn.small{font-size:13px;padding:3px 12px}
+.pm-btn:hover{border-color:var(--green2)}
+.pm-btn[aria-pressed=true]{background:var(--green);color:var(--bg);border-color:var(--green)}
+.pm-btn:focus-visible,.pm-pin:focus-visible,.pm-link:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.pm-era{margin-top:12px;padding:12px 16px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:10px;background:var(--card);max-width:760px}
+.pm-era p{margin:0 0 6px}
+.pm-mapwrap{margin-top:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:color-mix(in srgb,#4f9bb5 20%,var(--card))}
+.pm-mapwrap svg{display:block;width:100%;height:auto;max-height:78vh;touch-action:manipulation}
+.pm-sea{fill:color-mix(in srgb,#4f9bb5 20%,var(--card))}
+.pm-land{fill:var(--soft);stroke:var(--mute);stroke-width:.8;stroke-opacity:.55}
+.pm-geo{fill:var(--mute);font-family:Inter,system-ui,sans-serif;pointer-events:none;letter-spacing:.04em}
+.pm-geo.sea{font-style:italic;opacity:.8}
+.pm-geo.land{opacity:.55;letter-spacing:.2em}
+html[lang=ur] .pm-geo{font-family:'Noto Nastaliq Urdu',serif;letter-spacing:0}
+.pm-pin{cursor:pointer}
+.pm-pin.dim{opacity:.22}
+.pm-halo{fill:var(--green);fill-opacity:.2;stroke:none}
+.pm-pin.disputed .pm-halo{fill:var(--gold)}
+.pm-dot{stroke-width:2.5}
+.pm-pin.quran .pm-dot{fill:var(--green2);stroke:var(--bg)}
+.pm-pin.tradition .pm-dot{fill:var(--card);stroke:var(--green)}
+.pm-pin.disputed .pm-dot{fill:var(--card);stroke:var(--gold);stroke-dasharray:3 2}
+.pm-selring{fill:none;stroke:var(--gold);stroke-width:2.5}
+.pm-n{font-weight:700;pointer-events:none;font-family:Inter,system-ui,sans-serif}
+.pm-pin.quran .pm-n{fill:var(--bg)}
+.pm-pin.tradition .pm-n,.pm-pin.disputed .pm-n{fill:var(--ink)}
+.pm-name{fill:var(--ink);stroke:var(--bg);paint-order:stroke;stroke-linejoin:round;pointer-events:none;font-family:Inter,system-ui,sans-serif;font-weight:600}
+html[lang=ur] .pm-name{font-family:'Noto Nastaliq Urdu',serif}
+.pm-legend{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;padding:0;margin:10px 0 0;font-size:13px;color:var(--mute)}
+.pm-legend li{display:flex;align-items:center;gap:6px}
+.pm-legend .lg{display:inline-block;width:14px;height:14px;border-radius:50%;border:2.5px solid var(--green)}
+.pm-legend .lg.quran{background:var(--green2);border-color:var(--green2)}
+.pm-legend .lg.tradition{background:var(--card)}
+.pm-legend .lg.disputed{background:var(--card);border:2.5px dashed var(--gold)}
+.pm-legend .lg.halo{background:color-mix(in srgb,var(--green2) 22%,transparent);border:0}
+.pm-panel{margin-top:16px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);min-height:72px}
+.pm-phead{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.pm-phead h3{font-size:20px;color:var(--green)}
+.pm-who,.pm-pins{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
+.pm-who li{padding-top:12px;border-top:1px solid var(--line)}
+.pm-who li.dim{opacity:.55}
+.pm-who p{margin:6px 0}
+.pm-pname{font-weight:600;color:var(--green);margin-inline-end:6px}
+.pm-link{border:0;background:none;color:var(--green);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+.pm-panel .pbadges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pm-table{margin-top:16px}
+.pm-table summary{cursor:pointer;font-weight:600;color:var(--green)}
+.pm-table table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.pm-table th,.pm-table td{text-align:start;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+.pm-table th{color:var(--mute);font-weight:600}
+@media(max-width:640px){.pm-lbl{min-width:100%}.pm-table table{font-size:13px}}
