@@ -1,6 +1,8 @@
 "use client";
-import { useEffect, useState } from "react";
-import { N, TL, PR, RULES, ROAD, T, type Lang } from "@/lib/data";
+import Link from "next/link";
+import { useState } from "react";
+import { useLang } from "./LangProvider";
+import { N, TL, PR, RULES, ROAD, T } from "@/lib/data";
 
 const byId = Object.fromEntries(N.map((n) => [n.id, n]));
 const pos = N.map((_, i) => {
@@ -9,25 +11,10 @@ const pos = N.map((_, i) => {
 });
 
 export default function Home() {
-  const [L, setL] = useState<Lang>("en");
+  const { L } = useLang();
   const [sel, setSel] = useState("quran");
   const t = T[L];
   const n = byId[sel];
-
-  useEffect(() => {
-    try {
-      if (localStorage.getItem("lang") === "ur") setL("ur");
-    } catch {}
-  }, []);
-
-  useEffect(() => {
-    document.documentElement.lang = L;
-    document.documentElement.dir = L === "ur" ? "rtl" : "ltr";
-    document.title = L === "ur" ? "اسلام کا نقشہ | Islam Map" : "Islam Map | اسلام کا نقشہ";
-    try {
-      localStorage.setItem("lang", L);
-    } catch {}
-  }, [L]);
 
   const p = PR[L];
   const arrow = <span className="arrow">→</span>;
@@ -45,22 +32,6 @@ export default function Home() {
 
   return (
     <>
-      <header className="top">
-        <div className="wrap">
-          <div className="brand">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-              <circle cx="12" cy="12" r="9" />
-              <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4" opacity=".5" />
-            </svg>
-            <span>{t.brand}</span>
-          </div>
-          <div className="lang" role="group" aria-label="Language">
-            <button aria-pressed={L === "en"} onClick={() => setL("en")}>English</button>
-            <button aria-pressed={L === "ur"} onClick={() => setL("ur")}>اردو</button>
-          </div>
-        </div>
-      </header>
-
       <section className="hero">
         <div className="wrap">
           <div className="bism" dir="rtl" lang="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
@@ -107,7 +78,11 @@ export default function Home() {
             <div>
               <h3>{n[L]}</h3>
               <p>{n.d[L]}</p>
-              <span className="status">{t.open}: {L === "en" ? "overview only" : "صرف تعارف"}</span>
+              {n.id === "prophets" ? (
+                <Link href="/prophets" className="openlink">{L === "en" ? "Open the prophets section" : "انبیاء کا سیکشن کھولیں"}</Link>
+              ) : (
+                <span className="status">{t.open}: {L === "en" ? "overview only" : "صرف تعارف"}</span>
+              )}
             </div>
             <div>
               <div className="k">{t.you}</div>
@@ -173,9 +148,6 @@ export default function Home() {
         </div>
       </section>
 
-      <footer>
-        <div className="wrap"><span>{t.foot}</span></div>
-      </footer>
     </>
   );
 }
