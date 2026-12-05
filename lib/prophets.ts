@@ -3,12 +3,21 @@ import type { Lang } from "@/lib/data";
 
 type Bi = { en: string; ur: string };
 export type Source = { title: string; url: string };
+export type Rich = {
+  basis: Source[];
+  surahs?: number[];
+  place?: { text: Bi; refs: string[] };
+  story: { title: Bi; text: Bi; refs: string[] }[];
+  lessons: { text: Bi; refs: string[]; source: Source }[];
+  differences: { text: Bi; source: Source }[];
+};
 export type Prophet = {
   id: string;
   name: { en: string; ur: string; ar: string };
   refs: string[];
   summary: Bi;
   notes: { text: Bi; source: Source }[];
+  rich?: Rich;
 };
 export type Group = { id: string; title: Bi; note: Bi; members: string[] };
 export type Relation = {
@@ -46,8 +55,21 @@ export const U: Record<Lang, Record<string, string>> = {
     quran: "Stated in the Quran",
     tradition: "Reported by tradition",
     inQuran: "In the Quran",
+    story: "The story, step by step",
+    storyNote: "Each step is only what the verses say. Open a step to read the verses.",
+    openVerses: "Read the verses",
+    lessons: "What the text brings out",
+    lessonsNote: "Themes drawn from the text, with the source that draws them. They are reflections, not rulings.",
+    differ: "Where scholars differ",
+    readIt: "Read it in the Quran",
+    surah: "Surah",
+    place: "Place",
+    basis: "How we know: outline based on",
+    prev: "Previous",
+    next: "Next",
+    translator: "Urdu translation",
     verses: "The verses",
-    verseCredit: "Arabic text and translation provided by Quran Foundation (Quran.com).",
+    verseCredit: "Arabic text and Urdu translation provided by Quran Foundation (Quran.com).",
     relations: "Family and connections",
     notes: "From scholars and tradition",
     source: "Source",
@@ -72,6 +94,19 @@ export const U: Record<Lang, Record<string, string>> = {
     quran: "قرآن میں مذکور",
     tradition: "روایت میں مذکور",
     inQuran: "قرآن میں",
+    story: "کہانی، مرحلہ وار",
+    storyNote: "ہر مرحلے میں صرف وہی ہے جو آیات بتاتی ہیں۔ آیات پڑھنے کے لیے مرحلہ کھولیں۔",
+    openVerses: "آیات پڑھیں",
+    lessons: "متن سے نمایاں ہونے والے پہلو",
+    lessonsNote: "متن سے اخذ کیے گئے موضوعات، ساتھ اس ماخذ کے جس نے انہیں بیان کیا۔ یہ تاثرات ہیں، فتویٰ نہیں۔",
+    differ: "جہاں علماء میں اختلاف ہے",
+    readIt: "قرآن میں پڑھیں",
+    surah: "سورت",
+    place: "مقام",
+    basis: "ہم کیسے جانتے ہیں: خاکہ اس پر مبنی ہے",
+    prev: "پچھلا",
+    next: "اگلا",
+    translator: "اردو ترجمہ",
     verses: "آیات",
     verseCredit: "عربی متن اور ترجمہ Quran Foundation (Quran.com) کی طرف سے۔",
     relations: "خاندان اور تعلقات",
@@ -88,3 +123,16 @@ export const U: Record<Lang, Record<string, string>> = {
     sourcesNote: "نام: وکی پیڈیا، Prophets and messengers in Islam۔ آیات: Quran.com۔",
   },
 };
+
+export const order = prophetData.groups.flatMap((g) => g.members);
+
+export function neighbours(id: string) {
+  const i = order.indexOf(id);
+  return { prev: i > 0 ? order[i - 1] : null, next: i < order.length - 1 ? order[i + 1] : null };
+}
+
+export function allRefs(p: Prophet): string[] {
+  const set = new Set(p.refs);
+  p.rich?.story.forEach((s) => s.refs.forEach((r) => set.add(r)));
+  return [...set];
+}

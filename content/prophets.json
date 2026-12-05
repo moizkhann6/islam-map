@@ -3,95 +3,327 @@
   "groups": [
     {
       "id": "before-ibrahim",
-      "title": { "en": "Before Ibrahim (traditional order)", "ur": "ابراہیمؑ سے پہلے (روایتی ترتیب)" },
+      "title": {
+        "en": "Before Ibrahim (traditional order)",
+        "ur": "ابراہیمؑ سے پہلے (روایتی ترتیب)"
+      },
       "note": {
         "en": "The order in this group follows traditional lists of the prophets. The Quran itself only states that Nuh came before Ibrahim (6:84).",
         "ur": "اس گروہ کی ترتیب انبیاء کی روایتی فہرستوں کے مطابق ہے۔ قرآن صرف یہ بتاتا ہے کہ نوحؑ ابراہیمؑ سے پہلے تھے (6:84)۔"
       },
-      "members": ["adam", "idris", "nuh", "hud", "salih"]
+      "members": [
+        "adam",
+        "idris",
+        "nuh",
+        "hud",
+        "salih"
+      ]
     },
     {
       "id": "ibrahim-family",
-      "title": { "en": "Ibrahim and his family", "ur": "ابراہیمؑ اور ان کا خاندان" },
+      "title": {
+        "en": "Ibrahim and his family",
+        "ur": "ابراہیمؑ اور ان کا خاندان"
+      },
       "note": {
         "en": "Family links in this group are marked by their basis: stated in the Quran, or reported by tradition.",
         "ur": "اس گروہ میں خاندانی تعلقات پر نشان ہے کہ وہ قرآن میں مذکور ہیں یا روایت سے ثابت ہیں۔"
       },
-      "members": ["ibrahim", "lut", "ismail", "ishaq", "yaqub", "yusuf"]
+      "members": [
+        "ibrahim",
+        "lut",
+        "ismail",
+        "ishaq",
+        "yaqub",
+        "yusuf"
+      ]
     },
     {
       "id": "musa-dawud",
-      "title": { "en": "Musa, Harun and the line of Dawud", "ur": "موسیٰؑ، ہارونؑ اور داؤدؑ کا سلسلہ" },
-      "note": { "en": "", "ur": "" },
-      "members": ["musa", "harun", "dawud", "sulayman"]
+      "title": {
+        "en": "Musa, Harun and the line of Dawud",
+        "ur": "موسیٰؑ، ہارونؑ اور داؤدؑ کا سلسلہ"
+      },
+      "note": {
+        "en": "",
+        "ur": ""
+      },
+      "members": [
+        "musa",
+        "harun",
+        "dawud",
+        "sulayman"
+      ]
     },
     {
       "id": "others",
-      "title": { "en": "Other prophets named in the Quran", "ur": "قرآن میں مذکور دیگر انبیاء" },
+      "title": {
+        "en": "Other prophets named in the Quran",
+        "ur": "قرآن میں مذکور دیگر انبیاء"
+      },
       "note": {
         "en": "The order within this group is not claimed.",
         "ur": "اس گروہ کے اندر ترتیب کا دعویٰ نہیں کیا گیا۔"
       },
-      "members": ["ayyub", "shuayb", "dhulkifl", "yunus", "ilyas", "alyasa"]
+      "members": [
+        "ayyub",
+        "shuayb",
+        "dhulkifl",
+        "yunus",
+        "ilyas",
+        "alyasa"
+      ]
     },
     {
       "id": "zakariyya-isa",
-      "title": { "en": "Zakariyya, Yahya and Isa", "ur": "زکریاؑ، یحییٰؑ اور عیسیٰؑ" },
-      "note": { "en": "", "ur": "" },
-      "members": ["zakariyya", "yahya", "isa"]
+      "title": {
+        "en": "Zakariyya, Yahya and Isa",
+        "ur": "زکریاؑ، یحییٰؑ اور عیسیٰؑ"
+      },
+      "note": {
+        "en": "",
+        "ur": ""
+      },
+      "members": [
+        "zakariyya",
+        "yahya",
+        "isa"
+      ]
     },
     {
       "id": "last",
-      "title": { "en": "The last prophet", "ur": "آخری نبی" },
-      "note": { "en": "", "ur": "" },
-      "members": ["muhammad"]
+      "title": {
+        "en": "The last prophet",
+        "ur": "آخری نبی"
+      },
+      "note": {
+        "en": "",
+        "ur": ""
+      },
+      "members": [
+        "muhammad"
+      ]
     }
   ],
   "prophets": [
     {
       "id": "adam",
-      "name": { "en": "Adam", "ur": "آدم", "ar": "آدَم" },
-      "refs": ["2:30", "3:33", "3:59"],
+      "name": {
+        "en": "Adam",
+        "ur": "آدم",
+        "ar": "آدَم"
+      },
+      "refs": [
+        "2:30",
+        "3:33",
+        "3:59"
+      ],
       "summary": {
         "en": "The Quran says Allah told the angels He was placing a khalifah (often translated successor or representative) on earth (2:30), that He created Adam from dust (3:59), and that He chose Adam (3:33).",
         "ur": "قرآن کے مطابق اللہ نے فرشتوں سے فرمایا کہ وہ زمین میں ایک خلیفہ (جانشین/نمائندہ) بنانے والا ہے (2:30)، اس نے آدمؑ کو مٹی سے پیدا کیا (3:59)، اور انہیں منتخب فرمایا (3:33)۔"
       },
       "notes": [
         {
-          "text": { "en": "Islamic tradition regards Adam as the first human and the first prophet.", "ur": "اسلامی روایت میں آدمؑ پہلے انسان اور پہلے نبی مانے جاتے ہیں۔" },
-          "source": { "title": "Islamtics: 25 Prophets", "url": "https://islamtics.com/prophet-stories/" }
+          "text": {
+            "en": "Islamic tradition regards Adam as the first human and the first prophet.",
+            "ur": "اسلامی روایت میں آدمؑ پہلے انسان اور پہلے نبی مانے جاتے ہیں۔"
+          },
+          "source": {
+            "title": "Islamtics: 25 Prophets",
+            "url": "https://islamtics.com/prophet-stories/"
+          }
         }
       ]
     },
     {
       "id": "idris",
-      "name": { "en": "Idris", "ur": "ادریس", "ar": "إِدْرِيس" },
-      "refs": ["19:56-57", "21:85"],
+      "name": {
+        "en": "Idris",
+        "ur": "ادریس",
+        "ar": "إِدْرِيس"
+      },
+      "refs": [
+        "19:56-57",
+        "21:85"
+      ],
       "summary": {
         "en": "The Quran describes him as truthful and a prophet, says Allah raised him to a high station (19:56-57), and names him among the patient (21:85).",
         "ur": "قرآن انہیں سچا نبی بتاتا ہے، فرماتا ہے کہ اللہ نے انہیں بلند مقام پر اٹھایا (19:56-57)، اور انہیں صبر کرنے والوں میں شمار کرتا ہے (21:85)۔"
       },
       "notes": [
         {
-          "text": { "en": "Many classical scholars identify Idris with Enoch. The Quran does not say so.", "ur": "کئی کلاسیکی علماء ادریسؑ کو حنوخ (Enoch) سے ملاتے ہیں۔ قرآن میں یہ بات مذکور نہیں۔" },
-          "source": { "title": "Islamtics: 25 Prophets", "url": "https://islamtics.com/prophet-stories/" }
+          "text": {
+            "en": "Many classical scholars identify Idris with Enoch. The Quran does not say so.",
+            "ur": "کئی کلاسیکی علماء ادریسؑ کو حنوخ (Enoch) سے ملاتے ہیں۔ قرآن میں یہ بات مذکور نہیں۔"
+          },
+          "source": {
+            "title": "Islamtics: 25 Prophets",
+            "url": "https://islamtics.com/prophet-stories/"
+          }
         }
       ]
     },
     {
       "id": "nuh",
-      "name": { "en": "Nuh (Noah)", "ur": "نوح", "ar": "نُوح" },
-      "refs": ["3:33", "6:84", "11:25-49", "29:14"],
+      "name": {
+        "en": "Nuh (Noah)",
+        "ur": "نوح",
+        "ar": "نُوح"
+      },
+      "refs": [
+        "3:33",
+        "6:84",
+        "11:25-49",
+        "29:14"
+      ],
       "summary": {
         "en": "Sent to his people. His story, including the Flood, is told in 11:25-49, and the Quran gives the length of his mission as 950 years (29:14). Allah says He guided Nuh before Ibrahim (6:84), and chose him (3:33).",
         "ur": "اپنی قوم کی طرف بھیجے گئے۔ ان کا قصہ، بشمول طوفان، 11:25-49 میں ہے، اور قرآن ان کی دعوت کی مدت 950 سال بتاتا ہے (29:14)۔ اللہ فرماتا ہے کہ ابراہیمؑ سے پہلے نوحؑ کو ہدایت دی گئی (6:84)، اور انہیں منتخب فرمایا (3:33)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Surah Nuh overview, al-islam.org",
+            "url": "https://al-islam.org/tr/node/29781"
+          },
+          {
+            "title": "Wikipedia: Nuh (surah)",
+            "url": "https://en.wikipedia.org/wiki/N%C5%AB%E1%B8%A5"
+          }
+        ],
+        "surahs": [
+          7,
+          11,
+          23,
+          26,
+          54,
+          71
+        ],
+        "story": [
+          {
+            "title": {
+              "en": "Sent as a warner",
+              "ur": "خبردار کرنے والا"
+            },
+            "text": {
+              "en": "Nuh is sent to his people as a plain warner: serve none but Allah, or face the punishment of a painful day (11:25-26). The message given to him is to call his people to serve God (71:1-4).",
+              "ur": "نوحؑ اپنی قوم کی طرف کھلے خبردار کرنے والے بن کر بھیجے گئے؛ وہ کہتے ہیں کہ اللہ کے سوا کسی کی بندگی نہ کرو، ورنہ مجھے تم پر ایک دردناک دن کے عذاب کا خوف ہے (11:25-26)۔ انہیں حکم ملا کہ اپنی قوم کو اللہ کی بندگی کی طرف بلائیں (71:1-4)۔"
+            },
+            "refs": [
+              "11:25-26",
+              "71:1-4"
+            ]
+          },
+          {
+            "title": {
+              "en": "A very long call",
+              "ur": "ایک بہت طویل دعوت"
+            },
+            "text": {
+              "en": "The Quran gives the length of his mission as 950 years (29:14). He complains to Allah that his people are not accepting his message (71:5-9).",
+              "ur": "قرآن ان کی دعوت کی مدت 950 سال بتاتا ہے (29:14)۔ وہ اللہ سے شکایت کرتے ہیں کہ قوم ان کا پیغام قبول نہیں کر رہی (71:5-9)۔"
+            },
+            "refs": [
+              "29:14",
+              "71:5-9"
+            ]
+          },
+          {
+            "title": {
+              "en": "Mocked and accused",
+              "ur": "مذاق اور الزام"
+            },
+            "text": {
+              "en": "His people call him a madman (23:25, 54:9). He asks Allah to help him against their denial (23:26).",
+              "ur": "قوم انہیں دیوانہ کہتی ہے (23:25، 54:9)۔ نوحؑ دعا کرتے ہیں کہ ان کے جھٹلانے کے مقابلے میں اللہ ان کی مدد کرے (23:26)۔"
+            },
+            "refs": [
+              "23:25-26",
+              "54:9"
+            ]
+          },
+          {
+            "title": {
+              "en": "The ark",
+              "ur": "کشتی"
+            },
+            "text": {
+              "en": "Allah tells him to make the ark before His eyes (23:27), and to say, once seated in it, 'praise be to Allah who delivered us from the unjust people' (23:28).",
+              "ur": "اللہ انہیں حکم دیتا ہے کہ ہماری نگاہوں کے سامنے کشتی بناؤ (23:27)، اور جب اس میں بیٹھ جاؤ تو کہو کہ شکر ہے اس اللہ کا جس نے ہمیں ظالم قوم سے نجات دی (23:28)۔"
+            },
+            "refs": [
+              "23:27-28"
+            ]
+          },
+          {
+            "title": {
+              "en": "The flood and his son",
+              "ur": "طوفان اور ان کا بیٹا"
+            },
+            "text": {
+              "en": "The flood comes. The Quran tells of Nuh's son, who was among those drowned (11:42-48).",
+              "ur": "طوفان آتا ہے۔ قرآن نوحؑ کے بیٹے کا ذکر کرتا ہے جو غرق ہونے والوں میں تھا (11:42-48)۔"
+            },
+            "refs": [
+              "11:42-48"
+            ]
+          },
+          {
+            "title": {
+              "en": "The outcome",
+              "ur": "انجام"
+            },
+            "text": {
+              "en": "Those who denied the message are drowned (7:64). Nuh prays for the destruction of the disbelievers and for forgiveness for the believers (71:26-28).",
+              "ur": "پیغام کو جھٹلانے والے غرق ہو گئے (7:64)۔ نوحؑ کافروں کی ہلاکت اور مومنوں کی مغفرت کی دعا کرتے ہیں (71:26-28)۔"
+            },
+            "refs": [
+              "7:64",
+              "71:26-28"
+            ]
+          },
+          {
+            "title": {
+              "en": "Praised by Allah",
+              "ur": "اللہ کی طرف سے تعریف"
+            },
+            "text": {
+              "en": "Allah calls Nuh a grateful servant (17:3) and counts him among those He chose (3:33).",
+              "ur": "اللہ نوحؑ کو شکر گزار بندہ کہتا ہے (17:3) اور انہیں منتخب کیے گئے لوگوں میں شمار کرتا ہے (3:33)۔"
+            },
+            "refs": [
+              "17:3",
+              "3:33"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Whether the Flood covered the whole earth or only a region is disputed in Islamic tradition.",
+              "ur": "اسلامی روایت میں اس پر اختلاف ہے کہ طوفان پوری زمین پر آیا یا کسی خاص علاقے میں۔"
+            },
+            "source": {
+              "title": "Wikipedia: Noah in Islam",
+              "url": "https://www.wikipedia.com/wiki/Noah_in_Islam"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "hud",
-      "name": { "en": "Hud", "ur": "ہود", "ar": "هُود" },
-      "refs": ["11:50", "11:58"],
+      "name": {
+        "en": "Hud",
+        "ur": "ہود",
+        "ar": "هُود"
+      },
+      "refs": [
+        "11:50",
+        "11:58"
+      ],
       "summary": {
         "en": "Sent to the people of ʿAad, described as 'their brother Hud', calling them to worship Allah alone (11:50). Allah saved Hud and the believers with him (11:58).",
         "ur": "قومِ عاد کی طرف بھیجے گئے، جنہیں ان کا بھائی کہا گیا؛ انہوں نے اللہ ہی کی عبادت کی دعوت دی (11:50)۔ اللہ نے ہودؑ اور ان کے ساتھ ایمان والوں کو بچا لیا (11:58)۔"
@@ -100,8 +332,16 @@
     },
     {
       "id": "salih",
-      "name": { "en": "Salih", "ur": "صالح", "ar": "صَالِح" },
-      "refs": ["11:61", "11:64", "11:65"],
+      "name": {
+        "en": "Salih",
+        "ur": "صالح",
+        "ar": "صَالِح"
+      },
+      "refs": [
+        "11:61",
+        "11:64",
+        "11:65"
+      ],
       "summary": {
         "en": "Sent to Thamud, described as 'their brother Salih' (11:61). The she-camel of Allah was a sign for them (11:64); they hamstrung her, and he gave them three days (11:65).",
         "ur": "قومِ ثمود کی طرف بھیجے گئے، جنہیں ان کا بھائی کہا گیا (11:61)۔ اللہ کی اونٹنی ان کے لیے نشانی تھی (11:64)؛ قوم نے اس کی کونچیں کاٹ دیں تو انہوں نے تین دن کی مہلت دی (11:65)۔"
@@ -110,8 +350,18 @@
     },
     {
       "id": "ibrahim",
-      "name": { "en": "Ibrahim (Abraham)", "ur": "ابراہیم", "ar": "إِبْرَاهِيم" },
-      "refs": ["3:33", "11:69", "14:39", "19:41", "21:71-72"],
+      "name": {
+        "en": "Ibrahim (Abraham)",
+        "ur": "ابراہیم",
+        "ar": "إِبْرَاهِيم"
+      },
+      "refs": [
+        "3:33",
+        "11:69",
+        "14:39",
+        "19:41",
+        "21:71-72"
+      ],
       "summary": {
         "en": "Described as a man of truth and a prophet (19:41). In old age Allah gave him Ismail and Ishaq (14:39), and delivered him and Lut to the land He had blessed (21:71). Allah also chose the family of Ibrahim (3:33).",
         "ur": "قرآن انہیں سچا نبی کہتا ہے (19:41)۔ بڑھاپے میں اللہ نے انہیں اسماعیلؑ اور اسحاقؑ عطا کیے (14:39)، اور ابراہیمؑ اور لوطؑ کو اس سرزمین کی طرف نجات دی جسے برکت دی گئی تھی (21:71)۔ آلِ ابراہیم کو بھی چنا گیا (3:33)۔"
@@ -120,23 +370,45 @@
     },
     {
       "id": "lut",
-      "name": { "en": "Lut (Lot)", "ur": "لوط", "ar": "لُوط" },
-      "refs": ["11:70", "11:77-83", "21:71"],
+      "name": {
+        "en": "Lut (Lot)",
+        "ur": "لوط",
+        "ar": "لُوط"
+      },
+      "refs": [
+        "11:70",
+        "11:77-83",
+        "21:71"
+      ],
       "summary": {
         "en": "Messengers were sent to the people of Lut (11:70); their story and destruction are told in 11:77-83. Allah delivered Ibrahim and Lut together (21:71).",
         "ur": "فرشتے قومِ لوط کی طرف بھیجے گئے (11:70)؛ ان کا قصہ اور ان کی ہلاکت 11:77-83 میں ہے۔ اللہ نے ابراہیمؑ اور لوطؑ کو ساتھ نجات دی (21:71)۔"
       },
       "notes": [
         {
-          "text": { "en": "Classical sources report that Lut was Ibrahim's nephew.", "ur": "کلاسیکی ماخذ میں آیا ہے کہ لوطؑ، ابراہیمؑ کے بھتیجے تھے۔" },
-          "source": { "title": "Islamtics: 25 Prophets", "url": "https://islamtics.com/prophet-stories/" }
+          "text": {
+            "en": "Classical sources report that Lut was Ibrahim's nephew.",
+            "ur": "کلاسیکی ماخذ میں آیا ہے کہ لوطؑ، ابراہیمؑ کے بھتیجے تھے۔"
+          },
+          "source": {
+            "title": "Islamtics: 25 Prophets",
+            "url": "https://islamtics.com/prophet-stories/"
+          }
         }
       ]
     },
     {
       "id": "ismail",
-      "name": { "en": "Ismail (Ishmael)", "ur": "اسماعیل", "ar": "إِسْمَاعِيل" },
-      "refs": ["14:39", "19:54-55", "21:85"],
+      "name": {
+        "en": "Ismail (Ishmael)",
+        "ur": "اسماعیل",
+        "ar": "إِسْمَاعِيل"
+      },
+      "refs": [
+        "14:39",
+        "19:54-55",
+        "21:85"
+      ],
       "summary": {
         "en": "Described as true to his promise, a messenger and a prophet (19:54-55), and named among the patient (21:85). He was given to Ibrahim in his old age (14:39).",
         "ur": "قرآن انہیں وعدے کا سچا، رسول اور نبی بتاتا ہے (19:54-55)، اور صبر کرنے والوں میں شمار کرتا ہے (21:85)۔ وہ ابراہیمؑ کو بڑھاپے میں عطا ہوئے (14:39)۔"
@@ -145,8 +417,16 @@
     },
     {
       "id": "ishaq",
-      "name": { "en": "Ishaq (Isaac)", "ur": "اسحاق", "ar": "إِسْحَاق" },
-      "refs": ["11:71", "14:39", "21:72"],
+      "name": {
+        "en": "Ishaq (Isaac)",
+        "ur": "اسحاق",
+        "ar": "إِسْحَاق"
+      },
+      "refs": [
+        "11:71",
+        "14:39",
+        "21:72"
+      ],
       "summary": {
         "en": "Given to Ibrahim in his old age (14:39). Glad tidings came of Ishaq and, after Ishaq, Yaqub (11:71), and Allah gave Ibrahim both Ishaq and Yaqub (21:72).",
         "ur": "ابراہیمؑ کو بڑھاپے میں عطا ہوئے (14:39)۔ اسحاقؑ اور ان کے بعد یعقوبؑ کی خوشخبری دی گئی (11:71)، اور اللہ نے ابراہیمؑ کو اسحاقؑ اور یعقوبؑ دونوں عطا کیے (21:72)۔"
@@ -155,8 +435,16 @@
     },
     {
       "id": "yaqub",
-      "name": { "en": "Yaqub (Jacob)", "ur": "یعقوب", "ar": "يَعْقُوب" },
-      "refs": ["11:71", "12:4-6", "21:72"],
+      "name": {
+        "en": "Yaqub (Jacob)",
+        "ur": "یعقوب",
+        "ar": "يَعْقُوب"
+      },
+      "refs": [
+        "11:71",
+        "12:4-6",
+        "21:72"
+      ],
       "summary": {
         "en": "Named after Ishaq in the glad tidings (11:71). He is the father to whom Yusuf told his dream, and who said Allah would perfect His favour on Yusuf and the family of Yaqub as He had on Ibrahim and Ishaq (12:4-6).",
         "ur": "بشارت میں اسحاقؑ کے بعد ان کا ذکر آیا (11:71)۔ یوسفؑ نے اپنا خواب انہی کو سنایا، اور انہوں نے فرمایا کہ اللہ یوسفؑ اور آلِ یعقوب پر اپنی نعمت پوری کرے گا جیسے ابراہیمؑ اور اسحاقؑ پر کی (12:4-6)۔"
@@ -165,18 +453,296 @@
     },
     {
       "id": "yusuf",
-      "name": { "en": "Yusuf (Joseph)", "ur": "یوسف", "ar": "يُوسُف" },
-      "refs": ["12:4-6"],
+      "name": {
+        "en": "Yusuf (Joseph)",
+        "ur": "یوسف",
+        "ar": "يُوسُف"
+      },
+      "refs": [
+        "12:4-6"
+      ],
       "summary": {
         "en": "Told his father Yaqub of a dream of eleven stars, the sun and the moon prostrating to him (12:4). His father said Allah would choose him and perfect His favour on him (12:6). His full story is told in Surah Yusuf (chapter 12).",
         "ur": "انہوں نے اپنے والد یعقوبؑ کو گیارہ ستاروں، سورج اور چاند کے اپنے سامنے سجدہ کرنے کا خواب سنایا (12:4)۔ والد نے فرمایا کہ اللہ انہیں منتخب کرے گا اور ان پر اپنی نعمت پوری کرے گا (12:6)۔ ان کا پورا قصہ سورۃ یوسف (12) میں ہے۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Surah 12 verse outline, islamicstudies.info",
+            "url": "https://islamicstudies.info/reference.php?sura=12"
+          },
+          {
+            "title": "Quran.com Surah Info for Surah 12 (adapted from Tafsir Ibn Ashur)",
+            "url": "https://quran.com/surah/12/info"
+          }
+        ],
+        "surahs": [
+          12
+        ],
+        "place": {
+          "text": {
+            "en": "Canaan, his father's home, and then Egypt.",
+            "ur": "کنعان، جہاں ان کے والد کا گھر تھا، اور پھر مصر۔"
+          },
+          "refs": [
+            "12:19-20",
+            "12:99-104"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "The dream",
+              "ur": "خواب"
+            },
+            "text": {
+              "en": "Yusuf tells his father Yaqub of a dream: eleven stars, the sun and the moon prostrating to him (12:4). His father says Allah will choose him (12:6).",
+              "ur": "یوسفؑ اپنے والد یعقوبؑ کو خواب سناتے ہیں کہ گیارہ ستارے، سورج اور چاند انہیں سجدہ کر رہے ہیں (12:4)۔ والد فرماتے ہیں کہ اللہ انہیں منتخب فرمائے گا (12:6)۔"
+            },
+            "refs": [
+              "12:4-6"
+            ]
+          },
+          {
+            "title": {
+              "en": "Jealous brothers",
+              "ur": "حسد کرنے والے بھائی"
+            },
+            "text": {
+              "en": "His brothers say that Yusuf and his brother are dearer to their father than they are, though they are a strong group (12:8). They take him away and leave him in a well (12:11-15), then tell their father a wolf devoured him (12:16-18).",
+              "ur": "بھائی کہتے ہیں کہ یوسفؑ اور ان کا بھائی والد کو ہم سے زیادہ پیارے ہیں، حالانکہ ہم ایک طاقتور جماعت ہیں (12:8)۔ وہ انہیں لے جا کر کنویں میں ڈال دیتے ہیں (12:11-15) اور والد سے کہتے ہیں کہ انہیں بھیڑیا کھا گیا (12:16-18)۔"
+            },
+            "refs": [
+              "12:8",
+              "12:11-15",
+              "12:16-18"
+            ]
+          },
+          {
+            "title": {
+              "en": "Sold in Egypt",
+              "ur": "مصر میں فروخت"
+            },
+            "text": {
+              "en": "A passing caravan finds him and brings him to Egypt, where he is sold for a small price, a few counted dirhams (12:19-20).",
+              "ur": "ایک قافلہ انہیں پا کر مصر لے جاتا ہے اور چند گنے ہوئے درہموں کے معمولی دام پر بیچ دیتا ہے (12:19-20)۔"
+            },
+            "refs": [
+              "12:19-20"
+            ]
+          },
+          {
+            "title": {
+              "en": "A kind household",
+              "ur": "ایک مہربان گھر"
+            },
+            "text": {
+              "en": "The Egyptian who buys him treats him kindly (12:21-22).",
+              "ur": "جس مصری نے انہیں خریدا وہ ان کے ساتھ اچھا سلوک کرتا ہے (12:21-22)۔"
+            },
+            "refs": [
+              "12:21-22"
+            ]
+          },
+          {
+            "title": {
+              "en": "The test",
+              "ur": "آزمائش"
+            },
+            "text": {
+              "en": "His master's wife tries to seduce him, and Allah protects him (12:23-29).",
+              "ur": "ان کے آقا کی بیوی انہیں اپنی طرف مائل کرنے کی کوشش کرتی ہے، اور اللہ انہیں بچا لیتا ہے (12:23-29)۔"
+            },
+            "refs": [
+              "12:23-29"
+            ]
+          },
+          {
+            "title": {
+              "en": "Prison",
+              "ur": "قید"
+            },
+            "text": {
+              "en": "Women of the town criticise her, she hosts them, and Yusuf is sent to prison (12:30-35).",
+              "ur": "شہر کی عورتیں اس پر باتیں بناتی ہیں، وہ انہیں دعوت دیتی ہے، اور یوسفؑ کو قید کر دیا جاتا ہے (12:30-35)۔"
+            },
+            "refs": [
+              "12:30-35"
+            ]
+          },
+          {
+            "title": {
+              "en": "Dreams in prison",
+              "ur": "قید میں خواب"
+            },
+            "text": {
+              "en": "Two fellow prisoners tell him their dreams and he interprets them (12:36-42). He asks one of them to mention him to his master, but Satan makes the man forget (12:42).",
+              "ur": "قید کے دو ساتھی اپنے خواب سناتے ہیں اور یوسفؑ ان کی تعبیر بتاتے ہیں (12:36-42)۔ وہ ان میں سے ایک سے کہتے ہیں کہ اپنے آقا سے میرا ذکر کرنا، مگر شیطان اسے بھلا دیتا ہے (12:42)۔"
+            },
+            "refs": [
+              "12:36-42"
+            ]
+          },
+          {
+            "title": {
+              "en": "The king's dream",
+              "ur": "بادشاہ کا خواب"
+            },
+            "text": {
+              "en": "The king of Egypt has a dream, and Yusuf interprets it (12:43-49).",
+              "ur": "مصر کے بادشاہ کو ایک خواب آتا ہے اور یوسفؑ اس کی تعبیر بتاتے ہیں (12:43-49)۔"
+            },
+            "refs": [
+              "12:43-49"
+            ]
+          },
+          {
+            "title": {
+              "en": "Innocence and authority",
+              "ur": "بے گناہی اور اختیار"
+            },
+            "text": {
+              "en": "The king examines the case and Yusuf is declared innocent (12:50-52). He is then appointed to the king's cabinet (12:53-57).",
+              "ur": "بادشاہ معاملے کی تحقیق کرتا ہے اور یوسفؑ بے قصور قرار پاتے ہیں (12:50-52)۔ پھر انہیں بادشاہ کی کابینہ میں مقرر کیا جاتا ہے (12:53-57)۔"
+            },
+            "refs": [
+              "12:50-52",
+              "12:53-57"
+            ]
+          },
+          {
+            "title": {
+              "en": "The brothers come",
+              "ur": "بھائی آتے ہیں"
+            },
+            "text": {
+              "en": "His brothers come to Egypt for grain, and Yusuf asks them to bring Benjamin (12:58-62). Their father advises them when they ask to take Benjamin (12:63-68).",
+              "ur": "ان کے بھائی اناج لینے مصر آتے ہیں اور یوسفؑ ان سے بن یامین کو لانے کو کہتے ہیں (12:58-62)۔ جب وہ بن یامین کو ساتھ لے جانے کی اجازت مانگتے ہیں تو والد انہیں نصیحت کرتے ہیں (12:63-68)۔"
+            },
+            "refs": [
+              "12:58-62",
+              "12:63-68"
+            ]
+          },
+          {
+            "title": {
+              "en": "Benjamin and a father's patience",
+              "ur": "بن یامین اور والد کا صبر"
+            },
+            "text": {
+              "en": "Yusuf reveals himself to one brother and arranges for Benjamin to stay on a theft charge (12:69-79). The brothers report to their father, who sends them back (12:80-87).",
+              "ur": "یوسفؑ ایک بھائی پر اپنی پہچان ظاہر کرتے ہیں اور چوری کے الزام میں بن یامین کو روک لینے کی تدبیر کرتے ہیں (12:69-79)۔ بھائی والد کو خبر دیتے ہیں تو وہ انہیں واپس بھیجتے ہیں (12:80-87)۔"
+            },
+            "refs": [
+              "12:69-79",
+              "12:80-87"
+            ]
+          },
+          {
+            "title": {
+              "en": "Forgiveness",
+              "ur": "معافی"
+            },
+            "text": {
+              "en": "Begging for food and charity, the brothers stand before Yusuf. He makes himself known, forgives them and sends for his family (12:88-93).",
+              "ur": "کھانے اور صدقے کی التجا کرتے ہوئے بھائی یوسفؑ کے سامنے آتے ہیں۔ یوسفؑ اپنی پہچان کراتے ہیں، انہیں معاف کر دیتے ہیں اور اپنے گھر والوں کو بلوا بھیجتے ہیں (12:88-93)۔"
+            },
+            "refs": [
+              "12:88-93"
+            ]
+          },
+          {
+            "title": {
+              "en": "Reunion",
+              "ur": "ملاپ"
+            },
+            "text": {
+              "en": "Yaqub receives the good news (12:94-98). The family moves from Canaan to Egypt, and Yusuf prays to die as a Muslim (12:99-104).",
+              "ur": "یعقوبؑ کو خوشخبری ملتی ہے (12:94-98)۔ خاندان کنعان سے مصر منتقل ہوتا ہے، اور یوسفؑ دعا کرتے ہیں کہ ان کا خاتمہ اسلام پر ہو (12:99-104)۔"
+            },
+            "refs": [
+              "12:94-98",
+              "12:99-104"
+            ]
+          }
+        ],
+        "lessons": [
+          {
+            "text": {
+              "en": "Patience under trial, shown by both Yaqub and Yusuf.",
+              "ur": "آزمائش میں صبر، جو یعقوبؑ اور یوسفؑ دونوں کے ہاں نظر آتا ہے۔"
+            },
+            "refs": [
+              "12:18",
+              "12:83",
+              "12:90"
+            ],
+            "source": {
+              "title": "Quran.com Surah Info for Surah 12 (adapted from Tafsir Ibn Ashur)",
+              "url": "https://quran.com/surah/12/info"
+            }
+          },
+          {
+            "text": {
+              "en": "Jealousy and rivalry can arise even among close relatives.",
+              "ur": "قریبی رشتہ داروں میں بھی حسد اور رقابت پیدا ہو سکتی ہے۔"
+            },
+            "refs": [
+              "12:8-10"
+            ],
+            "source": {
+              "title": "Quran.com Surah Info for Surah 12 (adapted from Tafsir Ibn Ashur)",
+              "url": "https://quran.com/surah/12/info"
+            }
+          },
+          {
+            "text": {
+              "en": "Allah's quiet care for those He chooses, often through hidden turns of events.",
+              "ur": "اللہ اپنے منتخب بندوں کی خاموش نگہبانی کرتا ہے، اکثر پوشیدہ موڑوں کے ذریعے۔"
+            },
+            "refs": [
+              "12:21",
+              "12:24",
+              "12:56",
+              "12:100"
+            ],
+            "source": {
+              "title": "Quran.com Surah Info for Surah 12 (adapted from Tafsir Ibn Ashur)",
+              "url": "https://quran.com/surah/12/info"
+            }
+          },
+          {
+            "text": {
+              "en": "True dreams and their interpretation are knowledge Allah gives to whom He wills.",
+              "ur": "سچے خواب اور ان کی تعبیر ایسا علم ہے جو اللہ جسے چاہے عطا کرتا ہے۔"
+            },
+            "refs": [
+              "12:4-6",
+              "12:36-42",
+              "12:43-49",
+              "12:100"
+            ],
+            "source": {
+              "title": "Quran.com Surah Info for Surah 12 (adapted from Tafsir Ibn Ashur)",
+              "url": "https://quran.com/surah/12/info"
+            }
+          }
+        ],
+        "differences": []
+      }
     },
     {
       "id": "ayyub",
-      "name": { "en": "Ayyub (Job)", "ur": "ایوب", "ar": "أَيُّوب" },
-      "refs": ["6:84", "21:83-84"],
+      "name": {
+        "en": "Ayyub (Job)",
+        "ur": "ایوب",
+        "ar": "أَيُّوب"
+      },
+      "refs": [
+        "6:84",
+        "21:83-84"
+      ],
       "summary": {
         "en": "Delivered from his affliction after he called upon his Lord (21:83-84). Named among those Allah guided (6:84).",
         "ur": "اپنے رب کو پکارنے پر انہیں تکلیف سے نجات ملی (21:83-84)۔ ان کا نام ان میں ہے جنہیں اللہ نے ہدایت دی (6:84)۔"
@@ -185,8 +751,14 @@
     },
     {
       "id": "shuayb",
-      "name": { "en": "Shuayb (Jethro)", "ur": "شعیب", "ar": "شُعَيْب" },
-      "refs": ["11:84-86"],
+      "name": {
+        "en": "Shuayb (Jethro)",
+        "ur": "شعیب",
+        "ar": "شُعَيْب"
+      },
+      "refs": [
+        "11:84-86"
+      ],
       "summary": {
         "en": "Sent to the people of Madyan, 'their brother Shuayb', calling them to worship Allah alone (11:84) and reproaching them for dishonest weights and measures (11:84-86).",
         "ur": "اہلِ مدین کی طرف بھیجے گئے، جنہیں ان کا بھائی کہا گیا؛ انہوں نے اللہ ہی کی عبادت کی دعوت دی (11:84) اور ناپ تول میں بددیانتی پر انہیں ٹوکا (11:84-86)۔"
@@ -195,23 +767,44 @@
     },
     {
       "id": "dhulkifl",
-      "name": { "en": "Dhul-Kifl", "ur": "ذوالکفل", "ar": "ذُو ٱلْكِفْل" },
-      "refs": ["21:85"],
+      "name": {
+        "en": "Dhul-Kifl",
+        "ur": "ذوالکفل",
+        "ar": "ذُو ٱلْكِفْل"
+      },
+      "refs": [
+        "21:85"
+      ],
       "summary": {
         "en": "Named among the patient (21:85). The Quran does not give details of his mission.",
         "ur": "صبر کرنے والوں میں ان کا نام آیا ہے (21:85)۔ قرآن ان کی دعوت کی تفصیل بیان نہیں کرتا۔"
       },
       "notes": [
         {
-          "text": { "en": "His identity is debated; suggestions made include Ezekiel, Isaiah and Obadiah.", "ur": "ان کی شناخت میں اختلاف ہے؛ جن کا نام لیا گیا ان میں حزقیل، یسعیاہ اور عوبدیاہ شامل ہیں۔" },
-          "source": { "title": "Wikipedia: Prophets and messengers in Islam", "url": "https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam" }
+          "text": {
+            "en": "His identity is debated; suggestions made include Ezekiel, Isaiah and Obadiah.",
+            "ur": "ان کی شناخت میں اختلاف ہے؛ جن کا نام لیا گیا ان میں حزقیل، یسعیاہ اور عوبدیاہ شامل ہیں۔"
+          },
+          "source": {
+            "title": "Wikipedia: Prophets and messengers in Islam",
+            "url": "https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam"
+          }
         }
       ]
     },
     {
       "id": "musa",
-      "name": { "en": "Musa (Moses)", "ur": "موسیٰ", "ar": "مُوسَىٰ" },
-      "refs": ["6:84", "20:29-35", "20:42-43", "21:48"],
+      "name": {
+        "en": "Musa (Moses)",
+        "ur": "موسیٰ",
+        "ar": "مُوسَىٰ"
+      },
+      "refs": [
+        "6:84",
+        "20:29-35",
+        "20:42-43",
+        "21:48"
+      ],
       "summary": {
         "en": "Allah gave Musa and Harun 'the criterion and a light' (21:48), and told them to go to Pharaoh (20:42-43). Musa asked Allah to appoint his brother Harun as his helper (20:29-35).",
         "ur": "اللہ نے موسیٰؑ اور ہارونؑ کو 'فرقان اور روشنی' دی (21:48)، اور دونوں کو فرعون کے پاس جانے کا حکم دیا (20:42-43)۔ موسیٰؑ نے دعا کی کہ ان کے بھائی ہارونؑ کو ان کا مددگار بنایا جائے (20:29-35)۔"
@@ -220,8 +813,16 @@
     },
     {
       "id": "harun",
-      "name": { "en": "Harun (Aaron)", "ur": "ہارون", "ar": "هَارُون" },
-      "refs": ["19:53", "20:29-32", "21:48"],
+      "name": {
+        "en": "Harun (Aaron)",
+        "ur": "ہارون",
+        "ar": "هَارُون"
+      },
+      "refs": [
+        "19:53",
+        "20:29-32",
+        "21:48"
+      ],
       "summary": {
         "en": "Brother of Musa. Musa asked that Harun be his helper (20:29-32), and Allah gave him prophethood out of His mercy (19:53).",
         "ur": "موسیٰؑ کے بھائی۔ موسیٰؑ نے دعا کی کہ ہارونؑ ان کے مددگار ہوں (20:29-32)، اور اللہ نے اپنی رحمت سے انہیں نبوت عطا کی (19:53)۔"
@@ -230,8 +831,18 @@
     },
     {
       "id": "dawud",
-      "name": { "en": "Dawud (David)", "ur": "داؤد", "ar": "دَاوُۥد" },
-      "refs": ["2:251", "6:84", "17:55", "27:15", "38:17"],
+      "name": {
+        "en": "Dawud (David)",
+        "ur": "داؤد",
+        "ar": "دَاوُۥد"
+      },
+      "refs": [
+        "2:251",
+        "6:84",
+        "17:55",
+        "27:15",
+        "38:17"
+      ],
       "summary": {
         "en": "Killed Goliath (2:251). Described as 'possessor of strength' who repeatedly turned to Allah (38:17), and was given a book (17:55). He and Sulayman were given knowledge (27:15).",
         "ur": "جالوت کو قتل کیا (2:251)۔ قرآن انہیں 'قوت والا' اور بار بار اللہ کی طرف رجوع کرنے والا کہتا ہے (38:17)، اور انہیں کتاب دی گئی (17:55)۔ انہیں اور سلیمانؑ کو علم دیا گیا (27:15)۔"
@@ -240,23 +851,42 @@
     },
     {
       "id": "sulayman",
-      "name": { "en": "Sulayman (Solomon)", "ur": "سلیمان", "ar": "سُلَيْمَان" },
-      "refs": ["27:15", "27:16"],
+      "name": {
+        "en": "Sulayman (Solomon)",
+        "ur": "سلیمان",
+        "ar": "سُلَيْمَان"
+      },
+      "refs": [
+        "27:15",
+        "27:16"
+      ],
       "summary": {
         "en": "Inherited from Dawud and said that people had been taught the language of birds (27:16). He and Dawud were given knowledge (27:15).",
         "ur": "داؤدؑ کے وارث ہوئے اور فرمایا کہ ہمیں پرندوں کی بولی سکھائی گئی ہے (27:16)۔ انہیں اور داؤدؑ کو علم دیا گیا (27:15)۔"
       },
       "notes": [
         {
-          "text": { "en": "Commentators describe him as Dawud's son and successor as prophet and king.", "ur": "مفسرین انہیں داؤدؑ کا بیٹا اور نبوت و بادشاہت میں ان کا جانشین بتاتے ہیں۔" },
-          "source": { "title": "Tazkirul Quran on 27:15, Quran.com", "url": "https://quran.com/27:15/tafsirs/tazkirul-quran-en" }
+          "text": {
+            "en": "Commentators describe him as Dawud's son and successor as prophet and king.",
+            "ur": "مفسرین انہیں داؤدؑ کا بیٹا اور نبوت و بادشاہت میں ان کا جانشین بتاتے ہیں۔"
+          },
+          "source": {
+            "title": "Tazkirul Quran on 27:15, Quran.com",
+            "url": "https://quran.com/27:15/tafsirs/tazkirul-quran-en"
+          }
         }
       ]
     },
     {
       "id": "ilyas",
-      "name": { "en": "Ilyas (Elijah)", "ur": "الیاس", "ar": "إِلْيَاس" },
-      "refs": ["37:123-132"],
+      "name": {
+        "en": "Ilyas (Elijah)",
+        "ur": "الیاس",
+        "ar": "إِلْيَاس"
+      },
+      "refs": [
+        "37:123-132"
+      ],
       "summary": {
         "en": "Described as one of the messengers (37:123). He asked his people whether they would not fear Allah, and why they called on Baal and left the best of creators (37:124-125).",
         "ur": "قرآن انہیں رسولوں میں سے بتاتا ہے (37:123)۔ انہوں نے اپنی قوم سے پوچھا کہ کیا تم اللہ سے نہیں ڈرتے، اور بعل کو پکارتے ہو اور بہترین پیدا کرنے والے کو چھوڑ دیتے ہو (37:124-125)۔"
@@ -265,23 +895,44 @@
     },
     {
       "id": "alyasa",
-      "name": { "en": "Al-Yasa (Elisha)", "ur": "الیسع", "ar": "ٱلْيَسَع" },
-      "refs": ["6:86", "38:48"],
+      "name": {
+        "en": "Al-Yasa (Elisha)",
+        "ur": "الیسع",
+        "ar": "ٱلْيَسَع"
+      },
+      "refs": [
+        "6:86",
+        "38:48"
+      ],
       "summary": {
         "en": "Named among those Allah preferred over the worlds (6:86), and among the good (38:48). The Quran gives no details of his mission.",
         "ur": "ان میں شامل ہیں جنہیں اللہ نے جہانوں پر فضیلت دی (6:86)، اور نیک لوگوں میں ان کا نام آیا ہے (38:48)۔ قرآن ان کی دعوت کی تفصیل نہیں بتاتا۔"
       },
       "notes": [
         {
-          "text": { "en": "Some sources describe him as the successor of Ilyas. The Quran does not state this.", "ur": "بعض ماخذ انہیں الیاسؑ کا جانشین بتاتے ہیں۔ قرآن میں یہ مذکور نہیں۔" },
-          "source": { "title": "Islamtics: 25 Prophets", "url": "https://islamtics.com/prophet-stories/" }
+          "text": {
+            "en": "Some sources describe him as the successor of Ilyas. The Quran does not state this.",
+            "ur": "بعض ماخذ انہیں الیاسؑ کا جانشین بتاتے ہیں۔ قرآن میں یہ مذکور نہیں۔"
+          },
+          "source": {
+            "title": "Islamtics: 25 Prophets",
+            "url": "https://islamtics.com/prophet-stories/"
+          }
         }
       ]
     },
     {
       "id": "yunus",
-      "name": { "en": "Yunus (Jonah)", "ur": "یونس", "ar": "يُونُس" },
-      "refs": ["6:86", "10:98", "21:87-88"],
+      "name": {
+        "en": "Yunus (Jonah)",
+        "ur": "یونس",
+        "ar": "يُونُس"
+      },
+      "refs": [
+        "6:86",
+        "10:98",
+        "21:87-88"
+      ],
       "summary": {
         "en": "Delivered from distress after he called upon his Lord (21:87-88). His people are mentioned in 10:98, the surah that carries his name. Named among those Allah preferred over the worlds (6:86).",
         "ur": "اپنے رب کو پکارنے پر انہیں غم سے نجات ملی (21:87-88)۔ ان کی قوم کا ذکر 10:98 میں ہے، جس سورت کا نام ان کے نام پر ہے۔ ان کا نام ان میں ہے جنہیں اللہ نے جہانوں پر فضیلت دی (6:86)۔"
@@ -290,8 +941,15 @@
     },
     {
       "id": "zakariyya",
-      "name": { "en": "Zakariyya (Zechariah)", "ur": "زکریا", "ar": "زَكَرِيَّا" },
-      "refs": ["19:2-7", "21:89-90"],
+      "name": {
+        "en": "Zakariyya (Zechariah)",
+        "ur": "زکریا",
+        "ar": "زَكَرِيَّا"
+      },
+      "refs": [
+        "19:2-7",
+        "21:89-90"
+      ],
       "summary": {
         "en": "Prayed for an heir and was told of a son named Yahya (19:2-7). Allah answered his prayer and gave him Yahya (21:89-90).",
         "ur": "انہوں نے وارث کی دعا کی اور انہیں یحییٰ نامی بیٹے کی خوشخبری ملی (19:2-7)۔ اللہ نے ان کی دعا قبول کی اور انہیں یحییٰؑ عطا کیے (21:89-90)۔"
@@ -300,8 +958,16 @@
     },
     {
       "id": "yahya",
-      "name": { "en": "Yahya (John)", "ur": "یحییٰ", "ar": "يَحْيَىٰ" },
-      "refs": ["19:7", "19:13-14", "21:90"],
+      "name": {
+        "en": "Yahya (John)",
+        "ur": "یحییٰ",
+        "ar": "يَحْيَىٰ"
+      },
+      "refs": [
+        "19:7",
+        "19:13-14",
+        "21:90"
+      ],
       "summary": {
         "en": "Son of Zakariyya, given by Allah with that name (19:7). Praised for kindness, purity and dutifulness to his parents (19:13-14).",
         "ur": "زکریاؑ کے بیٹے، جن کا نام اللہ نے خود یحییٰ رکھا (19:7)۔ ان کی شفقت، پاکیزگی اور والدین سے حسنِ سلوک کی تعریف کی گئی ہے (19:13-14)۔"
@@ -310,8 +976,17 @@
     },
     {
       "id": "isa",
-      "name": { "en": "Isa (Jesus)", "ur": "عیسیٰ", "ar": "عِيسَىٰ" },
-      "refs": ["3:45", "3:59", "19:16-34", "61:6"],
+      "name": {
+        "en": "Isa (Jesus)",
+        "ur": "عیسیٰ",
+        "ar": "عِيسَىٰ"
+      },
+      "refs": [
+        "3:45",
+        "3:59",
+        "19:16-34",
+        "61:6"
+      ],
       "summary": {
         "en": "Isa son of Maryam, called the Messiah (3:45). His birth is told in 19:16-34 and 3:45-53, and 3:59 compares his creation to Adam's. In 61:6 he says he is Allah's messenger and gives glad tidings of a messenger to come after him, whose name is Ahmad.",
         "ur": "عیسیٰ بن مریم، جنہیں مسیح کہا گیا (3:45)۔ ان کی ولادت کا ذکر 19:16-34 اور 3:45-53 میں ہے، اور 3:59 میں ان کی تخلیق کو آدمؑ کی تخلیق سے تشبیہ دی گئی ہے۔ 61:6 میں وہ فرماتے ہیں کہ میں اللہ کا رسول ہوں اور اپنے بعد آنے والے رسول کی بشارت دیتا ہوں جن کا نام احمد ہے۔"
@@ -320,41 +995,128 @@
     },
     {
       "id": "muhammad",
-      "name": { "en": "Muhammad ﷺ", "ur": "محمد ﷺ", "ar": "مُحَمَّد" },
-      "refs": ["3:144", "33:40", "48:29", "61:6"],
+      "name": {
+        "en": "Muhammad ﷺ",
+        "ur": "محمد ﷺ",
+        "ar": "مُحَمَّد"
+      },
+      "refs": [
+        "3:144",
+        "33:40",
+        "48:29",
+        "61:6"
+      ],
       "summary": {
         "en": "Described in 33:40 as the Messenger of Allah and the Seal of the Prophets. Also named in 3:144 and 48:29, and as Ahmad in 61:6.",
         "ur": "33:40 میں انہیں اللہ کا رسول اور خاتم النبیین کہا گیا ہے۔ ان کا نام 3:144 اور 48:29 میں بھی آیا ہے، اور 61:6 میں احمد کے نام سے۔"
       },
       "notes": [
         {
-          "text": { "en": "By tradition his line goes back to Ismail, as given in the biographies of Ibn Hisham and Ibn Kathir.", "ur": "روایت کے مطابق ان کا نسب اسماعیلؑ تک پہنچتا ہے، جیسا کہ ابن ہشام اور ابن کثیر کی سیرت میں آیا ہے۔" },
-          "source": { "title": "Islamtics: 25 Prophets", "url": "https://islamtics.com/prophet-stories/" }
+          "text": {
+            "en": "By tradition his line goes back to Ismail, as given in the biographies of Ibn Hisham and Ibn Kathir.",
+            "ur": "روایت کے مطابق ان کا نسب اسماعیلؑ تک پہنچتا ہے، جیسا کہ ابن ہشام اور ابن کثیر کی سیرت میں آیا ہے۔"
+          },
+          "source": {
+            "title": "Islamtics: 25 Prophets",
+            "url": "https://islamtics.com/prophet-stories/"
+          }
         }
       ]
     }
   ],
   "relations": [
-    { "type": "father_of", "from": "ibrahim", "to": "ismail", "basis": "quran", "ref": "14:39" },
-    { "type": "father_of", "from": "ibrahim", "to": "ishaq", "basis": "quran", "ref": "14:39" },
-    { "type": "father_of", "from": "ishaq", "to": "yaqub", "basis": "quran", "ref": "11:71" },
-    { "type": "father_of", "from": "yaqub", "to": "yusuf", "basis": "quran", "ref": "12:4-6" },
-    { "type": "father_of", "from": "zakariyya", "to": "yahya", "basis": "quran", "ref": "19:7" },
-    { "type": "brother_of", "from": "musa", "to": "harun", "basis": "quran", "ref": "20:29-30" },
-    { "type": "heir_of", "from": "sulayman", "to": "dawud", "basis": "quran", "ref": "27:16" },
-    { "type": "delivered_with", "from": "lut", "to": "ibrahim", "basis": "quran", "ref": "21:71" },
-    { "type": "came_before", "from": "nuh", "to": "ibrahim", "basis": "quran", "ref": "6:84" },
     {
-      "type": "nephew_of", "from": "lut", "to": "ibrahim", "basis": "tradition",
-      "source": { "title": "Islamtics: 25 Prophets", "url": "https://islamtics.com/prophet-stories/" }
+      "type": "father_of",
+      "from": "ibrahim",
+      "to": "ismail",
+      "basis": "quran",
+      "ref": "14:39"
     },
     {
-      "type": "father_of", "from": "dawud", "to": "sulayman", "basis": "tradition",
-      "source": { "title": "Tazkirul Quran on 27:15, Quran.com", "url": "https://quran.com/27:15/tafsirs/tazkirul-quran-en" }
+      "type": "father_of",
+      "from": "ibrahim",
+      "to": "ishaq",
+      "basis": "quran",
+      "ref": "14:39"
     },
     {
-      "type": "ancestor_of", "from": "ismail", "to": "muhammad", "basis": "tradition",
-      "source": { "title": "Islamtics: 25 Prophets", "url": "https://islamtics.com/prophet-stories/" }
+      "type": "father_of",
+      "from": "ishaq",
+      "to": "yaqub",
+      "basis": "quran",
+      "ref": "11:71"
+    },
+    {
+      "type": "father_of",
+      "from": "yaqub",
+      "to": "yusuf",
+      "basis": "quran",
+      "ref": "12:4-6"
+    },
+    {
+      "type": "father_of",
+      "from": "zakariyya",
+      "to": "yahya",
+      "basis": "quran",
+      "ref": "19:7"
+    },
+    {
+      "type": "brother_of",
+      "from": "musa",
+      "to": "harun",
+      "basis": "quran",
+      "ref": "20:29-30"
+    },
+    {
+      "type": "heir_of",
+      "from": "sulayman",
+      "to": "dawud",
+      "basis": "quran",
+      "ref": "27:16"
+    },
+    {
+      "type": "delivered_with",
+      "from": "lut",
+      "to": "ibrahim",
+      "basis": "quran",
+      "ref": "21:71"
+    },
+    {
+      "type": "came_before",
+      "from": "nuh",
+      "to": "ibrahim",
+      "basis": "quran",
+      "ref": "6:84"
+    },
+    {
+      "type": "nephew_of",
+      "from": "lut",
+      "to": "ibrahim",
+      "basis": "tradition",
+      "source": {
+        "title": "Islamtics: 25 Prophets",
+        "url": "https://islamtics.com/prophet-stories/"
+      }
+    },
+    {
+      "type": "father_of",
+      "from": "dawud",
+      "to": "sulayman",
+      "basis": "tradition",
+      "source": {
+        "title": "Tazkirul Quran on 27:15, Quran.com",
+        "url": "https://quran.com/27:15/tafsirs/tazkirul-quran-en"
+      }
+    },
+    {
+      "type": "ancestor_of",
+      "from": "ismail",
+      "to": "muhammad",
+      "basis": "tradition",
+      "source": {
+        "title": "Islamtics: 25 Prophets",
+        "url": "https://islamtics.com/prophet-stories/"
+      }
     }
   ]
 }
