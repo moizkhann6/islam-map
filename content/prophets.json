@@ -725,7 +725,724 @@
         "en": "Described as a man of truth and a prophet (19:41). In old age Allah gave him Ismail and Ishaq (14:39), and delivered him and Lut to the land He had blessed (21:71). Allah also chose the family of Ibrahim (3:33).",
         "ur": "قرآن انہیں سچا نبی کہتا ہے (19:41)۔ بڑھاپے میں اللہ نے انہیں اسماعیلؑ اور اسحاقؑ عطا کیے (14:39)، اور ابراہیمؑ اور لوطؑ کو اس سرزمین کی طرف نجات دی جسے برکت دی گئی تھی (21:71)۔ آلِ ابراہیم کو بھی چنا گیا (3:33)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Abraham in Islam",
+            "url": "https://en.wikipedia.com/wiki/Prophet_Ibrahim"
+          },
+          {
+            "title": "Al-Mizan on the story of Ibrahim, al-islam.org",
+            "url": "https://al-islam.org/node/196727"
+          },
+          {
+            "title": "IslamWeb: The Story of Prophet Ibrahim I",
+            "url": "https://islamweb.net/en/print.php?id=246025"
+          }
+        ],
+        "surahs": [
+          2,
+          6,
+          11,
+          14,
+          19,
+          21,
+          26,
+          29,
+          37
+        ],
+        "place": {
+          "text": {
+            "en": "Born in Iraq according to one account; later lived in Canaan, passed through Egypt, and settled part of his family in the valley of Makkah.",
+            "ur": "ایک بیان کے مطابق عراق میں پیدا ہوئے؛ بعد میں کنعان میں رہے، مصر سے گزرے اور اپنے خاندان کا ایک حصہ مکہ کی وادی میں بسایا۔"
+          },
+          "refs": [
+            "14:37",
+            "21:71"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Questioning his father and people",
+              "ur": "والد اور قوم سے سوال"
+            },
+            "text": {
+              "en": "Ibrahim asked his father and his people what they worshipped. He spoke to his father gently, asking why he worshipped what neither hears nor sees (19:41-45), and showed his people that their idols could not hear, help or harm (26:70-77).",
+              "ur": "ابراہیمؑ نے اپنے والد اور قوم سے پوچھا کہ تم کس کی عبادت کرتے ہو۔ والد سے نرمی سے پوچھا کہ آپ اس کی عبادت کیوں کرتے ہیں جو نہ سنتا ہے نہ دیکھتا ہے (19:41-45)، اور قوم کو دکھایا کہ ان کے بت نہ سنتے ہیں، نہ فائدہ دیتے ہیں، نہ نقصان (26:70-77)۔"
+            },
+            "refs": [
+              "19:41-45",
+              "26:69-77"
+            ]
+          },
+          {
+            "title": {
+              "en": "Reasoning from star, moon and sun",
+              "ur": "ستارے، چاند اور سورج سے استدلال"
+            },
+            "text": {
+              "en": "He looked at a star, then the moon, then the sun, each time noting that it set and so could not be his Lord, and then turned his face to the One who created the heavens and the earth (6:76-79).",
+              "ur": "انہوں نے ستارے، پھر چاند، پھر سورج کو دیکھا؛ ہر بار کہا کہ یہ ڈوب جاتا ہے اس لیے رب نہیں ہو سکتا، پھر اپنا رخ اس ذات کی طرف کر لیا جس نے آسمان اور زمین بنائے (6:76-79)۔"
+            },
+            "refs": [
+              "6:74-79"
+            ]
+          },
+          {
+            "title": {
+              "en": "Breaking the idols",
+              "ur": "بتوں کو توڑنا"
+            },
+            "text": {
+              "en": "After his people had gone away, he broke their idols into pieces except the largest (21:57-58, 37:91-93). Asked who did it, he said the big one had, and told them to ask the idols if they could speak (21:62-63). They admitted the idols cannot speak (21:65).",
+              "ur": "جب قوم چلی گئی تو انہوں نے بتوں کو ٹکڑے ٹکڑے کر دیا، سوائے سب سے بڑے کے (21:57-58، 37:91-93)۔ پوچھا گیا کہ کس نے کیا، تو کہا کہ اس بڑے نے، انہی سے پوچھ لو اگر بول سکتے ہیں (21:62-63)۔ انہوں نے مانا کہ یہ بولتے نہیں (21:65)۔"
+            },
+            "refs": [
+              "21:57-67",
+              "37:91-93"
+            ]
+          },
+          {
+            "title": {
+              "en": "The fire",
+              "ur": "آگ"
+            },
+            "text": {
+              "en": "His people said to burn him. Allah commanded the fire to be coolness and safety for Ibrahim, and their plan failed (21:68-70).",
+              "ur": "قوم نے کہا کہ اسے جلا دو۔ اللہ نے آگ کو حکم دیا کہ ابراہیم پر ٹھنڈی اور سلامتی والی ہو جا، اور ان کی چال ناکام ہو گئی (21:68-70)۔"
+            },
+            "refs": [
+              "21:68-70",
+              "29:24"
+            ]
+          },
+          {
+            "title": {
+              "en": "Leaving his homeland",
+              "ur": "وطن سے ہجرت"
+            },
+            "text": {
+              "en": "Lut believed him, and Ibrahim said he would emigrate to his Lord (29:26). Allah delivered him and Lut to the land He had blessed (21:71).",
+              "ur": "لوطؑ ان پر ایمان لائے اور ابراہیمؑ نے کہا کہ میں اپنے رب کی طرف ہجرت کرتا ہوں (29:26)۔ اللہ نے انہیں اور لوطؑ کو اس سرزمین کی طرف نجات دی جس میں برکت رکھی تھی (21:71)۔"
+            },
+            "refs": [
+              "29:26",
+              "21:71"
+            ]
+          },
+          {
+            "title": {
+              "en": "Debate with the king, and the four birds",
+              "ur": "بادشاہ سے مناظرہ اور چار پرندے"
+            },
+            "text": {
+              "en": "He argued with one who claimed to give life and death, and silenced him by asking him to bring the sun from the west (2:258). Separately he asked Allah to show him how He gives life to the dead, and was told to take four birds (2:260).",
+              "ur": "انہوں نے اس شخص سے بحث کی جو زندگی اور موت دینے کا دعویٰ کرتا تھا، اور سورج کو مغرب سے لانے کا کہہ کر اسے لاجواب کر دیا (2:258)۔ ایک اور موقع پر انہوں نے اللہ سے پوچھا کہ مردوں کو کیسے زندہ کرتا ہے، تو چار پرندے لینے کا حکم ہوا (2:260)۔"
+            },
+            "refs": [
+              "2:258",
+              "2:260"
+            ]
+          },
+          {
+            "title": {
+              "en": "Guests and glad tidings",
+              "ur": "مہمان اور خوشخبری"
+            },
+            "text": {
+              "en": "Angels came to him as guests; he served them meat. They gave him the news of a son, Ishaq, and Sarah was surprised at her old age (11:69-73, 51:24-30). They were also sent to the people of Lut (11:74-76).",
+              "ur": "فرشتے مہمان بن کر آئے؛ انہوں نے ان کے لیے گوشت پیش کیا۔ انہوں نے بیٹے اسحاقؑ کی خوشخبری دی اور سارہ کو بڑھاپے پر تعجب ہوا (11:69-73، 51:24-30)۔ وہ قومِ لوط کی طرف بھی بھیجے گئے تھے (11:74-76)۔"
+            },
+            "refs": [
+              "11:69-76",
+              "51:24-30"
+            ]
+          },
+          {
+            "title": {
+              "en": "Settling his family at Makkah",
+              "ur": "اہلِ خانہ کو مکہ میں بسانا"
+            },
+            "text": {
+              "en": "He settled some of his offspring in an uncultivated valley by Allah's Sacred House (14:37), and was given the news of a forbearing boy (37:101).",
+              "ur": "انہوں نے اپنی اولاد میں سے بعض کو اللہ کے محترم گھر کے پاس ایک بے کھیتی وادی میں بسایا (14:37)، اور انہیں ایک بردبار لڑکے کی خوشخبری ملی (37:101)۔"
+            },
+            "refs": [
+              "14:37-39",
+              "37:100-101"
+            ]
+          },
+          {
+            "title": {
+              "en": "The sacrifice",
+              "ur": "قربانی کا امتحان"
+            },
+            "text": {
+              "en": "When his son was old enough to work with him, Ibrahim told him he saw in a dream that he was sacrificing him. The son told him to do as commanded. When both had submitted, Allah called to him that he had fulfilled the vision, and ransomed the boy with a great sacrifice (37:102-107).",
+              "ur": "جب بیٹا ان کے ساتھ چلنے پھرنے کی عمر کو پہنچا تو ابراہیمؑ نے کہا کہ میں خواب میں دیکھتا ہوں کہ تمہیں ذبح کر رہا ہوں۔ بیٹے نے کہا کہ جو حکم ملا ہے کر گزریں۔ جب دونوں نے سر جھکا دیا تو اللہ نے پکارا کہ تم نے خواب سچ کر دکھایا، اور ایک بڑی قربانی کے بدلے بچے کو چھڑا لیا (37:102-107)۔"
+            },
+            "refs": [
+              "37:102-111"
+            ]
+          },
+          {
+            "title": {
+              "en": "Raising the Kaaba",
+              "ur": "کعبہ کی تعمیر"
+            },
+            "text": {
+              "en": "Ibrahim and Ismail raised the foundations of the House, asking Allah to accept it (2:127). Ibrahim was told to call people to pilgrimage (22:27).",
+              "ur": "ابراہیمؑ اور اسماعیلؑ نے بیت اللہ کی بنیادیں اٹھائیں اور قبولیت کی دعا کی (2:127)۔ ابراہیمؑ کو حکم ہوا کہ لوگوں میں حج کا اعلان کرو (22:27)۔"
+            },
+            "refs": [
+              "2:125-129",
+              "22:26-27"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Which son was offered for sacrifice? The Quran does not name him in 37:100-111; the news of Ishaq follows the story (37:112). Al-Mizan reads the son as Ismail, while the Bible names Isaac (Genesis 22).",
+              "ur": "قربانی کے لیے پیش کیا گیا بیٹا کون تھا؟ قرآن 37:100-111 میں نام نہیں لیتا؛ اسحاقؑ کی خوشخبری قصے کے بعد آتی ہے (37:112)۔ المیزان اسے اسماعیلؑ سمجھتی ہے، جبکہ بائبل (پیدائش، باب 22) اسحاقؑ کا نام لیتی ہے۔"
+            },
+            "source": {
+              "title": "Al-Mizan on the story of Ibrahim, al-islam.org",
+              "url": "https://al-islam.org/node/196727"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Allah calls him a man of truth and a prophet (19:41), and says He had given him his guidance before and knew him well (21:51).",
+                "ur": "اللہ انہیں سچائی والا نبی کہتا ہے (19:41) اور فرماتا ہے کہ ہم نے پہلے ہی انہیں ہدایت دی اور ہم انہیں خوب جانتے تھے (21:51)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:41",
+                "21:51"
+              ]
+            },
+            {
+              "text": {
+                "en": "After trying him with commands which he fulfilled, Allah made him an imam for the people (2:124).",
+                "ur": "اللہ نے چند احکام سے آزمایا، انہوں نے پورا کیا، تو فرمایا کہ میں تمہیں لوگوں کا امام بناتا ہوں (2:124)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:124"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was sent to call his father and his people away from idols to the worship of Allah alone (26:69-77).",
+                "ur": "وہ اپنے والد اور قوم کو بتوں سے ہٹا کر صرف اللہ کی عبادت کی طرف بلانے کے لیے بھیجے گئے (26:69-77)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:69-77"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah placed prophethood and scripture in his offspring (29:27).",
+                "ur": "اللہ نے نبوت اور کتاب ان کی اولاد میں رکھ دی (29:27)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "29:27"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Stood against idol worship and argued it down with his people (21:51-67) and with the king (2:258).",
+                "ur": "بت پرستی کے خلاف کھڑے ہوئے اور اپنی قوم (21:51-67) اور بادشاہ (2:258) سے دلیل کے ساتھ بحث کی۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:51-67",
+                "2:258"
+              ]
+            },
+            {
+              "text": {
+                "en": "Passed the trial of the sacrifice, which Allah called a clear test (37:102-106).",
+                "ur": "قربانی کے امتحان میں کامیاب ہوئے، جسے اللہ نے کھلا امتحان کہا (37:102-106)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:102-106"
+              ]
+            },
+            {
+              "text": {
+                "en": "With Ismail, raised the foundations of the Kaaba (2:127) and was told to announce the pilgrimage (22:27).",
+                "ur": "اسماعیلؑ کے ساتھ کعبہ کی بنیادیں اٹھائیں (2:127) اور حج کے اعلان کا حکم پایا (22:27)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:127",
+                "22:27"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah gave him Ismail and Ishaq in his old age, and prophethood in his line (14:39, 29:27).",
+                "ur": "اللہ نے بڑھاپے میں انہیں اسماعیلؑ اور اسحاقؑ عطا کیے اور نبوت ان کی نسل میں رکھی (14:39، 29:27)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:39",
+                "29:27"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Allah says the argument he used against his people was something Allah gave him (6:83).",
+                "ur": "اللہ فرماتا ہے کہ قوم کے خلاف ان کی دلیل ہم نے انہیں عطا کی تھی (6:83)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:83"
+              ]
+            },
+            {
+              "text": {
+                "en": "The fire was made cool and safe for him by Allah's command (21:69).",
+                "ur": "اللہ کے حکم سے آگ ان کے لیے ٹھنڈی اور سلامتی والی ہو گئی (21:69)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:69"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was shown how Allah gives life to the dead, using four birds (2:260).",
+                "ur": "انہیں چار پرندوں کے ذریعے دکھایا گیا کہ اللہ مردوں کو کیسے زندہ کرتا ہے (2:260)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:260"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "When thrown into the fire, his last words were: Allah is sufficient for us and the best disposer of affairs (reported by Ibn Abbas, citing 3:173).",
+                "ur": "آگ میں ڈالے جانے کے وقت ان کی آخری بات یہ تھی: ہمیں اللہ کافی ہے اور وہ بہترین کارساز ہے (ابن عباسؓ سے مروی، آیت 3:173 کے حوالے سے)۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 4564 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:4564"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              },
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "Leaving his family in the valley, he asked Allah to make hearts incline to them and to provide them with fruits (14:37).",
+                "ur": "اپنے خاندان کو وادی میں چھوڑتے وقت دعا کی کہ لوگوں کے دل ان کی طرف مائل کر دے اور انہیں پھلوں کا رزق دے (14:37)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:37"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Sahih al-Bukhari 3364 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3364"
+              }
+            },
+            {
+              "text": {
+                "en": "He asked Allah to make Makkah secure and to keep him and his sons from worshipping idols (14:35).",
+                "ur": "دعا کی کہ اس شہر کو امن والا بنا اور مجھے اور میرے بیٹوں کو بت پرستی سے بچا (14:35)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:35"
+              ],
+              "kind": "guidance",
+              "source": {
+                "title": "Duas of Prophet Ibrahim, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "While raising the Kaaba: accept it from us, make us submit to You, and raise a messenger from among them (2:127-129).",
+                "ur": "کعبہ اٹھاتے ہوئے: ہم سے قبول فرما، ہمیں اپنا فرماں بردار بنا، اور ان میں انہی میں سے ایک رسول بھیج (2:127-129)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:127-129"
+              ],
+              "kind": "guidance",
+              "source": {
+                "title": "Duas of Prophet Ibrahim, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "Praise be to Allah who gave me Ismail and Ishaq in old age; my Lord hears prayer (14:39).",
+                "ur": "شکر ہے اس اللہ کا جس نے مجھے بڑھاپے میں اسماعیلؑ اور اسحاقؑ دیے؛ بے شک میرا رب دعا سننے والا ہے (14:39)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:39"
+              ],
+              "kind": "gratitude"
+            },
+            {
+              "text": {
+                "en": "Asking for a righteous son (37:100), and for wisdom, the company of the righteous and a good name among later generations (26:83-85).",
+                "ur": "نیک بیٹے کی دعا (37:100)، اور حکمت، نیکوں کی رفاقت اور بعد والوں میں اچھے ذکر کی دعا (26:83-85)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:100",
+                "26:83-85"
+              ],
+              "kind": "guidance",
+              "source": {
+                "title": "Duas of Prophet Ibrahim, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "He asked forgiveness for himself, his parents and the believers on the Day of Reckoning (14:41).",
+                "ur": "اپنے، اپنے والدین اور مومنوں کے لیے حساب کے دن مغفرت مانگی (14:41)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:41"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas of Prophet Ibrahim, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "Together with his followers: upon You we rely, to You we turn, and to You is the return (60:4).",
+                "ur": "اپنے ساتھیوں کے ساتھ: ہم نے تجھ پر بھروسا کیا، تیری طرف رجوع کیا، اور تیری طرف ہی لوٹنا ہے (60:4)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "60:4"
+              ],
+              "kind": "hardship"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "He taught tawhid and that idols cannot hear, help or harm (26:70-77, 21:66-67).",
+                "ur": "انہوں نے توحید سکھائی اور بتایا کہ بت نہ سنتے ہیں، نہ فائدہ دیتے ہیں، نہ نقصان (26:70-77، 21:66-67)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:70-77",
+                "21:66-67"
+              ]
+            },
+            {
+              "text": {
+                "en": "He enjoined his family to pray and give zakat (19:55).",
+                "ur": "وہ اپنے گھر والوں کو نماز اور زکوٰۃ کا حکم دیتے تھے (19:55)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:55"
+              ]
+            },
+            {
+              "text": {
+                "en": "He and Yaqub told their sons that Allah had chosen the religion for them, so not to die except as Muslims (2:132).",
+                "ur": "انہوں نے اور یعقوبؑ نے اپنے بیٹوں کو وصیت کی کہ اللہ نے تمہارے لیے یہ دین چن لیا ہے، پس مسلمان ہی مرنا (2:132)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:132"
+              ]
+            },
+            {
+              "text": {
+                "en": "He spoke to his father gently even while disagreeing (19:42-47).",
+                "ur": "اختلاف کے باوجود انہوں نے والد سے نرمی سے بات کی (19:42-47)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:42-47"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah gives him and his followers as a model, including in disowning idol worship (60:4).",
+                "ur": "اللہ ان کو اور ان کے ساتھیوں کو نمونہ بتاتا ہے، بت پرستی سے بیزاری کے معاملے میں بھی (60:4)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "60:4"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles are recorded in the Quran for Ibrahim. His conflicts were with his father and people over idols (19:41-48, 21:51-70) and with a king over who gives life and death (2:258).",
+                "ur": "قرآن میں ابراہیمؑ کی کسی جنگ کا ذکر نہیں۔ ان کی کشمکش والد اور قوم سے بتوں پر (19:41-48، 21:51-70) اور ایک بادشاہ سے زندگی و موت کے اختیار پر تھی (2:258)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:41-48",
+                "21:51-70",
+                "2:258"
+              ]
+            },
+            {
+              "text": {
+                "en": "Passing through the land of a tyrant with Sarah, Ibrahim said she was his sister; Allah kept the tyrant from harming her, and he gave Hajar to Sarah.",
+                "ur": "سارہؑ کے ساتھ ایک ظالم بادشاہ کی سرزمین سے گزرتے ہوئے ابراہیمؑ نے انہیں اپنی بہن کہا؛ اللہ نے بادشاہ کو ان پر ہاتھ ڈالنے سے روک دیا اور اس نے ہاجرہؑ کو سارہؑ کو دے دیا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3358 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3358"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "Lut believed in him and migrated with him (29:26, 21:71).",
+                "ur": "لوطؑ ان پر ایمان لائے اور ان کے ساتھ ہجرت کی (29:26، 21:71)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "29:26",
+                "21:71"
+              ]
+            },
+            {
+              "text": {
+                "en": "His wife Sarah, who received the news of Ishaq (11:71-72).",
+                "ur": "ان کی بیوی سارہؑ، جنہیں اسحاقؑ کی خوشخبری ملی (11:71-72)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:71-72"
+              ]
+            },
+            {
+              "text": {
+                "en": "Hajar and her infant son Ismail, whom he left near the site of Zamzam, where water came out for them.",
+                "ur": "ہاجرہؑ اور ان کا شیر خوار بیٹا اسماعیلؑ، جنہیں انہوں نے زمزم کی جگہ کے قریب چھوڑا، جہاں ان کے لیے پانی نکل آیا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3364 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3364"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "His sons Ismail and Ishaq (14:39), and grandson Yaqub (2:132).",
+                "ur": "بیٹے اسماعیلؑ اور اسحاقؑ (14:39) اور پوتے یعقوبؑ (2:132)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:39",
+                "2:132"
+              ]
+            },
+            {
+              "text": {
+                "en": "His father, whom the Quran names Azar (6:74) and whom he kept calling gently (19:41-47).",
+                "ur": "ان کے والد، جنہیں قرآن آزر کہتا ہے (6:74) اور جنہیں وہ نرمی سے بلاتے رہے (19:41-47)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:74",
+                "19:41-47"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "One account says he was born in Iraq to a father who carved idols.",
+                "ur": "ایک بیان کے مطابق وہ عراق میں پیدا ہوئے اور ان کے والد بت تراشتے تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "IslamWeb: The Story of Prophet Ibrahim I",
+                "url": "https://islamweb.net/en/print.php?id=246025"
+              }
+            },
+            {
+              "text": {
+                "en": "Allah describes him as forbearing, tender-hearted and one who turns often to Him (11:75, 9:114).",
+                "ur": "اللہ انہیں بردبار، نرم دل اور بار بار رجوع کرنے والا کہتا ہے (11:75، 9:114)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:75",
+                "9:114"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said Ibrahim circumcised himself at the age of eighty.",
+                "ur": "نبی ﷺ نے فرمایا کہ ابراہیمؑ نے اسی (80) سال کی عمر میں ختنہ کیا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3356 (hadithunlocked.com)",
+                "url": "https://hadithunlocked.com/lulu-marjan/43/41"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said Ibrahim spoke three such statements: two for Allah's sake, \"I am sick\" and \"the big idol did it\", and one about Sarah.",
+                "ur": "نبی ﷺ نے فرمایا کہ ابراہیمؑ نے تین بار ایسی بات کہی: دو اللہ کی خاطر، 'میں بیمار ہوں' اور 'یہ کام بڑے بت نے کیا'، اور ایک سارہؑ کے بارے میں۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3358 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3358"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran records his final counsel to his sons (2:132) but does not narrate his death.",
+                "ur": "قرآن ان کی اپنے بیٹوں کو آخری وصیت بیان کرتا ہے (2:132) مگر ان کی وفات کا واقعہ بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:132"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis says he lived 175 years and was buried by Isaac and Ishmael in the cave of Machpelah, near Hebron, beside Sarah.",
+                "ur": "پیدائش (Genesis) کے مطابق وہ 175 سال جیے اور اسحاقؑ اور اسماعیلؑ نے انہیں حبرون کے قریب مکفیلہ کی غار میں سارہؑ کے پاس دفن کیا۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Genesis 25:7-10 (bible.com)",
+                "url": "https://bible.com/bible/compare/GEN.25.7-10"
+              }
+            },
+            {
+              "text": {
+                "en": "Islamic tradition places his tomb in the Ibrahimi Mosque (Cave of the Patriarchs) in Hebron.",
+                "ur": "اسلامی روایت میں ان کی قبر حبرون کی مسجدِ ابراہیمی (غارِ آبا) میں بتائی جاتی ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Cave of the Patriarchs",
+                "url": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Allah took Ibrahim as a close friend (4:125).",
+                "ur": "اللہ نے ابراہیمؑ کو اپنا خلیل بنایا (4:125)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "4:125"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Quran calls him a nation in himself, devoutly obedient and upright (16:120), and says the people closest to him are those who followed him (3:68).",
+                "ur": "قرآن انہیں ایک پوری امت، فرماں بردار اور یکسو کہتا ہے (16:120) اور فرماتا ہے کہ ابراہیمؑ سے سب سے زیادہ قریب وہ ہیں جنہوں نے ان کی پیروی کی (3:68)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "16:120",
+                "3:68"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was neither a Jew nor a Christian, but upright and submitted (3:67).",
+                "ur": "وہ نہ یہودی تھے نہ نصرانی، بلکہ یکسو مسلم تھے (3:67)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:67"
+              ]
+            },
+            {
+              "text": {
+                "en": "In the hadith of intercession, people come to Ibrahim as Allah's prophet and khalil on earth.",
+                "ur": "شفاعت کی حدیث میں لوگ ابراہیمؑ کے پاس آتے ہیں اور انہیں زمین پر اللہ کا نبی اور خلیل کہتے ہیں۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3361 (tohed.com)",
+                "url": "https://en.tohed.com/hadith/bukhari/chapter/61/sub/2033/"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Eid al-Adha commemorates his willingness to sacrifice his son, and the Hajj goes back to the Kaaba he built.",
+                "ur": "عیدالاضحیٰ ان کے بیٹے کی قربانی کے لیے آمادہ ہونے کی یاد میں منائی جاتی ہے، اور حج اسی کعبہ سے وابستہ ہے جو انہوں نے بنایا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Abraham in Islam",
+                "url": "https://en.wikipedia.com/wiki/Prophet_Ibrahim"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "lut",
@@ -1571,7 +2288,802 @@
         "en": "Allah gave Musa and Harun 'the criterion and a light' (21:48), and told them to go to Pharaoh (20:42-43). Musa asked Allah to appoint his brother Harun as his helper (20:29-35).",
         "ur": "اللہ نے موسیٰؑ اور ہارونؑ کو 'فرقان اور روشنی' دی (21:48)، اور دونوں کو فرعون کے پاس جانے کا حکم دیا (20:42-43)۔ موسیٰؑ نے دعا کی کہ ان کے بھائی ہارونؑ کو ان کا مددگار بنایا جائے (20:29-35)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Moses in Islam",
+            "url": "https://www.wikiwand.com/en/articles/Moses_in_Islam"
+          },
+          {
+            "title": "WikiShia: Moses (prophet)",
+            "url": "https://en.wikishia.net/view/Prophet_Moses_(a)"
+          },
+          {
+            "title": "How did Prophet Musa (as) die? al-islam.org",
+            "url": "https://al-islam.org/node/93741"
+          }
+        ],
+        "surahs": [
+          2,
+          5,
+          7,
+          10,
+          18,
+          20,
+          26,
+          28
+        ],
+        "place": {
+          "text": {
+            "en": "Born in Egypt under Pharaoh, fled to Madyan, received revelation near the mountain (Tur), led the Israelites out of Egypt and through the sea, and travelled with them towards the holy land.",
+            "ur": "مصر میں فرعون کے دور میں پیدا ہوئے، مدین گئے، طور کے پاس وحی پائی، بنی اسرائیل کو مصر سے نکال کر سمندر پار کرایا، اور ان کے ساتھ ارضِ مقدس کی طرف سفر کیا۔"
+          },
+          "refs": [
+            "28:22",
+            "28:29",
+            "20:80"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Born under Pharaoh's decree",
+              "ur": "فرعون کے حکم کے سائے میں پیدائش"
+            },
+            "text": {
+              "en": "Pharaoh divided his people and weakened a group among them, killing their sons (28:4). Allah inspired Musa's mother to nurse him and, when she feared, to cast him into the river, promising to return him and make him a messenger (28:7).",
+              "ur": "فرعون نے اپنی قوم کو گروہوں میں بانٹ دیا اور ایک گروہ کو کمزور کر کے ان کے بیٹوں کو قتل کرتا تھا (28:4)۔ اللہ نے موسیٰؑ کی ماں کو الہام کیا کہ دودھ پلاؤ اور ڈر ہو تو دریا میں ڈال دو، اور وعدہ کیا کہ ہم اسے لوٹائیں گے اور رسول بنائیں گے (28:7)۔"
+            },
+            "refs": [
+              "28:4-7",
+              "20:38-39"
+            ]
+          },
+          {
+            "title": {
+              "en": "In Pharaoh's house",
+              "ur": "فرعون کے گھر میں"
+            },
+            "text": {
+              "en": "Pharaoh's household picked him up. Pharaoh's wife said he would be a comfort to the eye and asked that he not be killed (28:8-9). His sister followed him, and he was returned to his mother so she would not grieve (28:11-13, 20:40).",
+              "ur": "فرعون کے گھر والوں نے انہیں اٹھا لیا۔ فرعون کی بیوی نے کہا کہ یہ میری اور تمہاری آنکھوں کی ٹھنڈک ہے، اسے قتل نہ کرو (28:8-9)۔ ان کی بہن پیچھے گئی اور انہیں ماں کے پاس لوٹا دیا گیا تاکہ وہ غم نہ کرے (28:11-13، 20:40)۔"
+            },
+            "refs": [
+              "28:8-13",
+              "20:40"
+            ]
+          },
+          {
+            "title": {
+              "en": "The Egyptian and the escape",
+              "ur": "مصری کا واقعہ اور فرار"
+            },
+            "text": {
+              "en": "When he reached maturity he was given judgement and knowledge (28:14). He struck an Egyptian who died; he asked Allah's forgiveness and was forgiven (28:15-16). A man warned him that the chiefs were plotting to kill him, and he left the city (28:20-21).",
+              "ur": "جب وہ جوانی کو پہنچے تو انہیں حکمت اور علم دیا گیا (28:14)۔ انہوں نے ایک مصری کو مکا مارا اور وہ مر گیا؛ انہوں نے مغفرت مانگی اور بخشے گئے (28:15-16)۔ ایک شخص نے خبردار کیا کہ سردار انہیں قتل کرنے کا مشورہ کر رہے ہیں، تو وہ شہر سے نکل گئے (28:20-21)۔"
+            },
+            "refs": [
+              "28:14-21",
+              "26:19-21"
+            ]
+          },
+          {
+            "title": {
+              "en": "Madyan",
+              "ur": "مدین"
+            },
+            "text": {
+              "en": "He watered the flocks of two women and then asked Allah for whatever good He would send (28:23-24). One of them came to say her father invited him; the father offered his daughter in marriage in return for years of work (28:25-28).",
+              "ur": "انہوں نے دو عورتوں کے جانوروں کو پانی پلایا اور پھر دعا کی کہ جو بھلائی تو اتارے میں اس کا محتاج ہوں (28:23-24)۔ ان میں سے ایک نے آ کر کہا کہ والد بلاتے ہیں؛ والد نے چند سال کام کے بدلے اپنی بیٹی کا نکاح پیش کیا (28:25-28)۔"
+            },
+            "refs": [
+              "28:22-28"
+            ]
+          },
+          {
+            "title": {
+              "en": "The call at the mountain",
+              "ur": "طور پر ندا"
+            },
+            "text": {
+              "en": "On his way with his family he saw a fire and was called from the blessed valley. He was given the staff and the white hand as signs and was told to go to Pharaoh (20:9-36, 28:29-35). He asked Allah to open his chest, ease his task, loosen his tongue and appoint Harun as helper (20:25-32).",
+              "ur": "اپنے اہل کے ساتھ جاتے ہوئے انہوں نے آگ دیکھی اور مبارک وادی سے انہیں پکارا گیا۔ انہیں عصا اور روشن ہاتھ کی نشانیاں دی گئیں اور فرعون کے پاس جانے کا حکم ہوا (20:9-36، 28:29-35)۔ انہوں نے دعا کی کہ سینہ کھول دے، کام آسان کر دے، زبان کی گرہ کھول دے اور ہارونؑ کو مددگار بنا دے (20:25-32)۔"
+            },
+            "refs": [
+              "20:9-36",
+              "28:29-35"
+            ]
+          },
+          {
+            "title": {
+              "en": "Before Pharaoh",
+              "ur": "فرعون کے سامنے"
+            },
+            "text": {
+              "en": "Musa and Harun were told to speak to Pharaoh gently (20:43-44). Pharaoh asked who their Lord was and Musa answered that He is the One who gave everything its form and guided it (20:49-50). Pharaoh called it magic, and a day was set to face his magicians (20:57-59).",
+              "ur": "موسیٰؑ اور ہارونؑ کو حکم ہوا کہ فرعون سے نرمی سے بات کرو (20:43-44)۔ فرعون نے پوچھا کہ تمہارا رب کون ہے، تو موسیٰؑ نے کہا کہ جس نے ہر چیز کو اس کی صورت دی پھر رہنمائی کی (20:49-50)۔ فرعون نے اسے جادو کہا اور اس کے جادوگروں سے مقابلے کا دن مقرر ہوا (20:57-59)۔"
+            },
+            "refs": [
+              "20:42-59",
+              "26:10-33"
+            ]
+          },
+          {
+            "title": {
+              "en": "The magicians",
+              "ur": "جادوگر"
+            },
+            "text": {
+              "en": "The magicians cast their ropes and sticks; Musa's staff swallowed what they had made, and they fell down in prostration, saying they believed in the Lord of Musa and Harun (20:65-70, 26:43-48). Pharaoh threatened them but they held firm (20:71-73).",
+              "ur": "جادوگروں نے رسیاں اور لاٹھیاں پھینکیں؛ موسیٰؑ کے عصا نے ان کے بنائے ہوئے کو نگل لیا اور وہ سجدے میں گر کر بولے کہ ہم موسیٰ و ہارون کے رب پر ایمان لائے (20:65-70، 26:43-48)۔ فرعون نے انہیں دھمکایا مگر وہ ڈٹے رہے (20:71-73)۔"
+            },
+            "refs": [
+              "20:65-73",
+              "7:103-126"
+            ]
+          },
+          {
+            "title": {
+              "en": "The exodus and the sea",
+              "ur": "نکلنا اور سمندر"
+            },
+            "text": {
+              "en": "Musa was told to leave at night with the believers (26:52). With Pharaoh behind them and the sea ahead, his people feared being caught, and he said his Lord was with him and would guide him (26:61-62). He struck the sea with his staff and it parted; Pharaoh and his army drowned (26:63-66, 20:77-78).",
+              "ur": "موسیٰؑ کو حکم ہوا کہ ایمان والوں کے ساتھ رات کو نکلو (26:52)۔ پیچھے فرعون اور آگے سمندر تھا، ان کی قوم نے پکڑے جانے کا خوف کیا تو انہوں نے کہا کہ میرا رب میرے ساتھ ہے، وہ رہنمائی کرے گا (26:61-62)۔ انہوں نے عصا سمندر پر مارا تو وہ پھٹ گیا؛ فرعون اور اس کا لشکر غرق ہوا (26:63-66، 20:77-78)۔"
+            },
+            "refs": [
+              "26:52-68",
+              "20:77-79"
+            ]
+          },
+          {
+            "title": {
+              "en": "In the wilderness",
+              "ur": "صحرا میں"
+            },
+            "text": {
+              "en": "Allah sent down manna and quails (2:57, 20:80-81), and when his people asked for water Musa struck the rock with his staff and twelve springs flowed (2:60).",
+              "ur": "اللہ نے من و سلویٰ اتارا (2:57، 20:80-81)، اور جب قوم نے پانی مانگا تو موسیٰؑ نے پتھر پر عصا مارا اور بارہ چشمے پھوٹ پڑے (2:60)۔"
+            },
+            "refs": [
+              "2:57-60",
+              "20:80-81"
+            ]
+          },
+          {
+            "title": {
+              "en": "The tablets and the golden calf",
+              "ur": "تختیاں اور سنہری بچھڑا"
+            },
+            "text": {
+              "en": "Musa was called for forty nights and asked to see Allah; the mountain was levelled and he fell unconscious, then repented (7:142-143). He was given tablets (7:145). In his absence his people made a calf under the Samiri's lead (20:85-88). He rebuked them and Harun, then prayed for forgiveness for himself and his brother (7:150-151).",
+              "ur": "موسیٰؑ کو چالیس راتوں کے لیے بلایا گیا اور انہوں نے دیدار کی درخواست کی؛ پہاڑ ریزہ ہو گیا اور وہ بے ہوش ہو کر گر پڑے، پھر توبہ کی (7:142-143)۔ انہیں تختیاں دی گئیں (7:145)۔ ان کی غیر موجودگی میں قوم نے سامری کے کہنے پر بچھڑا بنا لیا (20:85-88)۔ انہوں نے قوم اور ہارونؑ کو ڈانٹا، پھر اپنے اور بھائی کے لیے مغفرت مانگی (7:150-151)۔"
+            },
+            "refs": [
+              "7:142-155",
+              "20:83-98"
+            ]
+          },
+          {
+            "title": {
+              "en": "Journey with the servant of Allah",
+              "ur": "اللہ کے بندے کے ساتھ سفر"
+            },
+            "text": {
+              "en": "Musa travelled to meet a servant to whom Allah had given knowledge (18:65), and each time he could not stay patient at what he saw: the boat, the boy, the wall (18:71-82).",
+              "ur": "موسیٰؑ ایک ایسے بندے سے ملنے چلے جسے اللہ نے علم دیا تھا (18:65)، اور ہر بار جو دیکھا اس پر صبر نہ کر سکے: کشتی، لڑکا اور دیوار (18:71-82)۔"
+            },
+            "refs": [
+              "18:60-82"
+            ]
+          },
+          {
+            "title": {
+              "en": "Refusing the holy land",
+              "ur": "ارضِ مقدس سے انکار"
+            },
+            "text": {
+              "en": "Musa told his people to enter the holy land, but they said there were powerful people in it and told him to go and fight with his Lord (5:20-24). He said he controlled only himself and his brother (5:25), and they were left wandering for forty years (5:26).",
+              "ur": "موسیٰؑ نے قوم سے کہا کہ ارضِ مقدس میں داخل ہو جاؤ، مگر انہوں نے کہا کہ اس میں زور آور لوگ ہیں اور کہا کہ تم اور تمہارا رب جا کر لڑو (5:20-24)۔ انہوں نے کہا کہ میں صرف اپنے اور اپنے بھائی پر اختیار رکھتا ہوں (5:25)، اور وہ چالیس سال بھٹکتے رہے (5:26)۔"
+            },
+            "refs": [
+              "5:20-26"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "The age at which he died is reported as 120, 126, 240 or 250 years, and there is no precise report of where he is buried.",
+              "ur": "ان کی وفات کی عمر 120، 126، 240 یا 250 سال بیان کی گئی ہے، اور مدفن کے بارے میں کوئی قطعی روایت نہیں۔"
+            },
+            "source": {
+              "title": "How did Prophet Musa (as) die? al-islam.org",
+              "url": "https://al-islam.org/node/93741"
+            }
+          },
+          {
+            "text": {
+              "en": "The identity of the old man in Madyan is contested; it is generally said to be Shuayb. The Quran does not name him (28:23).",
+              "ur": "مدین کے بزرگ کی شناخت میں اختلاف ہے؛ عام طور پر شعیبؑ کہا جاتا ہے۔ قرآن نام نہیں لیتا (28:23)۔"
+            },
+            "source": {
+              "title": "Wikipedia: Moses in Islam",
+              "url": "https://www.wikiwand.com/en/articles/Moses_in_Islam"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Allah says he was chosen and sent to Pharaoh, who had transgressed, with gentle speech (20:13, 20:43-44).",
+                "ur": "اللہ فرماتا ہے کہ انہیں چن لیا گیا اور سرکش فرعون کے پاس نرمی سے بات کرنے کے لیے بھیجا گیا (20:13، 20:43-44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:13",
+                "20:43-44"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was sent to bring the Israelites out of darkness into light and to remind them of Allah's days (14:5).",
+                "ur": "وہ بنی اسرائیل کو اندھیروں سے روشنی کی طرف نکالنے اور اللہ کے دن یاد دلانے کے لیے بھیجے گئے (14:5)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:5"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah gave him and Harun the criterion and a light (21:48), and gave Musa the Book as guidance (17:2).",
+                "ur": "اللہ نے موسیٰ اور ہارونؑ کو فرقان اور روشنی دی (21:48) اور موسیٰؑ کو کتاب بطور ہدایت دی (17:2)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:48",
+                "17:2"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah says He chose him by His messages and by speaking to him (7:144).",
+                "ur": "اللہ فرماتا ہے کہ میں نے تمہیں اپنے پیغامات اور اپنے کلام سے چن لیا (7:144)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:144"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Confronted Pharaoh with the signs and the magicians' contest (20:57-73).",
+                "ur": "فرعون کا نشانیوں اور جادوگروں کے مقابلے کے ساتھ سامنا کیا (20:57-73)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:57-73"
+              ]
+            },
+            {
+              "text": {
+                "en": "Led the Israelites out of Egypt and through the sea (26:52-66).",
+                "ur": "بنی اسرائیل کو مصر سے نکالا اور سمندر پار کرایا (26:52-66)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:52-66"
+              ]
+            },
+            {
+              "text": {
+                "en": "Received the tablets and the Torah (7:145, 17:2).",
+                "ur": "تختیاں اور تورات پائی (7:145، 17:2)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:145",
+                "17:2"
+              ]
+            },
+            {
+              "text": {
+                "en": "Led his people through the wilderness, where Allah sent manna, quails and water (2:57-60).",
+                "ur": "قوم کو صحرا میں چلایا، جہاں اللہ نے من و سلویٰ اور پانی دیا (2:57-60)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:57-60"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The staff: it became a serpent and swallowed the magicians' work (20:17-21, 20:69).",
+                "ur": "عصا: وہ سانپ بن گیا اور جادوگروں کے بنائے ہوئے کو نگل گیا (20:17-21، 20:69)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:17-22",
+                "20:65-70"
+              ]
+            },
+            {
+              "text": {
+                "en": "The white hand, without disease, as a second sign (20:22).",
+                "ur": "روشن ہاتھ، بغیر کسی بیماری کے، دوسری نشانی کے طور پر (20:22)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:22"
+              ]
+            },
+            {
+              "text": {
+                "en": "Striking the sea with the staff split it (26:63), and striking the rock released twelve springs (2:60).",
+                "ur": "عصا سے سمندر مارنے پر وہ پھٹ گیا (26:63) اور پتھر پر مارنے سے بارہ چشمے بہہ نکلے (2:60)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:63",
+                "2:60"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah spoke to him directly (4:164).",
+                "ur": "اللہ نے ان سے براہِ راست کلام کیا (4:164)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "4:164"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "Ordered to go to Pharaoh, he prayed: my Lord, expand my chest, ease my task, loosen the knot in my tongue (20:25-28).",
+                "ur": "فرعون کے پاس جانے کا حکم ملنے پر دعا کی: اے میرے رب، میرا سینہ کھول دے، میرا کام آسان کر دے اور میری زبان کی گرہ کھول دے (20:25-28)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:25-28"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas of Prophet Musa, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "He asked for his brother Harun to be appointed as his helper (20:29-32).",
+                "ur": "انہوں نے اپنے بھائی ہارونؑ کو مددگار بنانے کی دعا کی (20:29-32)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:29-32"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas of Prophet Musa, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "After killing the Egyptian: my Lord, I have wronged myself, so forgive me (28:16).",
+                "ur": "مصری کے مرنے کے بعد: اے میرے رب، میں نے اپنے آپ پر ظلم کیا، مجھے بخش دے (28:16)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:16"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas of Prophet Musa, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "Then: my Lord, for the favour You have shown me, I will never be a supporter of criminals (28:17).",
+                "ur": "پھر: اے میرے رب، تو نے مجھ پر جو انعام کیا اس کے بدلے میں کبھی مجرموں کا مددگار نہیں بنوں گا (28:17)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:17"
+              ],
+              "kind": "gratitude"
+            },
+            {
+              "text": {
+                "en": "Fleeing the city: my Lord, save me from the wrongdoing people (28:21).",
+                "ur": "شہر سے نکلتے ہوئے: اے میرے رب، مجھے ظالم لوگوں سے بچا (28:21)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:21"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "At the well in Madyan: my Lord, I am in need of whatever good You send down to me (28:24).",
+                "ur": "مدین کے کنویں پر: اے میرے رب، جو بھی بھلائی تو مجھ پر اتارے میں اس کا محتاج ہوں (28:24)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:24"
+              ],
+              "kind": "guidance",
+              "source": {
+                "title": "Duas of Prophet Musa, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "At the sea, with Pharaoh behind: indeed my Lord is with me; He will guide me (26:62).",
+                "ur": "سمندر کے سامنے، فرعون پیچھے ہوتے ہوئے: ہرگز نہیں، میرا رب میرے ساتھ ہے، وہ مجھے راستہ دکھائے گا (26:62)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:62"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "After asking to see Allah: glory be to You, I repent to You, and I am the first of the believers (7:143).",
+                "ur": "دیدار کی درخواست کے بعد: تو پاک ہے، میں تیری طرف توبہ کرتا ہوں اور میں سب سے پہلے ایمان لانے والا ہوں (7:143)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:143"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas of Prophet Musa, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "After the calf: my Lord, forgive me and my brother and admit us into Your mercy (7:151).",
+                "ur": "بچھڑے کے واقعے کے بعد: اے میرے رب، مجھے اور میرے بھائی کو بخش دے اور ہمیں اپنی رحمت میں داخل کر (7:151)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:151"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas of Prophet Musa, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "He asked for good in this world and the next and turned to Allah (7:155-156).",
+                "ur": "دنیا اور آخرت میں بھلائی مانگی اور اللہ کی طرف رجوع کیا (7:155-156)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:155-156"
+              ],
+              "kind": "forgiveness"
+            },
+            {
+              "text": {
+                "en": "Against Pharaoh and his chiefs: destroy their wealth and harden their hearts (10:88).",
+                "ur": "فرعون اور اس کے سرداروں کے خلاف: ان کے مال برباد کر دے اور ان کے دل سخت کر دے (10:88)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "10:88-89"
+              ],
+              "kind": "hardship"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Speak gently even to a tyrant (20:43-44).",
+                "ur": "ظالم سے بھی نرمی سے بات کرو (20:43-44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:43-44"
+              ]
+            },
+            {
+              "text": {
+                "en": "If you have believed in Allah, then rely upon Him if you submit (10:84).",
+                "ur": "اگر تم اللہ پر ایمان لائے ہو تو اسی پر بھروسا کرو اگر تم فرماں بردار ہو (10:84)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "10:84"
+              ]
+            },
+            {
+              "text": {
+                "en": "Seek help in Allah and be patient; the earth belongs to Allah (7:128).",
+                "ur": "اللہ سے مدد مانگو اور صبر کرو؛ زمین اللہ کی ہے (7:128)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:128"
+              ]
+            },
+            {
+              "text": {
+                "en": "He taught worship of Allah alone and gave the law in the tablets (7:145, 20:98).",
+                "ur": "انہوں نے صرف اللہ کی عبادت سکھائی اور تختیوں میں احکام دیے (7:145، 20:98)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:145",
+                "20:98"
+              ]
+            },
+            {
+              "text": {
+                "en": "He told his people that Allah had given them favours, and not to turn back in disobedience (5:20-21).",
+                "ur": "انہوں نے قوم سے کہا کہ اللہ کی نعمتیں یاد کرو اور نافرمانی میں پیچھے نہ ہٹو (5:20-21)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:20-21"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battle led by Musa is recorded in the Quran. The nearest is the command to enter the holy land, where his people refused to fight (5:20-26).",
+                "ur": "قرآن میں موسیٰؑ کی قیادت میں کسی جنگ کا ذکر نہیں۔ سب سے قریب ارضِ مقدس میں داخلے کا حکم ہے، جہاں ان کی قوم نے لڑنے سے انکار کیا (5:20-26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:20-26"
+              ]
+            },
+            {
+              "text": {
+                "en": "His main conflict was with Pharaoh, who drowned with his army (26:60-66, 10:90).",
+                "ur": "ان کی اصل کشمکش فرعون سے تھی جو اپنے لشکر سمیت غرق ہوا (26:60-66، 10:90)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "26:60-66",
+                "10:90"
+              ]
+            },
+            {
+              "text": {
+                "en": "Within his own people, the golden calf (20:85-98) and repeated complaints in the wilderness (2:61).",
+                "ur": "اپنی قوم کے اندر سنہری بچھڑے کا فتنہ (20:85-98) اور صحرا میں بار بار شکایتیں (2:61)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:85-98",
+                "2:61"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His brother Harun, his helper (20:29-36, 20:90-94).",
+                "ur": "ان کے بھائی ہارونؑ، ان کے مددگار (20:29-36، 20:90-94)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:29-36",
+                "20:90-94"
+              ]
+            },
+            {
+              "text": {
+                "en": "His mother (28:7) and his sister, who followed him to Pharaoh's house (28:11).",
+                "ur": "ان کی ماں (28:7) اور بہن، جو فرعون کے گھر تک ان کے پیچھے گئی (28:11)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:7",
+                "28:11"
+              ]
+            },
+            {
+              "text": {
+                "en": "Pharaoh's wife, who asked that he be spared (28:9), and the believer from Pharaoh's household (40:28).",
+                "ur": "فرعون کی بیوی، جس نے انہیں بچانے کی بات کی (28:9)، اور فرعون کے گھرانے کا مومن شخص (40:28)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:9",
+                "40:28"
+              ]
+            },
+            {
+              "text": {
+                "en": "The magicians who believed (20:70), and the servant of Allah he travelled to meet (18:65).",
+                "ur": "ایمان لانے والے جادوگر (20:70) اور اللہ کا وہ بندہ جس سے ملنے وہ گئے (18:65)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:70",
+                "18:65"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition names his wife as Saffurah.",
+                "ur": "روایت میں ان کی بیوی کا نام صفورہ بتایا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Moses in Islam",
+                "url": "https://www.wikiwand.com/en/articles/Moses_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "Tradition names Yusha (Joshua) as the executor of his will and his successor.",
+                "ur": "روایت میں یوشع (Joshua) کو ان کی وصیت کا نگران اور جانشین بتایا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Moses (prophet)",
+                "url": "https://en.wikishia.net/view/Prophet_Moses_(a)"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "He reached full strength and was given judgement and knowledge (28:14).",
+                "ur": "وہ پوری جوانی کو پہنچے تو انہیں حکمت اور علم عطا ہوا (28:14)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:14"
+              ]
+            },
+            {
+              "text": {
+                "en": "He stayed in Madyan for the term agreed with his father-in-law (28:27-29).",
+                "ur": "وہ سسر کے ساتھ طے شدہ مدت تک مدین میں رہے (28:27-29)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "28:27-29"
+              ]
+            },
+            {
+              "text": {
+                "en": "He spoke with difficulty and asked for Harun, who was more fluent, as helper (20:27-32, 28:34).",
+                "ur": "انہیں بولنے میں دشواری تھی اور انہوں نے زیادہ فصیح ہارونؑ کو مددگار مانگا (20:27-32، 28:34)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:27-32",
+                "28:34"
+              ]
+            },
+            {
+              "text": {
+                "en": "A tradition says his speech difficulty came from a burning coal he placed in his mouth as a child.",
+                "ur": "ایک روایت میں ہے کہ بچپن میں جلتے کوئلے کو منہ میں رکھنے سے ان کی زبان میں لکنت آئی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Moses in Islam",
+                "url": "https://www.wikiwand.com/en/articles/Moses_in_Islam"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Angel of Death was sent to Musa, and he struck him on the eye. The angel returned and said he had been sent to a servant who does not want to die. Allah restored the eye and told him to go back to Musa.",
+                "ur": "موت کا فرشتہ موسیٰؑ کے پاس بھیجا گیا تو انہوں نے اس کی آنکھ پر طمانچہ مارا۔ فرشتے نے لوٹ کر کہا کہ تو نے مجھے ایسے بندے کے پاس بھیجا جو مرنا نہیں چاہتا۔ اللہ نے اس کی آنکھ لوٹا دی اور اسے دوبارہ موسیٰؑ کے پاس جانے کا حکم دیا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3407 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3407"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Musa then chose death and asked to be brought close to the sacred land (Sahih Muslim 2372). The Prophet ﷺ said that if he were there he would show his grave by the roadside, under the red sand hill (Sahih al-Bukhari 3407).",
+                "ur": "پھر موسیٰؑ نے موت کو چنا اور ارضِ مقدس کے قریب پہنچائے جانے کی دعا کی (صحیح مسلم 2372)۔ نبی ﷺ نے فرمایا کہ اگر میں وہاں ہوتا تو راستے کے کنارے سرخ ٹیلے کے نیچے ان کی قبر دکھاتا (صحیح بخاری 3407)۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih Muslim 2372 (sunnah.com)",
+                "url": "https://sunnah.com/muslim/43/206-208"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Reports of his age at death differ, and Shia sources say there is no precise information on his burial place.",
+                "ur": "ان کی وفات کی عمر میں روایات مختلف ہیں، اور شیعہ ماخذ کے مطابق مدفن کے بارے میں کوئی قطعی معلومات نہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "How did Prophet Musa (as) die? al-islam.org",
+                "url": "https://al-islam.org/node/93741"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Allah spoke to Musa directly (4:164) and calls him sincere, a messenger and a prophet (19:51).",
+                "ur": "اللہ نے موسیٰؑ سے براہِ راست کلام کیا (4:164) اور انہیں مخلص، رسول اور نبی کہا (19:51)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "4:164",
+                "19:51"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah says He made him for Himself (20:41) and that Musa was honoured in Allah's sight (33:69).",
+                "ur": "اللہ فرماتا ہے کہ میں نے تمہیں اپنے لیے بنایا (20:41) اور موسیٰؑ اللہ کے نزدیک باعزت تھے (33:69)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:41",
+                "33:69"
+              ]
+            },
+            {
+              "text": {
+                "en": "His story is told more often than any other prophet's in the Quran.",
+                "ur": "قرآن میں ان کا قصہ کسی اور نبی سے زیادہ بار آیا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Moses (prophet)",
+                "url": "https://en.wikishia.net/view/Prophet_Moses_(a)"
+              }
+            },
+            {
+              "text": {
+                "en": "On the night of ascension, Musa told the Prophet ﷺ to ask for fewer prayers, until five remained.",
+                "ur": "معراج کی رات موسیٰؑ نے نبی ﷺ سے کہا کہ نمازیں کم کرواؤ، یہاں تک کہ پانچ رہ گئیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Moses in Islam",
+                "url": "https://www.wikiwand.com/en/articles/Moses_in_Islam"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "harun",
