@@ -133,7 +133,439 @@
             "url": "https://islamtics.com/prophet-stories/"
           }
         }
-      ]
+      ],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Adam in Islam",
+            "url": "https://en.wikipedia.org/wiki/Adam_in_Islam"
+          },
+          {
+            "title": "Story of Prophet Adam, IslamicFinder (quotes Bukhari 3326)",
+            "url": "https://www.islamicfinder.org/knowledge/biography/story-of-prophet-adam/"
+          }
+        ],
+        "surahs": [
+          2,
+          7,
+          15,
+          20,
+          32,
+          38
+        ],
+        "place": {
+          "text": {
+            "en": "Created and placed in Paradise, then sent down to the earth (2:35-38).",
+            "ur": "پیدا کیے گئے اور جنت میں رکھے گئے، پھر زمین پر اتارے گئے (2:35-38)۔"
+          },
+          "refs": [
+            "2:35-38"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Allah announces a successor on earth",
+              "ur": "زمین میں خلیفہ کا اعلان"
+            },
+            "text": {
+              "en": "Allah told the angels He was placing a successor on the earth. They asked whether He would place one who spreads corruption and sheds blood, and He answered that He knows what they do not (2:30).",
+              "ur": "اللہ نے فرشتوں سے کہا کہ میں زمین میں ایک خلیفہ بنانے والا ہوں۔ انہوں نے کہا کہ کیا تو اس میں ایسے کو بسائے گا جو فساد کرے اور خون بہائے؟ اللہ نے فرمایا کہ میں وہ جانتا ہوں جو تم نہیں جانتے (2:30)۔"
+            },
+            "refs": [
+              "2:30"
+            ]
+          },
+          {
+            "title": {
+              "en": "Creation from clay",
+              "ur": "مٹی سے تخلیق"
+            },
+            "text": {
+              "en": "Allah created him from clay and breathed His spirit into him (15:28-29, 38:71-72). The Quran likens Isa's creation to his: from dust, then 'Be', and it was (3:59).",
+              "ur": "اللہ نے انہیں مٹی سے بنایا اور اپنی روح پھونکی (15:28-29، 38:71-72)۔ قرآن عیسیٰؑ کی پیدائش کو ان سے تشبیہ دیتا ہے: مٹی سے بنایا، پھر کہا ہو جا، تو وہ ہو گیا (3:59)۔"
+            },
+            "refs": [
+              "15:26-29",
+              "38:71-72",
+              "3:59"
+            ]
+          },
+          {
+            "title": {
+              "en": "The names",
+              "ur": "نام سکھانا"
+            },
+            "text": {
+              "en": "Allah taught Adam the names of all things and then showed them to the angels, who admitted they had only the knowledge Allah gave them (2:31-33).",
+              "ur": "اللہ نے آدمؑ کو سب چیزوں کے نام سکھائے، پھر انہیں فرشتوں کے سامنے رکھا، تو فرشتوں نے مانا کہ ہمیں صرف وہی علم ہے جو تو نے دیا (2:31-33)۔"
+            },
+            "refs": [
+              "2:31-33"
+            ]
+          },
+          {
+            "title": {
+              "en": "Iblis refuses",
+              "ur": "ابلیس کا انکار"
+            },
+            "text": {
+              "en": "The angels were told to prostrate to Adam and all did except Iblis, who said he was better, made of fire while Adam was of clay (7:11-12, 38:73-76). He was cast out, and vowed to mislead Adam's offspring (7:13-17).",
+              "ur": "فرشتوں کو آدمؑ کو سجدہ کرنے کا حکم ہوا تو سب نے کیا سوائے ابلیس کے، جس نے کہا کہ میں بہتر ہوں، میں آگ سے ہوں اور وہ مٹی سے (7:11-12، 38:73-76)۔ وہ نکالا گیا اور اولادِ آدم کو بہکانے کی قسم کھائی (7:13-17)۔"
+            },
+            "refs": [
+              "2:34",
+              "7:11-18",
+              "38:73-78"
+            ]
+          },
+          {
+            "title": {
+              "en": "The tree",
+              "ur": "درخت"
+            },
+            "text": {
+              "en": "Adam and his wife were told to eat freely in Paradise but not to approach one tree (2:35). Satan whispered to them and they ate (7:20-22, 20:120-121).",
+              "ur": "آدمؑ اور ان کی بیوی کو کہا گیا کہ جنت میں جہاں سے چاہو کھاؤ مگر اس درخت کے قریب نہ جانا (2:35)۔ شیطان نے وسوسہ ڈالا اور انہوں نے کھا لیا (7:20-22، 20:120-121)۔"
+            },
+            "refs": [
+              "2:35-36",
+              "7:19-22",
+              "20:117-121"
+            ]
+          },
+          {
+            "title": {
+              "en": "Repentance and descent",
+              "ur": "توبہ اور زمین پر اترنا"
+            },
+            "text": {
+              "en": "Adam received words from his Lord and repented, and Allah accepted his repentance (2:37, 20:122). They were sent down to the earth to live there for a time (7:24-25).",
+              "ur": "آدمؑ نے اپنے رب سے کچھ کلمات سیکھے اور توبہ کی، اور اللہ نے توبہ قبول کی (2:37، 20:122)۔ انہیں زمین پر اترنے کا حکم ہوا جہاں ایک وقت تک رہنا تھا (7:24-25)۔"
+            },
+            "refs": [
+              "2:37-39",
+              "7:23-25",
+              "20:122-123"
+            ]
+          },
+          {
+            "title": {
+              "en": "His two sons",
+              "ur": "ان کے دو بیٹے"
+            },
+            "text": {
+              "en": "Two sons of Adam each offered a sacrifice; one was accepted and the other not, and the rejected one killed his brother (5:27-31).",
+              "ur": "آدمؑ کے دو بیٹوں نے قربانی پیش کی؛ ایک کی قبول ہوئی دوسرے کی نہیں، اور رد ہونے والے نے اپنے بھائی کو قتل کر دیا (5:27-31)۔"
+            },
+            "refs": [
+              "5:27-31"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "His age at death is given as 930 years in Genesis, and as 960 years in a Wikipedia summary of Islamic tradition. The Quran gives no age.",
+              "ur": "ان کی وفات کی عمر پیدائش (Genesis) میں 930 سال اور اسلامی روایت کے ایک وکی پیڈیا خلاصے میں 960 سال دی گئی ہے۔ قرآن عمر نہیں بتاتا۔"
+            },
+            "source": {
+              "title": "Simple Wikipedia: Adam in Islam",
+              "url": "https://simple.wikipedia.com/wiki/Adam_in_Islam"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Allah chose Adam, together with Nuh, the family of Ibrahim and the family of Imran, above the worlds (3:33).",
+                "ur": "اللہ نے آدمؑ کو، نوحؑ، آلِ ابراہیم اور آلِ عمران کے ساتھ، سب جہانوں پر چن لیا (3:33)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:33"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was made a successor on the earth (2:30).",
+                "ur": "انہیں زمین میں خلیفہ بنایا گیا (2:30)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:30"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslims regard him as the first human being and the first prophet.",
+                "ur": "مسلمان انہیں پہلا انسان اور پہلا نبی مانتے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Simple Wikipedia: Adam in Islam",
+                "url": "https://simple.wikipedia.com/wiki/Adam_in_Islam"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He learned the names Allah taught him, and the angels had no such knowledge (2:31-33).",
+                "ur": "انہوں نے وہ نام سیکھے جو اللہ نے سکھائے، اور فرشتوں کے پاس ایسا علم نہ تھا (2:31-33)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:31-33"
+              ]
+            },
+            {
+              "text": {
+                "en": "He repented, and Allah accepted his repentance and guided him (2:37, 20:122).",
+                "ur": "انہوں نے توبہ کی، اللہ نے قبول کی اور ہدایت دی (2:37، 20:122)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:37",
+                "20:122"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah promised guidance to him and his offspring (2:38).",
+                "ur": "اللہ نے ان سے اور ان کی اولاد سے ہدایت بھیجنے کا وعدہ کیا (2:38)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:38"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Allah made the angels prostrate to him (2:34) and taught him the names (2:31).",
+                "ur": "اللہ نے فرشتوں کو ان کے سامنے سجدہ کرایا (2:34) اور انہیں نام سکھائے (2:31)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:34",
+                "2:31"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said Allah created Adam sixty cubits tall, and that people have been decreasing in stature since.",
+                "ur": "نبی ﷺ نے فرمایا کہ اللہ نے آدمؑ کو ساٹھ ہاتھ لمبا پیدا کیا، اور تب سے لوگوں کا قد گھٹتا آیا ہے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Story of Prophet Adam, IslamicFinder (quotes Bukhari 3326)",
+                "url": "https://www.islamicfinder.org/knowledge/biography/story-of-prophet-adam/"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "After eating from the tree: our Lord, we have wronged ourselves; if You do not forgive us and have mercy, we will be among the losers (7:23).",
+                "ur": "درخت سے کھانے کے بعد: اے ہمارے رب، ہم نے اپنی جانوں پر ظلم کیا؛ اگر تو نے ہمیں نہ بخشا اور رحم نہ کیا تو ہم نقصان اٹھانے والوں میں ہوں گے (7:23)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:23"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "He received words from his Lord and repented, and Allah turned to him (2:37).",
+                "ur": "انہوں نے اپنے رب سے کچھ کلمات سیکھے اور توبہ کی، تو اللہ ان پر متوجہ ہوا (2:37)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:37"
+              ],
+              "kind": "forgiveness"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "The Quran records no sermon of his. What it records is his lesson: Satan is a clear enemy (20:117, 7:22), and repentance is accepted (2:37).",
+                "ur": "قرآن میں ان کا کوئی خطبہ نقل نہیں۔ جو ملتا ہے وہ ان کا سبق ہے: شیطان کھلا دشمن ہے (20:117، 7:22) اور توبہ قبول ہوتی ہے (2:37)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:117",
+                "7:22",
+                "2:37"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. His enmity was with Iblis, who vowed to mislead his offspring (7:16-17, 20:117).",
+                "ur": "کوئی جنگ نہیں۔ ان کی دشمنی ابلیس سے تھی جس نے ان کی اولاد کو بہکانے کی قسم کھائی (7:16-17، 20:117)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:16-17",
+                "20:117"
+              ]
+            },
+            {
+              "text": {
+                "en": "Within his family, one son killed another (5:27-31).",
+                "ur": "ان کے اپنے گھر میں ایک بیٹے نے دوسرے کو قتل کر دیا (5:27-31)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:27-31"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His wife, with whom he lived in Paradise (2:35), created from the same single soul (4:1).",
+                "ur": "ان کی بیوی، جن کے ساتھ وہ جنت میں رہے (2:35)، اور جو اسی ایک جان سے بنائی گئیں (4:1)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:35",
+                "4:1"
+              ]
+            },
+            {
+              "text": {
+                "en": "Two of his sons (5:27-31).",
+                "ur": "ان کے دو بیٹے (5:27-31)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:27-31"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Genesis says he was formed from the dust of the ground and given the breath of life.",
+                "ur": "پیدائش (Genesis) کے مطابق وہ زمین کی مٹی سے بنے اور ان میں زندگی کا دم پھونکا گیا۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Lifespan of Adam, Genesis 2:7, 3:17-24, 5:3-5 (biblehub.com)",
+                "url": "https://mail.biblehub.com/topical/l/lifespan_of_adam.htm"
+              }
+            },
+            {
+              "text": {
+                "en": "Genesis says Adam was 130 when Seth was born, and lived 800 years more.",
+                "ur": "پیدائش (Genesis) کے مطابق شیث کی ولادت کے وقت آدم 130 سال کے تھے اور اس کے بعد 800 سال جیے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Lifespan of Adam, Genesis 2:7, 3:17-24, 5:3-5 (biblehub.com)",
+                "url": "https://mail.biblehub.com/topical/l/lifespan_of_adam.htm"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death. It says only that on earth you will live, die and be brought out (7:25).",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔ بس یہ فرماتا ہے کہ تم اسی میں جیو گے، اسی میں مرو گے اور اسی سے نکالے جاؤ گے (7:25)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "7:25"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis says all the days Adam lived were 930 years, and he died.",
+                "ur": "پیدائش (Genesis) کے مطابق آدم کی کل عمر 930 سال تھی، پھر ان کی وفات ہوئی۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Genesis 5:5 (biblehub.com)",
+                "url": "https://biblehub.com/multilingual/genesis/5-5.htm"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "In the hadith of intercession, people come first to Adam, whom Allah created with His hand and to whom the angels prostrated.",
+                "ur": "شفاعت کی حدیث میں لوگ سب سے پہلے آدمؑ کے پاس آتے ہیں، جنہیں اللہ نے اپنے ہاتھ سے بنایا اور جنہیں فرشتوں نے سجدہ کیا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3340 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3340"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said those who enter Paradise will be in the form of Adam.",
+                "ur": "نبی ﷺ نے فرمایا کہ جو جنت میں داخل ہوں گے وہ آدمؑ کی صورت پر ہوں گے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Story of Prophet Adam, IslamicFinder (quotes Bukhari 3326)",
+                "url": "https://www.islamicfinder.org/knowledge/biography/story-of-prophet-adam/"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said Friday is the best day the sun has risen on: on it Adam was created and entered Paradise, and on it he was sent out.",
+                "ur": "نبی ﷺ نے فرمایا کہ بہترین دن جمعہ ہے: اسی دن آدمؑ پیدا ہوئے، اسی دن جنت میں داخل ہوئے اور اسی دن وہاں سے نکالے گئے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Seerah and Stories of the Prophets, hadithoftheday.com (quotes Muslim)",
+                "url": "https://hadithoftheday.com/?p=2802"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The Bible tells of the same first man in Genesis, including his expulsion from Eden (Genesis 3:17-24).",
+                "ur": "بائبل پیدائش (Genesis) میں اسی پہلے انسان کا ذکر کرتی ہے، بشمول باغِ عدن سے ان کے نکالے جانے کے (3:17-24)۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Lifespan of Adam, Genesis 2:7, 3:17-24, 5:3-5 (biblehub.com)",
+                "url": "https://mail.biblehub.com/topical/l/lifespan_of_adam.htm"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "idris",
@@ -1489,7 +1921,459 @@
         "en": "Described as true to his promise, a messenger and a prophet (19:54-55), and named among the patient (21:85). He was given to Ibrahim in his old age (14:39).",
         "ur": "قرآن انہیں وعدے کا سچا، رسول اور نبی بتاتا ہے (19:54-55)، اور صبر کرنے والوں میں شمار کرتا ہے (21:85)۔ وہ ابراہیمؑ کو بڑھاپے میں عطا ہوئے (14:39)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Ishmael in Islam",
+            "url": "https://en.wikipedia.com/wiki/Isma%27il"
+          },
+          {
+            "title": "Wikipedia: Ishmael",
+            "url": "https://www.wikipedia.com/wiki/Ismail"
+          },
+          {
+            "title": "Sahih al-Bukhari 3364 (sunnah.com)",
+            "url": "https://sunnah.com/bukhari:3364"
+          }
+        ],
+        "surahs": [
+          2,
+          14,
+          19,
+          21,
+          37,
+          38
+        ],
+        "place": {
+          "text": {
+            "en": "Settled as an infant with his mother in the valley of Makkah by the Sacred House (14:37).",
+            "ur": "شیر خوارگی میں اپنی ماں کے ساتھ مکہ کی وادی میں، بیت اللہ کے پاس بسائے گئے (14:37)۔"
+          },
+          "refs": [
+            "14:37"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "The forbearing boy",
+              "ur": "بردبار لڑکا"
+            },
+            "text": {
+              "en": "Ibrahim asked for a righteous son and was given news of a forbearing boy (37:100-101).",
+              "ur": "ابراہیمؑ نے نیک بیٹے کی دعا کی اور انہیں ایک بردبار لڑکے کی خوشخبری ملی (37:100-101)۔"
+            },
+            "refs": [
+              "37:100-101",
+              "14:39"
+            ]
+          },
+          {
+            "title": {
+              "en": "In the valley by the Sacred House",
+              "ur": "بیت اللہ کے پاس وادی میں"
+            },
+            "text": {
+              "en": "Ibrahim settled some of his offspring in an uncultivated valley by the Sacred House and prayed for them (14:37).",
+              "ur": "ابراہیمؑ نے اپنی اولاد کے بعض افراد کو بیت اللہ کے پاس بے کھیتی وادی میں بسایا اور ان کے لیے دعا کی (14:37)۔"
+            },
+            "refs": [
+              "14:37-39"
+            ]
+          },
+          {
+            "title": {
+              "en": "Steadfast in the test",
+              "ur": "امتحان میں ثابت قدمی"
+            },
+            "text": {
+              "en": "When his father told him of the dream, Ismail said: do as you are commanded, and you will find me, if Allah wills, among the steadfast (37:102).",
+              "ur": "جب والد نے خواب بتایا تو اسماعیلؑ نے کہا: جو حکم ملا ہے کر گزریں، ان شاء اللہ آپ مجھے صبر کرنے والوں میں پائیں گے (37:102)۔"
+            },
+            "refs": [
+              "37:102-107"
+            ]
+          },
+          {
+            "title": {
+              "en": "Raising the Kaaba",
+              "ur": "کعبہ کی تعمیر"
+            },
+            "text": {
+              "en": "He and Ibrahim raised the foundations of the House, praying that Allah accept it and make them submitted to Him (2:127-128). They were also told to purify it for those who circle and pray (2:125).",
+              "ur": "انہوں نے اور ابراہیمؑ نے بیت اللہ کی بنیادیں اٹھائیں اور دعا کی کہ قبول فرما اور ہمیں اپنا فرماں بردار بنا (2:127-128)۔ انہیں حکم ہوا کہ اسے طواف اور نماز کرنے والوں کے لیے پاک رکھیں (2:125)۔"
+            },
+            "refs": [
+              "2:125-129"
+            ]
+          },
+          {
+            "title": {
+              "en": "True to his promise",
+              "ur": "وعدے کا سچا"
+            },
+            "text": {
+              "en": "The Quran says he was true to his promise, a messenger and prophet, who told his family to pray and give zakat, and was pleasing to his Lord (19:54-55).",
+              "ur": "قرآن کہتا ہے کہ وہ وعدے کے سچے، رسول اور نبی تھے، اپنے گھر والوں کو نماز اور زکوٰۃ کا حکم دیتے تھے، اور اپنے رب کے نزدیک پسندیدہ تھے (19:54-55)۔"
+            },
+            "refs": [
+              "19:54-55"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Which son was offered for sacrifice? The Quran does not name him in 37:100-111. One scholarly count of traditions finds 131 saying Isaac and 133 saying Ishmael.",
+              "ur": "قربانی کے لیے پیش کیا گیا بیٹا کون تھا؟ قرآن 37:100-111 میں نام نہیں لیتا۔ روایات کی ایک علمی گنتی کے مطابق 131 روایات اسحاقؑ اور 133 اسماعیلؑ کا نام لیتی ہیں۔"
+            },
+            "source": {
+              "title": "Wikipedia: Ishmael in Islam",
+              "url": "https://en.wikipedia.com/wiki/Isma%27il"
+            }
+          },
+          {
+            "text": {
+              "en": "Ishmael's age at death is 137 in Genesis. The Quran and the hadith we used do not give his age.",
+              "ur": "اسماعیلؑ کی وفات کی عمر پیدائش (Genesis) میں 137 سال ہے۔ ہمارے استعمال کردہ قرآن اور حدیث میں عمر نہیں دی گئی۔"
+            },
+            "source": {
+              "title": "Genesis 25:17 (biblegateway.com)",
+              "url": "https://classic.biblegateway.com/verse/en/Genesis 25:17"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "The Quran calls him a messenger and prophet (19:54) and lists him among the prophets given revelation (4:163).",
+                "ur": "قرآن انہیں رسول اور نبی کہتا ہے (19:54) اور انہیں وحی پانے والے انبیاء میں گنتا ہے (4:163)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:54",
+                "4:163"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah says He preferred him over the worlds (6:86).",
+                "ur": "اللہ فرماتا ہے کہ ہم نے انہیں سب جہانوں پر فضیلت دی (6:86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:86"
+              ]
+            },
+            {
+              "text": {
+                "en": "He is among those whom the Muslims are told to believe in (2:136, 3:84).",
+                "ur": "وہ ان انبیاء میں ہیں جن پر ایمان لانے کا حکم دیا گیا ہے (2:136، 3:84)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:136",
+                "3:84"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "With Ibrahim, he raised the foundations of the Kaaba (2:127).",
+                "ur": "ابراہیمؑ کے ساتھ کعبہ کی بنیادیں اٹھائیں (2:127)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:127"
+              ]
+            },
+            {
+              "text": {
+                "en": "He accepted the command given to his father and was ransomed by a great sacrifice (37:102-107).",
+                "ur": "انہوں نے والد کو دیے گئے حکم کو مان لیا اور ایک بڑی قربانی کے بدلے چھڑا لیے گئے (37:102-107)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:102-107"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ is reported to have said that Ismail helped build the House by bringing the stones while Ibrahim built.",
+                "ur": "نبی ﷺ سے مروی ہے کہ اسماعیلؑ پتھر لاتے تھے اور ابراہیمؑ تعمیر کرتے تھے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3364 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3364"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "According to the hadith, water came out at Zamzam for him and his mother when she ran between the two hills.",
+                "ur": "حدیث کے مطابق جب ان کی والدہ دو پہاڑیوں کے درمیان دوڑیں تو ان کے لیے زمزم کی جگہ سے پانی نکل آیا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3364 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3364"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Genesis says he grew up in the wilderness and became an archer (21:20).",
+                "ur": "پیدائش (Genesis 21:20) کے مطابق وہ صحرا میں بڑے ہوئے اور تیر انداز بنے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Ishmael, Genesis 21:20, Wikiwand",
+                "url": "https://wikiwand.com/EN/Mishma"
+              }
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "While raising the Kaaba: our Lord, accept this from us; make us submitted to You; raise a messenger among them (2:127-129).",
+                "ur": "کعبہ کی تعمیر کے وقت: اے ہمارے رب، ہم سے قبول فرما؛ ہمیں اپنا فرماں بردار بنا؛ ان میں ایک رسول بھیج (2:127-129)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:127-129"
+              ],
+              "kind": "guidance",
+              "source": {
+                "title": "Duas of Prophet Ismail, Quran.com",
+                "url": "https://quran.com/duas/prophet-ismail"
+              }
+            },
+            {
+              "text": {
+                "en": "His father's prayers for him: that Allah make hearts incline to his family and give them fruits (14:37), and thanks for giving him Ismail and Ishaq in old age (14:39).",
+                "ur": "والد کی ان کے لیے دعائیں: کہ ان کے خاندان کی طرف دل مائل ہوں اور انہیں پھلوں کا رزق ملے (14:37)، اور بڑھاپے میں اسماعیلؑ و اسحاقؑ عطا ہونے پر شکر (14:39)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:37",
+                "14:39"
+              ],
+              "kind": "gratitude"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "He told his family to pray and give zakat (19:55).",
+                "ur": "وہ اپنے گھر والوں کو نماز اور زکوٰۃ کا حکم دیتے تھے (19:55)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:55"
+              ]
+            },
+            {
+              "text": {
+                "en": "He kept his promises (19:54).",
+                "ur": "وہ اپنے وعدے سچے کرتے تھے (19:54)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:54"
+              ]
+            },
+            {
+              "text": {
+                "en": "Patience under command: do as you are commanded (37:102).",
+                "ur": "حکم پر صبر: جو حکم ملا ہے کر گزریں (37:102)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:102"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles in the Quran. His test was the command to sacrifice (37:102-107).",
+                "ur": "قرآن میں کوئی جنگ نہیں۔ ان کا امتحان قربانی کا حکم تھا (37:102-107)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:102-107"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis records Ishmael being sent away with Hagar from Abraham's household (Genesis 21), after the earlier promise to Hagar about her son (Genesis 16:7-16).",
+                "ur": "پیدائش (Genesis) میں اسماعیلؑ کے ہاجرہ کے ساتھ ابراہیمؑ کے گھر سے رخصت کیے جانے (باب 21) اور اس سے پہلے ہاجرہ سے ان کے بیٹے کے بارے میں وعدے (16:7-16) کا ذکر ہے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Ishmael in the Genesis narrative, Wikipedia",
+                "url": "https://www.Wikipedia.org/wiki/Ismail"
+              }
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His mother Hajar, who ran between the two hills and found Zamzam.",
+                "ur": "ان کی والدہ ہاجرہؑ، جو دو پہاڑیوں کے درمیان دوڑیں اور جنہیں زمزم ملا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3364 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3364"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "His father Ibrahim, and his brother Ishaq (14:39).",
+                "ur": "والد ابراہیمؑ اور بھائی اسحاقؑ (14:39)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:39"
+              ]
+            },
+            {
+              "text": {
+                "en": "The hadith says he married a woman of the Jurhum tribe, who had settled near Zamzam.",
+                "ur": "حدیث کے مطابق انہوں نے قبیلہ جرہم کی ایک عورت سے نکاح کیا، جو زمزم کے قریب آباد ہو گئے تھے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3364 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3364"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "The hadith says Hajar was given to Sarah by a tyrant, and that Abu Huraira called her the mother of the Arabs.",
+                "ur": "حدیث کے مطابق ہاجرہؑ کو ایک ظالم بادشاہ نے سارہؑ کو دیا، اور ابوہریرہؓ نے انہیں عربوں کی ماں کہا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3358 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3358"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Genesis says Abraham was 86 when Ishmael was born (Genesis 16:16).",
+                "ur": "پیدائش (Genesis 16:16) کے مطابق جب اسماعیلؑ پیدا ہوئے تو ابراہیمؑ 86 سال کے تھے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "What was Abraham's age at death? Genesis 16:16, biblehub.com",
+                "url": "https://biblehub.com/q/what_was_abraham's_age_at_death.htm"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:54"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis says he lived 137 years, then breathed his last and was gathered to his people.",
+                "ur": "پیدائش (Genesis) کے مطابق وہ 137 سال جیے، پھر ان کی وفات ہوئی۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Genesis 25:17 (biblegateway.com)",
+                "url": "https://classic.biblegateway.com/verse/en/Genesis 25:17"
+              }
+            },
+            {
+              "text": {
+                "en": "Muslim tradition says he is buried with his mother Hajar next to the Kaaba, in the area of the Hijr Ismail.",
+                "ur": "مسلم روایت کے مطابق وہ اپنی والدہ ہاجرہ کے ساتھ کعبہ کے پاس حجرِ اسماعیل کے حصے میں مدفون ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Ishmael, museum-digital.org",
+                "url": "https://global.museum-digital.org/people/187694"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Abu Huraira said of Hajar: she was your mother, O children of Ma-is-Sama, meaning the Arabs, the descendants of Ishmael.",
+                "ur": "ابوہریرہؓ نے ہاجرہؑ کے بارے میں کہا: اے بنی ماء السماء، وہ تمہاری ماں تھیں، یعنی عرب، جو اسماعیلؑ کی اولاد ہیں۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3358 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari:3358"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "The Quran lists him among the patient (21:85) and among the best (38:48).",
+                "ur": "قرآن انہیں صبر کرنے والوں (21:85) اور بہترین لوگوں (38:48) میں شمار کرتا ہے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85",
+                "38:48"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis records God's promise to make him a great nation (Genesis 17:20, 21:13).",
+                "ur": "پیدائش (Genesis) میں اللہ کا وعدہ مذکور ہے کہ وہ اسے ایک بڑی قوم بنائے گا (17:20، 21:13)۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Quotes on Ishmael with Genesis 16:11-12 and 17:20, Wikiquote",
+                "url": "https://en.wikiquote.org/wiki/Ishmael"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "ishaq",
@@ -3265,7 +4149,530 @@
         "en": "Isa son of Maryam, called the Messiah (3:45). His birth is told in 19:16-34 and 3:45-53, and 3:59 compares his creation to Adam's. In 61:6 he says he is Allah's messenger and gives glad tidings of a messenger to come after him, whose name is Ahmad.",
         "ur": "عیسیٰ بن مریم، جنہیں مسیح کہا گیا (3:45)۔ ان کی ولادت کا ذکر 19:16-34 اور 3:45-53 میں ہے، اور 3:59 میں ان کی تخلیق کو آدمؑ کی تخلیق سے تشبیہ دی گئی ہے۔ 61:6 میں وہ فرماتے ہیں کہ میں اللہ کا رسول ہوں اور اپنے بعد آنے والے رسول کی بشارت دیتا ہوں جن کا نام احمد ہے۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Jesus in Islam",
+            "url": "https://wikipedia.com/wiki/Prophet_Isa"
+          },
+          {
+            "title": "New World Encyclopedia: Jesus in Islam",
+            "url": "https://www.newworldencyclopedia.org/entry/Jesus_in_Islam"
+          },
+          {
+            "title": "The Miracles of Jesus, IslamReligion.com",
+            "url": "https://www.islamreligion.com/en/articles/352"
+          }
+        ],
+        "surahs": [
+          2,
+          3,
+          4,
+          5,
+          19,
+          43,
+          61
+        ],
+        "place": {
+          "text": {
+            "en": "Born to Maryam, who withdrew to a remote place (19:22); sent to the Children of Israel (3:49).",
+            "ur": "مریمؑ کے ہاں پیدا ہوئے جو ایک دور مقام پر چلی گئی تھیں (19:22)؛ بنی اسرائیل کی طرف بھیجے گئے (3:49)۔"
+          },
+          "refs": [
+            "19:22",
+            "3:49"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Maryam and the announcement",
+              "ur": "مریمؑ اور بشارت"
+            },
+            "text": {
+              "en": "Angels told Maryam that Allah had chosen and purified her, and gave her news of a Word from Him whose name would be the Messiah, Isa, son of Maryam (3:42-45). She asked how, as no man had touched her, and was told Allah creates what He wills (3:47).",
+              "ur": "فرشتوں نے مریمؑ سے کہا کہ اللہ نے تمہیں چن لیا اور پاک کیا، اور انہیں ایک کلمے کی خوشخبری دی جس کا نام مسیح عیسیٰ بن مریم ہوگا (3:42-45)۔ انہوں نے پوچھا کہ کیسے، مجھے تو کسی بشر نے چھوا نہیں، تو جواب ملا کہ اللہ جو چاہے پیدا کرتا ہے (3:47)۔"
+            },
+            "refs": [
+              "3:42-47",
+              "19:16-21"
+            ]
+          },
+          {
+            "title": {
+              "en": "The birth and the cradle",
+              "ur": "ولادت اور گہوارہ"
+            },
+            "text": {
+              "en": "Maryam withdrew to a remote place, and the birth pains drove her to a palm trunk (19:22-23). Her people accused her; she pointed to the baby, who spoke: I am a servant of Allah (19:27-30).",
+              "ur": "مریمؑ ایک دور مقام پر گئیں اور درد انہیں کھجور کے تنے تک لے گیا (19:22-23)۔ قوم نے الزام لگایا؛ انہوں نے بچے کی طرف اشارہ کیا تو اس نے کہا: میں اللہ کا بندہ ہوں (19:27-30)۔"
+            },
+            "refs": [
+              "19:22-34"
+            ]
+          },
+          {
+            "title": {
+              "en": "Sent to the Children of Israel",
+              "ur": "بنی اسرائیل کی طرف رسالت"
+            },
+            "text": {
+              "en": "He was taught the Book, wisdom, the Torah and the Gospel, and sent with signs: a bird of clay, healing the blind and the leper, raising the dead by Allah's leave (3:48-49). He came confirming the Torah and making some things lawful that had been forbidden (3:50).",
+              "ur": "انہیں کتاب، حکمت، تورات اور انجیل سکھائی گئی اور نشانیوں کے ساتھ بھیجا گیا: مٹی کا پرندہ، اندھے اور کوڑھی کو شفا، اللہ کے حکم سے مردوں کو زندہ کرنا (3:48-49)۔ وہ تورات کی تصدیق کرتے اور بعض حرام چیزوں کو حلال کرتے آئے (3:50)۔"
+            },
+            "refs": [
+              "3:48-51",
+              "5:110"
+            ]
+          },
+          {
+            "title": {
+              "en": "The disciples and the table",
+              "ur": "حواری اور دسترخوان"
+            },
+            "text": {
+              "en": "When he sensed disbelief, he asked who would be his helpers for Allah, and the disciples answered that they were (3:52). They asked for a table from heaven, and he prayed for it (5:112-114).",
+              "ur": "جب انہوں نے انکار محسوس کیا تو پوچھا کہ اللہ کے لیے میرے مددگار کون ہیں، تو حواریوں نے کہا کہ ہم (3:52)۔ انہوں نے آسمان سے دسترخوان مانگا اور انہوں نے اس کی دعا کی (5:112-114)۔"
+            },
+            "refs": [
+              "3:52-53",
+              "5:111-115",
+              "61:14"
+            ]
+          },
+          {
+            "title": {
+              "en": "Glad tidings of a messenger after him",
+              "ur": "اپنے بعد رسول کی خوشخبری"
+            },
+            "text": {
+              "en": "He told the Children of Israel he was Allah's messenger confirming the Torah and giving news of a messenger after him named Ahmad (61:6).",
+              "ur": "انہوں نے بنی اسرائیل سے کہا کہ میں اللہ کا رسول ہوں، تورات کی تصدیق کرتا ہوں اور اپنے بعد آنے والے رسول کی خوشخبری دیتا ہوں جن کا نام احمد ہے (61:6)۔"
+            },
+            "refs": [
+              "61:6"
+            ]
+          },
+          {
+            "title": {
+              "en": "The plot and being raised",
+              "ur": "سازش اور اٹھایا جانا"
+            },
+            "text": {
+              "en": "Some plotted and Allah planned (3:54). The Quran says they did not kill him or crucify him, but it was made to appear so to them, and Allah raised him to Himself (4:157-158).",
+              "ur": "کچھ لوگوں نے سازش کی اور اللہ نے تدبیر کی (3:54)۔ قرآن کہتا ہے کہ انہوں نے نہ انہیں قتل کیا نہ سولی دی، بلکہ ان کے لیے معاملہ مشتبہ کر دیا گیا، اور اللہ نے انہیں اپنی طرف اٹھا لیا (4:157-158)۔"
+            },
+            "refs": [
+              "3:54-55",
+              "4:157-159"
+            ]
+          },
+          {
+            "title": {
+              "en": "A sign of the Hour",
+              "ur": "قیامت کی نشانی"
+            },
+            "text": {
+              "en": "The Quran says he will be a sign of the Hour (43:61), and that on the Day of Judgement Allah will ask him whether he told people to take him and his mother as gods (5:116-118).",
+              "ur": "قرآن کہتا ہے کہ وہ قیامت کی ایک نشانی ہوں گے (43:61)، اور قیامت کے دن اللہ ان سے پوچھے گا کہ کیا تم نے لوگوں سے کہا تھا کہ مجھے اور میری ماں کو معبود بناؤ (5:116-118)۔"
+            },
+            "refs": [
+              "43:57-65",
+              "5:116-118"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Islam and the Gospels differ on his end: the Quran says he was not killed or crucified but raised to Allah (4:157-158), while the Gospels narrate the crucifixion.",
+              "ur": "اس کے انجام پر اسلام اور اناجیل میں اختلاف ہے: قرآن کہتا ہے کہ انہیں قتل نہیں کیا گیا نہ سولی دی گئی بلکہ اللہ نے اٹھا لیا (4:157-158)، جبکہ اناجیل سولی کا واقعہ بیان کرتی ہیں۔"
+            },
+            "source": {
+              "title": "Wikipedia: Jesus in Islam",
+              "url": "https://wikipedia.com/wiki/Prophet_Isa"
+            }
+          },
+          {
+            "text": {
+              "en": "The Quran says Isa is a servant and messenger, not divine or Allah's son (5:17, 5:72, 5:116-117), a point on which Christian belief differs.",
+              "ur": "قرآن کہتا ہے کہ عیسیٰؑ اللہ کے بندے اور رسول ہیں، معبود یا اللہ کے بیٹے نہیں (5:17، 5:72، 5:116-117)، جس سے عیسائی عقیدہ مختلف ہے۔"
+            },
+            "source": {
+              "title": "Wikipedia: Jesus in Islam",
+              "url": "https://wikipedia.com/wiki/Prophet_Isa"
+            }
+          },
+          {
+            "text": {
+              "en": "The Quran's bird of clay and speech in the cradle are not in the canonical Gospels; both appear in apocryphal infancy gospels.",
+              "ur": "قرآن میں مٹی کے پرندے اور گہوارے میں کلام کا ذکر ہے جو مستند اناجیل میں نہیں؛ دونوں غیر مستند طفولیت کی اناجیل میں ملتے ہیں۔"
+            },
+            "source": {
+              "title": "The Miracles of Jesus, IslamReligion.com",
+              "url": "https://www.islamreligion.com/en/articles/352"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Allah chose Maryam and gave her news of a Word from Him, the Messiah, honoured in this world and the next (3:45).",
+                "ur": "اللہ نے مریمؑ کو چن کر انہیں اپنی طرف سے ایک کلمے کی خوشخبری دی، مسیح، جو دنیا اور آخرت میں باعزت ہوں گے (3:45)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:45"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was made a messenger to the Children of Israel (3:49).",
+                "ur": "انہیں بنی اسرائیل کی طرف رسول بنایا گیا (3:49)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:49"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was given clear signs and supported with the Holy Spirit (2:87).",
+                "ur": "انہیں کھلی نشانیاں دی گئیں اور روح القدس سے تائید ملی (2:87)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:87"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Gospels of Matthew and Luke also tell of the annunciation and virgin birth (Matthew 1:18-25, Luke 1:26-38).",
+                "ur": "متی اور لوقا کی اناجیل بھی بشارت اور کنواری سے ولادت بیان کرتی ہیں (متی 1:18-25، لوقا 1:26-38)۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "New World Encyclopedia: Jesus in Islam",
+                "url": "https://www.newworldencyclopedia.org/entry/Jesus_in_Islam"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He taught the Book, wisdom, Torah and Gospel (3:48), and confirmed the Torah (3:50).",
+                "ur": "انہوں نے کتاب، حکمت، تورات اور انجیل کی تعلیم دی (3:48) اور تورات کی تصدیق کی (3:50)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:48",
+                "3:50"
+              ]
+            },
+            {
+              "text": {
+                "en": "He gathered disciples who declared they submitted to Allah (3:52).",
+                "ur": "انہوں نے حواری جمع کیے جنہوں نے اعلان کیا کہ ہم اللہ کے فرماں بردار ہیں (3:52)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:52"
+              ]
+            },
+            {
+              "text": {
+                "en": "He gave glad tidings of the messenger who would come after him (61:6).",
+                "ur": "انہوں نے اپنے بعد آنے والے رسول کی خوشخبری دی (61:6)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "61:6"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Speaking in the cradle (19:29-33, 5:110).",
+                "ur": "گہوارے میں کلام کرنا (19:29-33، 5:110)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:29-33",
+                "5:110"
+              ]
+            },
+            {
+              "text": {
+                "en": "Making a bird from clay, healing the blind and the leper, and bringing the dead to life, all by Allah's leave (3:49).",
+                "ur": "مٹی سے پرندہ بنانا، اندھے اور کوڑھی کو شفا دینا اور مردوں کو زندہ کرنا، سب اللہ کے حکم سے (3:49)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:49"
+              ]
+            },
+            {
+              "text": {
+                "en": "Telling people what they ate and stored in their houses (3:49).",
+                "ur": "لوگوں کو بتا دینا کہ وہ کیا کھاتے اور اپنے گھروں میں کیا ذخیرہ کرتے ہیں (3:49)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:49"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Gospels record Jesus raising the daughter of Jairus (Matthew 9:18, 23; Mark 5:22, 35; Luke 8:40, 49), the widow's son at Nain (Luke 7:11) and Lazarus (John 11:43).",
+                "ur": "اناجیل میں یائیرس کی بیٹی (متی 9:18، 23؛ مرقس 5:22، 35؛ لوقا 8:40، 49)، نائین کی بیوہ کے بیٹے (لوقا 7:11) اور لعزر (یوحنا 11:43) کو زندہ کرنے کا ذکر ہے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "The Miracles of Jesus, IslamReligion.com",
+                "url": "https://www.islamreligion.com/en/articles/352"
+              }
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "When the disciples asked for a table from heaven: O Allah our Lord, send down to us a table, a feast for us and a sign from You, and provide for us (5:114).",
+                "ur": "جب حواریوں نے آسمان سے دسترخوان مانگا: اے اللہ ہمارے رب، ہم پر آسمان سے دسترخوان اتار جو ہمارے لیے عید ہو اور تیری طرف سے نشانی، اور ہمیں رزق دے (5:114)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:114"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "On the Day of Judgement: if You punish them, they are Your servants; if You forgive them, You are the Mighty, the Wise (5:118).",
+                "ur": "قیامت کے دن: اگر تو انہیں عذاب دے تو وہ تیرے بندے ہیں، اور اگر بخش دے تو تو غالب، حکمت والا ہے (5:118)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:118"
+              ],
+              "kind": "forgiveness"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "I am a servant of Allah; Allah is my Lord and your Lord, so worship Him (19:30, 3:51).",
+                "ur": "میں اللہ کا بندہ ہوں؛ اللہ میرا رب اور تمہارا رب ہے، پس اسی کی عبادت کرو (19:30، 3:51)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:30",
+                "3:51"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was told to pray and give zakat for as long as he lived (19:31).",
+                "ur": "انہیں جب تک زندہ رہوں نماز اور زکوٰۃ کا حکم ملا (19:31)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:31"
+              ]
+            },
+            {
+              "text": {
+                "en": "Fear Allah and obey me; Allah is my Lord and yours (43:63-64).",
+                "ur": "اللہ سے ڈرو اور میری اطاعت کرو؛ اللہ میرا اور تمہارا رب ہے (43:63-64)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "43:63-64"
+              ]
+            },
+            {
+              "text": {
+                "en": "In the Gospels he said he had not come to destroy the Law or the Prophets but to fulfil them (Matthew 5:17), and quoted: worship the Lord your God and serve Him only (Matthew 4:10).",
+                "ur": "اناجیل میں ہے کہ انہوں نے کہا میں شریعت اور انبیاء کو منسوخ کرنے نہیں بلکہ پورا کرنے آیا ہوں (متی 5:17)، اور فرمایا: خداوند اپنے خدا کو سجدہ کر اور صرف اسی کی عبادت کر (متی 4:10)۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Jesus in the Quran, IslamiCity",
+                "url": "https://www.islamicity.org/6405/jesus-in-the-quran/101176/islam-live-chat-and-phone-call/"
+              }
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. The conflict was with those who rejected him, who said his signs were plain magic (5:110), and who plotted against him (3:54).",
+                "ur": "کوئی جنگ نہیں۔ کشمکش ان سے تھی جنہوں نے انکار کیا، جنہوں نے ان کی نشانیوں کو کھلا جادو کہا (5:110) اور سازش کی (3:54)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:110",
+                "3:54"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah says He restrained the Children of Israel from him (5:110).",
+                "ur": "اللہ فرماتا ہے کہ میں نے بنی اسرائیل کو تم سے روک دیا (5:110)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "5:110"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His mother Maryam (19:16-34, 3:42-47).",
+                "ur": "ان کی والدہ مریمؑ (19:16-34، 3:42-47)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:16-34",
+                "3:42-47"
+              ]
+            },
+            {
+              "text": {
+                "en": "The disciples, who said they were helpers of Allah (3:52, 61:14).",
+                "ur": "حواری، جنہوں نے کہا کہ ہم اللہ کے مددگار ہیں (3:52، 61:14)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:52",
+                "61:14"
+              ]
+            },
+            {
+              "text": {
+                "en": "Zakariya and Yahya, listed with him among the righteous (3:37-39, 6:85).",
+                "ur": "زکریاؑ اور یحییٰؑ، جنہیں ان کے ساتھ نیکوں میں گنا گیا (3:37-39، 6:85)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:37-39",
+                "6:85"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Born to Maryam without a father, as Adam was created without parents (3:59).",
+                "ur": "مریمؑ کے ہاں بغیر باپ کے پیدا ہوئے، جیسے آدمؑ بغیر ماں باپ کے بنائے گئے (3:59)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:59"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah says he would speak to people in the cradle and as a grown man (3:46).",
+                "ur": "اللہ نے فرمایا کہ وہ گہوارے میں بھی لوگوں سے بات کریں گے اور ادھیڑ عمر میں بھی (3:46)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:46"
+              ]
+            },
+            {
+              "text": {
+                "en": "In Wikipedia's summary, the Quran describes him as Messiah, born of a virgin, accompanied by disciples and rejected by the Jewish establishment.",
+                "ur": "وکی پیڈیا کے خلاصے کے مطابق قرآن انہیں مسیح، کنواری سے پیدا ہونے والا، حواریوں کے ساتھ اور یہودی اشرافیہ کے ہاتھوں رد کیا گیا بیان کرتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Jesus in Islam",
+                "url": "https://wikipedia.com/wiki/Prophet_Isa"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran says he was not killed or crucified; Allah raised him to Himself (4:157-158).",
+                "ur": "قرآن کہتا ہے کہ انہیں قتل نہیں کیا گیا نہ سولی دی گئی؛ اللہ نے انہیں اپنی طرف اٹھا لیا (4:157-158)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "4:157-158"
+              ]
+            },
+            {
+              "text": {
+                "en": "He will be a sign of the Hour (43:61).",
+                "ur": "وہ قیامت کی ایک نشانی ہوں گے (43:61)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "43:61"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said: by the One in whose hand is my soul, soon the son of Maryam will descend among you.",
+                "ur": "نبی ﷺ نے فرمایا: اس ذات کی قسم جس کے ہاتھ میں میری جان ہے، عنقریب تم میں ابن مریم اتریں گے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "The Muslims' beliefs concerning the Messiah Eesa, IslamQA",
+                "url": "https://islamqa.info/en/downloads/answers/43148"
+              },
+              "grade": {
+                "en": "Sahih (Bukhari and Muslim)",
+                "ur": "صحیح (بخاری و مسلم)"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "The Quran calls him the Messiah and a Word from Allah (3:45, 4:171).",
+                "ur": "قرآن انہیں مسیح اور اللہ کا کلمہ کہتا ہے (3:45، 4:171)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:45",
+                "4:171"
+              ]
+            },
+            {
+              "text": {
+                "en": "A surah is named after his mother, and he is one of the most mentioned figures in the Quran.",
+                "ur": "ان کی والدہ کے نام پر ایک سورت ہے، اور وہ قرآن میں سب سے زیادہ ذکر ہونے والی شخصیات میں ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Jesus in Islam",
+                "url": "https://wikipedia.com/wiki/Prophet_Isa"
+              }
+            },
+            {
+              "text": {
+                "en": "Allah calls him a servant He favoured and an example for the Children of Israel (43:59).",
+                "ur": "اللہ انہیں ایسا بندہ کہتا ہے جس پر انعام کیا اور بنی اسرائیل کے لیے نمونہ بنایا (43:59)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "43:59"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "muhammad",
@@ -3295,7 +4702,716 @@
             "url": "https://islamtics.com/prophet-stories/"
           }
         }
-      ]
+      ],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Muhammad in Islam",
+            "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+          },
+          {
+            "title": "PBS: Muhammad, Legacy of a Prophet timeline",
+            "url": "https://www.pbs.org/muhammad/timeline_html.shtml"
+          },
+          {
+            "title": "Timeline of the Life of Prophet Muhammad, IslamiCity",
+            "url": "https://www.islamicity.org/105561/timeline-of-the-life-of-prophet-muhammad-pbuh/101176/islam-live-chat-and-phone-call/"
+          },
+          {
+            "title": "Chronological biography of Prophet Muhammad, Islamic Chronicles",
+            "url": "https://islamicchronicles.com/islamic-history/rise-of-islam/chronological-biography-of-prophet-muhammad/"
+          },
+          {
+            "title": "Wikipedia: Muhammad (hostility in Makkah)",
+            "url": "https://Www.Wikipedia.org/wiki/Mohammed"
+          }
+        ],
+        "surahs": [
+          3,
+          9,
+          15,
+          17,
+          26,
+          33,
+          39,
+          48,
+          53,
+          73,
+          74,
+          93,
+          96,
+          110
+        ],
+        "place": {
+          "text": {
+            "en": "Born in Makkah; migrated in 622 CE to Madinah, where he spent his last ten years and where he is buried.",
+            "ur": "مکہ میں پیدا ہوئے؛ 622 عیسوی میں مدینہ ہجرت کی، جہاں آخری دس سال گزارے اور جہاں مدفون ہیں۔"
+          },
+          "refs": [
+            "9:40",
+            "17:80"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Orphan and seeker",
+              "ur": "یتیمی اور تلاشِ حق"
+            },
+            "text": {
+              "en": "The Quran reminds him that Allah found him an orphan and gave him shelter, found him lost and guided him, found him in need and enriched him (93:6-8).",
+              "ur": "قرآن انہیں یاد دلاتا ہے کہ اللہ نے انہیں یتیم پا کر ٹھکانا دیا، بھٹکا ہوا پا کر ہدایت دی، اور محتاج پا کر غنی کیا (93:6-8)۔"
+            },
+            "refs": [
+              "93:6-8",
+              "94:1-4"
+            ]
+          },
+          {
+            "title": {
+              "en": "The first revelation",
+              "ur": "پہلی وحی"
+            },
+            "text": {
+              "en": "At about forty, in the cave of Hira, he received the first revelation: read in the name of your Lord who created (96:1-5). He was then told to arise and warn (74:1-7).",
+              "ur": "تقریباً چالیس سال کی عمر میں غارِ حرا میں پہلی وحی آئی: پڑھ اپنے رب کے نام سے جس نے پیدا کیا (96:1-5)۔ پھر حکم ہوا کہ اٹھو اور خبردار کرو (74:1-7)۔"
+            },
+            "refs": [
+              "96:1-5",
+              "74:1-7",
+              "73:1-8"
+            ]
+          },
+          {
+            "title": {
+              "en": "The open call and opposition",
+              "ur": "کھلی دعوت اور مخالفت"
+            },
+            "text": {
+              "en": "He was told to warn his nearest kin (26:214) and to proclaim openly what he was commanded (15:94). His followers faced hostility from Makkan polytheists for thirteen years.",
+              "ur": "انہیں حکم ہوا کہ اپنے قریبی رشتہ داروں کو خبردار کرو (26:214) اور جو حکم ملا اسے کھول کر بیان کرو (15:94)۔ ان کے پیروکاروں کو تیرہ سال تک مکہ کے مشرکین کی دشمنی کا سامنا رہا۔"
+            },
+            "refs": [
+              "26:214",
+              "15:94"
+            ]
+          },
+          {
+            "title": {
+              "en": "The night journey",
+              "ur": "اسراء و معراج"
+            },
+            "text": {
+              "en": "Allah took His servant by night from the Sacred Mosque to the Farthest Mosque (17:1), and the Quran refers to his sight of signs of his Lord (53:1-18).",
+              "ur": "اللہ اپنے بندے کو رات کو مسجدِ حرام سے مسجدِ اقصیٰ تک لے گیا (17:1)، اور قرآن ان کے اپنے رب کی نشانیاں دیکھنے کا ذکر کرتا ہے (53:1-18)۔"
+            },
+            "refs": [
+              "17:1",
+              "53:1-18"
+            ]
+          },
+          {
+            "title": {
+              "en": "The migration",
+              "ur": "ہجرت"
+            },
+            "text": {
+              "en": "He left Makkah with his companion, hid in a cave, and told him not to grieve for Allah was with them (9:40). The Quran also teaches the prayer for a good entry and exit (17:80), which is commonly linked to the migration. The Hijra of 622 CE begins the Islamic calendar.",
+              "ur": "وہ اپنے ساتھی کے ساتھ مکہ سے نکلے، غار میں چھپے، اور ساتھی سے کہا کہ غم نہ کرو، اللہ ہمارے ساتھ ہے (9:40)۔ قرآن اچھے داخلے اور خروج کی دعا بھی سکھاتا ہے (17:80)، جسے عموماً ہجرت سے جوڑا جاتا ہے۔ 622 عیسوی کی ہجرت سے اسلامی کیلنڈر شروع ہوتا ہے۔"
+            },
+            "refs": [
+              "9:40",
+              "17:80"
+            ]
+          },
+          {
+            "title": {
+              "en": "Badr and Uhud",
+              "ur": "بدر اور احد"
+            },
+            "text": {
+              "en": "The Muslims won at Badr in 624 and lost at Uhud in 625 (3:123, 3:152-155).",
+              "ur": "مسلمان 624 میں بدر میں جیتے اور 625 میں احد میں ہارے (3:123، 3:152-155)۔"
+            },
+            "refs": [
+              "3:123-127",
+              "8:9-12",
+              "3:121-129",
+              "3:152-155"
+            ]
+          },
+          {
+            "title": {
+              "en": "The Trench",
+              "ur": "خندق"
+            },
+            "text": {
+              "en": "In 627 the Muslims outlasted the siege of Madinah, the Battle of the Trench (33:9-11).",
+              "ur": "627 میں مسلمانوں نے مدینہ کا محاصرہ، یعنی غزوۂ خندق، برداشت کر لیا (33:9-11)۔"
+            },
+            "refs": [
+              "33:9-27"
+            ]
+          },
+          {
+            "title": {
+              "en": "Hudaybiyyah",
+              "ur": "صلحِ حدیبیہ"
+            },
+            "text": {
+              "en": "In 628 a treaty with Quraysh was signed, granting a temporary peace; the Quran speaks of a clear victory (48:1) and of the pledge under the tree (48:18).",
+              "ur": "628 میں قریش سے معاہدہ ہوا جس سے عارضی امن ملا؛ قرآن اسے کھلی فتح کہتا ہے (48:1) اور درخت کے نیچے بیعت کا ذکر کرتا ہے (48:18)۔"
+            },
+            "refs": [
+              "48:1-29"
+            ]
+          },
+          {
+            "title": {
+              "en": "The conquest of Makkah",
+              "ur": "فتحِ مکہ"
+            },
+            "text": {
+              "en": "In 630, after Quraysh broke the treaty, he advanced on Makkah with about ten thousand men and the city opened its gates. The Quran says: when Allah's help and the conquest come, glorify your Lord with praise and seek His forgiveness (110:1-3).",
+              "ur": "630 میں قریش کے معاہدہ توڑنے پر وہ تقریباً دس ہزار کے لشکر کے ساتھ مکہ کی طرف بڑھے اور شہر نے دروازے کھول دیے۔ قرآن کہتا ہے: جب اللہ کی مدد اور فتح آ جائے تو اپنے رب کی تسبیح و حمد کرو اور اس سے مغفرت مانگو (110:1-3)۔"
+            },
+            "refs": [
+              "110:1-3",
+              "48:1"
+            ]
+          },
+          {
+            "title": {
+              "en": "The completion and the passing",
+              "ur": "تکمیلِ دین اور وفات"
+            },
+            "text": {
+              "en": "The Quran says the religion was completed (5:3), and that Muhammad is but a messenger before whom messengers have passed (3:144). He passed away in Madinah in 632 CE.",
+              "ur": "قرآن کہتا ہے کہ دین مکمل کر دیا گیا (5:3)، اور محمد ﷺ صرف ایک رسول ہیں جن سے پہلے رسول گزر چکے (3:144)۔ ان کی وفات 632 عیسوی میں مدینہ میں ہوئی۔"
+            },
+            "refs": [
+              "5:3",
+              "3:144",
+              "39:30"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Birth date: one listing gives Monday 12 Rabi al-Awwal, another Saturday 17 Rabi al-Awwal, both in the year 570 CE.",
+              "ur": "پیدائش کی تاریخ: ایک بیان میں پیر 12 ربیع الاول، دوسرے میں ہفتہ 17 ربیع الاول، دونوں 570 عیسوی میں۔"
+            },
+            "source": {
+              "title": "Wikipedia: Muhammad in Islam",
+              "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "Age at death: 63 in a common account, while Wikipedia, counting from about 570 CE, says 61 to 62.",
+              "ur": "وفات کے وقت عمر: ایک عام بیان میں 63 سال، جبکہ وکی پیڈیا تقریباً 570 عیسوی سے گن کر 61 سے 62 سال بتاتا ہے۔"
+            },
+            "source": {
+              "title": "Wikipedia: Muhammad",
+              "url": "https://wikipedia.com/wiki/Muhamamd"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Allah sent him as a mercy to the worlds (21:107).",
+                "ur": "اللہ نے انہیں تمام جہانوں کے لیے رحمت بنا کر بھیجا (21:107)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:107"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was sent to all of mankind as a bringer of good news and a warner (34:28, 7:158).",
+                "ur": "انہیں تمام انسانوں کی طرف خوشخبری دینے اور خبردار کرنے والا بنا کر بھیجا گیا (34:28، 7:158)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "34:28",
+                "7:158"
+              ]
+            },
+            {
+              "text": {
+                "en": "A witness, a bringer of good news, a warner and a caller to Allah (33:45-46).",
+                "ur": "گواہ، خوشخبری دینے والا، خبردار کرنے والا اور اللہ کی طرف بلانے والا (33:45-46)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "33:45-46"
+              ]
+            },
+            {
+              "text": {
+                "en": "He is the seal of the prophets (33:40).",
+                "ur": "وہ خاتم النبیین ہیں (33:40)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "33:40"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He received and conveyed the Quran (96:1-5, 5:3).",
+                "ur": "انہوں نے قرآن پایا اور پہنچایا (96:1-5، 5:3)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "96:1-5",
+                "5:3"
+              ]
+            },
+            {
+              "text": {
+                "en": "By his death he had united most of the Arabs under Islam.",
+                "ur": "وفات تک انہوں نے عربوں کی اکثریت کو اسلام کے تحت متحد کر دیا تھا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Prophet Muhammad, World History Encyclopedia",
+                "url": "https://www.worldhistory.org/Prophet_Muhammad/.md"
+              }
+            },
+            {
+              "text": {
+                "en": "He migrated to Madinah and built a community of emigrants and helpers (9:100).",
+                "ur": "انہوں نے مدینہ ہجرت کی اور مہاجرین اور انصار کی جماعت بنائی (9:100)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "9:100"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The Night Journey (17:1) and his vision of signs (53:1-18).",
+                "ur": "اسراء (17:1) اور نشانیوں کا مشاہدہ (53:1-18)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "17:1",
+                "53:1-18"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Quran itself, which Allah challenges others to match (17:88).",
+                "ur": "خود قرآن، جس کے مثل لانے کا اللہ چیلنج دیتا ہے (17:88)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "17:88"
+              ]
+            },
+            {
+              "text": {
+                "en": "Allah expanded his chest and lifted his burden (94:1-4).",
+                "ur": "اللہ نے ان کا سینہ کھول دیا اور ان کا بوجھ اتار دیا (94:1-4)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "94:1-4"
+              ]
+            },
+            {
+              "text": {
+                "en": "An excellent example for those who hope in Allah (33:21), and of great character (68:4).",
+                "ur": "اللہ کی امید رکھنے والوں کے لیے بہترین نمونہ (33:21) اور عظیم اخلاق والے (68:4)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "33:21",
+                "68:4"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "My Lord, increase me in knowledge (20:114).",
+                "ur": "اے میرے رب، میرے علم میں اضافہ فرما (20:114)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "20:114"
+              ],
+              "kind": "guidance",
+              "source": {
+                "title": "Duas of Prophet Muhammad in the Quran, Quran.com",
+                "url": "https://quran.com/duas/prophet-muhammad"
+              }
+            },
+            {
+              "text": {
+                "en": "He was taught to say: my Lord, grant me a good entry and a good exit and a supporting authority from You (17:80), a prayer commonly linked to the migration.",
+                "ur": "انہیں سکھایا گیا کہ کہیں: اے میرے رب، مجھے اچھی طرح داخل کر، اچھی طرح نکال، اور اپنی طرف سے مددگار قوت عطا کر (17:80)، جو عموماً ہجرت سے جوڑی جاتی ہے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "17:80"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas of Prophet Muhammad in the Quran, Quran.com",
+                "url": "https://quran.com/duas/prophet-muhammad"
+              }
+            },
+            {
+              "text": {
+                "en": "He was told to say: Allah is sufficient for me; there is no god but Him; on Him I rely (9:129).",
+                "ur": "انہیں کہنے کا حکم ہوا: مجھے اللہ کافی ہے، اس کے سوا کوئی معبود نہیں، میں نے اسی پر بھروسا کیا (9:129)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "9:129"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "In the cave he told his companion not to grieve, for Allah was with them (9:40).",
+                "ur": "غار میں انہوں نے اپنے ساتھی سے کہا کہ غم نہ کرو، اللہ ہمارے ساتھ ہے (9:40)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "9:40"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "He was told to say: my Lord, forgive and have mercy, for You are the best of those who show mercy (23:118).",
+                "ur": "انہیں کہنے کا حکم ہوا: اے میرے رب، بخش دے اور رحم فرما، تو سب سے بہتر رحم کرنے والا ہے (23:118)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "23:118"
+              ],
+              "kind": "forgiveness",
+              "source": {
+                "title": "Duas of Prophet Muhammad in the Quran, Quran.com",
+                "url": "https://quran.com/duas/prophet-muhammad"
+              }
+            },
+            {
+              "text": {
+                "en": "When help and conquest came, he was told to glorify his Lord with praise and seek His forgiveness (110:1-3).",
+                "ur": "جب مدد اور فتح آئی تو انہیں حکم ہوا کہ اپنے رب کی حمد کے ساتھ تسبیح کریں اور مغفرت مانگیں (110:1-3)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "110:1-3"
+              ],
+              "kind": "gratitude"
+            },
+            {
+              "text": {
+                "en": "In his last illness he said: O Allah, forgive me, have mercy on me, and join me with the highest companion.",
+                "ur": "آخری بیماری میں فرمایا: اے اللہ، مجھے بخش دے، مجھ پر رحم کر، اور مجھے رفیقِ اعلیٰ سے ملا دے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 4440 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari/64/461"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              },
+              "kind": "forgiveness"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Mankind was created into peoples and tribes to know each other; the most honoured is the most righteous (49:13).",
+                "ur": "انسانوں کو قوموں اور قبیلوں میں اس لیے بنایا کہ ایک دوسرے کو پہچانیں؛ سب سے معزز وہ ہے جو سب سے زیادہ پرہیزگار ہو (49:13)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "49:13"
+              ]
+            },
+            {
+              "text": {
+                "en": "In his farewell address he said no Arab has superiority over a non-Arab, nor a non-Arab over an Arab, nor white over black, except by piety and good action.",
+                "ur": "خطبۂ حجۃ الوداع میں انہوں نے فرمایا کہ کسی عربی کو عجمی پر اور کسی عجمی کو عربی پر، کسی گورے کو کالے پر اور کسی کالے کو گورے پر کوئی فضیلت نہیں، سوائے تقویٰ اور نیک عمل کے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Timeline of the Life of Prophet Muhammad, IslamiCity",
+                "url": "https://www.islamicity.org/105561/timeline-of-the-life-of-prophet-muhammad-pbuh/101176/islam-live-chat-and-phone-call/"
+              }
+            },
+            {
+              "text": {
+                "en": "He was told to proclaim the favour of his Lord (93:11).",
+                "ur": "انہیں حکم ہوا کہ اپنے رب کی نعمت کا ذکر کرو (93:11)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "93:11"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "The Muslims won at Badr (March 624), lost at Uhud (March 625), and outlasted the Trench (April 627).",
+                "ur": "مسلمان بدر (مارچ 624) میں جیتے، احد (مارچ 625) میں ہارے، اور خندق (اپریل 627) میں ڈٹے رہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "PBS: Muhammad, Legacy of a Prophet timeline",
+                "url": "https://www.pbs.org/muhammad/timeline_html.shtml"
+              }
+            },
+            {
+              "text": {
+                "en": "Badr (3:123, 8:9-12), Uhud (3:121-129, 3:152-155), the Trench (33:9-27).",
+                "ur": "بدر (3:123، 8:9-12)، احد (3:121-129، 3:152-155)، خندق (33:9-27)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:123",
+                "8:9-12",
+                "3:121-129",
+                "3:152-155",
+                "33:9-27"
+              ]
+            },
+            {
+              "text": {
+                "en": "Hunayn (9:25-26) and the expedition to Tabuk (9:38-42) are also referred to in the Quran.",
+                "ur": "حنین (9:25-26) اور غزوۂ تبوک (9:38-42) کا بھی قرآن میں ذکر ہے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "9:25-26",
+                "9:38-42"
+              ]
+            },
+            {
+              "text": {
+                "en": "In 628 the Treaty of Hudaybiyyah gave temporary peace with Quraysh; in 630 he entered Makkah after they broke it.",
+                "ur": "628 میں صلحِ حدیبیہ سے قریش کے ساتھ عارضی امن ہوا؛ 630 میں انہوں نے معاہدہ توڑا تو آپ مکہ میں داخل ہوئے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Timeline of the Life of Prophet Muhammad, IslamiCity",
+                "url": "https://www.islamicity.org/105561/timeline-of-the-life-of-prophet-muhammad-pbuh/101176/islam-live-chat-and-phone-call/"
+              }
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His companion in the cave, whom the Quran calls one of the two (9:40); in the tradition, Abu Bakr, who became the first caliph.",
+                "ur": "غار کا ساتھی، جسے قرآن دو میں سے ایک کہتا ہے (9:40)؛ روایت میں ابوبکرؓ، جو پہلے خلیفہ بنے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "9:40"
+              ],
+              "source": {
+                "title": "Wikipedia: Abu Bakr",
+                "url": "https://www.wikipedia.org/wiki/Abubakr"
+              }
+            },
+            {
+              "text": {
+                "en": "Those with him are firm against disbelievers and merciful among themselves (48:29).",
+                "ur": "جو ان کے ساتھ ہیں وہ کافروں پر سخت اور آپس میں رحم دل ہیں (48:29)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "48:29"
+              ]
+            },
+            {
+              "text": {
+                "en": "The emigrants and the helpers of Madinah (9:100).",
+                "ur": "مدینہ کے مہاجرین اور انصار (9:100)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "9:100"
+              ]
+            },
+            {
+              "text": {
+                "en": "His wife Aisha, whom he leaned on in his last illness.",
+                "ur": "ان کی زوجہ عائشہؓ، جن کا سہارا انہوں نے آخری بیماری میں لیا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 4440 (sunnah.com)",
+                "url": "https://sunnah.com/bukhari/64/461"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "Tradition says Khadijah, whom he married at 25, was the first to accept Islam.",
+                "ur": "روایت ہے کہ خدیجہؓ، جن سے ان کا نکاح 25 سال کی عمر میں ہوا، سب سے پہلے اسلام لائیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Seerah timeline (early life, marriage, revelation)",
+                "url": "https://abjisan.github.io/Islamic-website/seerah.html"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Born in Makkah about 570 CE; known as al-Amin, the Trustworthy.",
+                "ur": "تقریباً 570 عیسوی میں مکہ میں پیدا ہوئے؛ 'الامین' کے لقب سے مشہور۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Muhammad in Islam",
+                "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "He was an orphan whom Allah sheltered (93:6).",
+                "ur": "وہ یتیم تھے جنہیں اللہ نے ٹھکانا دیا (93:6)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "93:6"
+              ]
+            },
+            {
+              "text": {
+                "en": "At about forty, around 610 CE, he received the first revelation in the cave of Hira.",
+                "ur": "تقریباً چالیس سال کی عمر میں، 610 عیسوی کے آس پاس، غارِ حرا میں پہلی وحی پائی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Muhammad",
+                "url": "https://wikipedia.com/wiki/Muhamamd"
+              }
+            },
+            {
+              "text": {
+                "en": "His followers faced hostility from Makkan polytheists for thirteen years.",
+                "ur": "ان کے پیروکاروں کو تیرہ سال تک مکہ کے مشرکین کی دشمنی کا سامنا رہا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Muhammad (hostility in Makkah)",
+                "url": "https://Www.Wikipedia.org/wiki/Mohammed"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran says he will die and they will die (39:30), and that messengers passed before him (3:144).",
+                "ur": "قرآن کہتا ہے کہ وہ بھی مریں گے اور یہ بھی مریں گے (39:30)، اور ان سے پہلے رسول گزر چکے (3:144)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "39:30",
+                "3:144"
+              ]
+            },
+            {
+              "text": {
+                "en": "His last words, as reported by Aisha, were: O Allah, with the highest companions.",
+                "ur": "عائشہؓ کے بیان کے مطابق ان کے آخری الفاظ تھے: اے اللہ، رفیقِ اعلیٰ کے ساتھ۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Last Words of Prophet Muhammad, IslamQA (Bukhari 4463, Muslim 2444)",
+                "url": "https://islamqa.info/en/answers/45841"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            },
+            {
+              "text": {
+                "en": "He died in Madinah on 12 Rabi al-Awwal 11 AH (8 June 632 CE) and rests under the Green Dome in the Prophet's Mosque.",
+                "ur": "ان کی وفات مدینہ میں 12 ربیع الاول 11 ہجری (8 جون 632 عیسوی) کو ہوئی اور وہ مسجدِ نبوی کے گنبدِ خضرا کے نیچے آرام فرما ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Muhammad in Islam",
+                "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Seal of the prophets (33:40) and mercy to the worlds (21:107).",
+                "ur": "خاتم النبیین (33:40) اور رحمۃ للعالمین (21:107)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "33:40",
+                "21:107"
+              ]
+            },
+            {
+              "text": {
+                "en": "An excellent example (33:21).",
+                "ur": "بہترین نمونہ (33:21)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "33:21"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Quran and the tenets he established became the foundation of Islam.",
+                "ur": "قرآن اور جو اصول انہوں نے قائم کیے وہ اسلام کی بنیاد بنے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Muhammad in Islam",
+                "url": "https://en.wikipedia.com/wiki/Muhammad_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "The Hijra began the Islamic calendar.",
+                "ur": "ہجرت سے اسلامی کیلنڈر کا آغاز ہوا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Muhammad",
+                "url": "https://wikipedia.com/wiki/Muhamamd"
+              }
+            }
+          ]
+        }
+      }
     }
   ],
   "relations": [
