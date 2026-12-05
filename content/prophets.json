@@ -593,7 +593,331 @@
             "url": "https://islamtics.com/prophet-stories/"
           }
         }
-      ]
+      ],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Idris (prophet)",
+            "url": "https://en.wikipedia.org/wiki/Idris_(prophet)"
+          },
+          {
+            "title": "Tafsir Ibn Kathir on 19:56-57, Quran.com",
+            "url": "https://quran.com/19:56/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "title": "Wikiwand: Enoch in Islam",
+            "url": "https://wikiwand.com/en/Enoch_in_Islam"
+          }
+        ],
+        "surahs": [
+          19,
+          21
+        ],
+        "place": {
+          "text": {
+            "en": "The Quran gives no place for Idris.",
+            "ur": "قرآن ادریسؑ کے لیے کوئی جگہ نہیں بتاتا۔"
+          },
+          "refs": [
+            "19:56-57"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "A man of truth, a prophet",
+              "ur": "سچائی والا نبی"
+            },
+            "text": {
+              "en": "Allah tells the Prophet ﷺ to mention Idris in the Book: he was a man of truth, a prophet (19:56).",
+              "ur": "اللہ نبی ﷺ کو حکم دیتا ہے کہ کتاب میں ادریسؑ کا ذکر کرو: وہ بڑے سچے نبی تھے (19:56)۔"
+            },
+            "refs": [
+              "19:56"
+            ]
+          },
+          {
+            "title": {
+              "en": "Raised to a high station",
+              "ur": "بلند مقام"
+            },
+            "text": {
+              "en": "Allah raised him to a high station (19:57).",
+              "ur": "اللہ نے انہیں بلند مقام پر اٹھایا (19:57)۔"
+            },
+            "refs": [
+              "19:57"
+            ]
+          },
+          {
+            "title": {
+              "en": "Among the patient",
+              "ur": "صبر کرنے والوں میں"
+            },
+            "text": {
+              "en": "Ismail, Idris and Dhul-Kifl are each among the patient; Allah admitted them into His mercy, for they were among the righteous (21:85-86).",
+              "ur": "اسماعیل، ادریس اور ذوالکفل ہر ایک صبر کرنے والوں میں سے تھے؛ اللہ نے انہیں اپنی رحمت میں داخل کیا، بے شک وہ نیکوں میں سے تھے (21:85-86)۔"
+            },
+            "refs": [
+              "21:85-86"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "What does 'a high station' (19:57) mean? Ibn Kathir reports both that it means the fourth heaven and, from Mujahid, that it means Paradise.",
+              "ur": "'بلند مقام' (19:57) سے کیا مراد ہے؟ ابن کثیر دونوں اقوال نقل کرتے ہیں: چوتھا آسمان، اور مجاہد سے جنت۔"
+            },
+            "source": {
+              "title": "Tafsir Ibn Kathir on 19:56-57, Quran.com",
+              "url": "https://quran.com/19:56/tafsirs/en-tafisr-ibn-kathir"
+            }
+          },
+          {
+            "text": {
+              "en": "Is Idris the Bible's Enoch? Islamic tradition has identified Idris with Enoch, but the Quran itself does not say so; many classical scholars also identified him with Hermes Trismegistus.",
+              "ur": "کیا ادریسؑ بائبل کے حنوک (Enoch) ہیں؟ اسلامی روایت نے انہیں حنوک سے ملایا ہے مگر قرآن خود ایسا نہیں کہتا؛ بہت سے قدیم علماء نے انہیں ہرمس ٹرسمیگسٹس سے بھی ملایا۔"
+            },
+            "source": {
+              "title": "Wikipedia: Idris (prophet)",
+              "url": "https://en.wikipedia.org/wiki/Idris_(prophet)"
+            }
+          },
+          {
+            "text": {
+              "en": "The sources we used give no reliable age, burial or details of his mission.",
+              "ur": "ہمارے استعمال کردہ ماخذ ان کی عمر، مدفن یا دعوت کی تفصیل کے بارے میں قابلِ اعتماد بیان نہیں دیتے۔"
+            },
+            "source": {
+              "title": "Wikipedia: Idris (prophet)",
+              "url": "https://en.wikipedia.org/wiki/Idris_(prophet)"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "A prophet and a man of truth (19:56).",
+                "ur": "نبی اور بڑے سچے (19:56)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:56"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition places him early, between Adam and Nuh.",
+                "ur": "روایت انہیں ابتدائی دور میں آدمؑ اور نوحؑ کے درمیان بتاتی ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Idris (prophet)",
+                "url": "https://en.wikipedia.org/wiki/Idris_(prophet)"
+              }
+            },
+            {
+              "text": {
+                "en": "To whom he was sent is not stated in the Quran.",
+                "ur": "وہ کس کی طرف بھیجے گئے، قرآن میں مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:56-57"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Allah raised him to a high station (19:57).",
+                "ur": "اللہ نے انہیں بلند مقام پر اٹھایا (19:57)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:57"
+              ]
+            },
+            {
+              "text": {
+                "en": "Held up in the Quran as one of the steadfast and righteous (21:85-86).",
+                "ur": "قرآن میں ثابت قدم اور نیک بندوں میں سے پیش کیے گئے (21:85-86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85-86"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ibn Ishaq narrated that he was the first man to write with a pen.",
+                "ur": "ابن اسحاق نے بیان کیا کہ وہ قلم سے لکھنے والے پہلے شخص تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Idris (prophet)",
+                "url": "https://wikiwand.com/en/articles/Idris_(prophet)"
+              }
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Raised to a high station by Allah (19:57); the Quran records no other sign.",
+                "ur": "اللہ نے بلند مقام پر اٹھایا (19:57)؛ قرآن کوئی اور نشانی بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:57"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "No dua of Idris is recorded in the sources we used.",
+                "ur": "ہمارے استعمال کردہ ماخذ میں ادریسؑ کی کوئی دعا مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:56-57"
+              ],
+              "kind": "guidance"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Truthfulness (siddiq) is his lasting description (19:56).",
+                "ur": "سچائی (صدیق) ان کی مستقل پہچان ہے (19:56)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:56"
+              ]
+            },
+            {
+              "text": {
+                "en": "Patience is the other quality the Quran gives him (21:85).",
+                "ur": "صبر وہ دوسری صفت ہے جو قرآن نے انہیں دی (21:85)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85"
+              ]
+            },
+            {
+              "text": {
+                "en": "Some traditions credit him with teaching and writing; these are not in the Quran.",
+                "ur": "بعض روایات تعلیم اور تحریر کا سہرا انہیں دیتی ہیں؛ یہ قرآن میں نہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Idris (prophet)",
+                "url": "https://wikiwand.com/en/articles/Idris_(prophet)"
+              }
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles or confrontations are recorded in the Quran.",
+                "ur": "قرآن میں کوئی جنگ یا مخالفت مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:56-57"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "None are named in the Quran.",
+                "ur": "قرآن میں کوئی ساتھی مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:56-57"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Tradition makes him of Seth's descendants and an ancestor of Nuh.",
+                "ur": "روایت انہیں شیث کی نسل سے اور نوحؑ کا جد بتاتی ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Enoch in Islam",
+                "url": "https://wikiwand.com/en/Enoch_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "His name is explained as from 'to study' (dars); this is a traditional explanation.",
+                "ur": "ان کے نام کی وجہ 'پڑھنا' (درس) بتائی جاتی ہے؛ یہ روایتی توجیہ ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Idris (prophet)",
+                "url": "https://wikiwand.com/en/articles/Idris_(prophet)"
+              }
+            },
+            {
+              "text": {
+                "en": "Genesis 5:18-24 speaks of Enoch, who walked with God and was taken; this is the passage tradition links to Idris.",
+                "ur": "پیدائش 5:18-24 میں حنوک کا ذکر ہے جو خدا کے ساتھ چلا اور اٹھا لیا گیا؛ روایت اسی حصے کو ادریسؑ سے جوڑتی ہے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikiwand: Enoch in Islam",
+                "url": "https://wikiwand.com/en/Enoch_in_Islam"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death, only that Allah raised him to a high station (19:57).",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا، صرف یہ کہ اللہ نے انہیں بلند مقام پر اٹھایا (19:57)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:57"
+              ]
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Ibn Kathir notes that in the Sahih reports of the Night Journey, the Prophet ﷺ passed Idris in the fourth heaven.",
+                "ur": "ابن کثیر لکھتے ہیں کہ صحیح روایات میں شبِ معراج نبی ﷺ نے ادریسؑ کو چوتھے آسمان میں دیکھا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Tafsir Ibn Kathir on 19:56-57, Quran.com",
+                "url": "https://quran.com/19:56/tafsirs/en-tafisr-ibn-kathir"
+              }
+            },
+            {
+              "text": {
+                "en": "He is named in the Quran only in Surahs 19 and 21.",
+                "ur": "قرآن میں ان کا نام صرف سورتوں 19 اور 21 میں آیا ہے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:56-57",
+                "21:85-86"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "nuh",
@@ -3750,7 +4074,379 @@
         "en": "Given to Ibrahim in his old age (14:39). Glad tidings came of Ishaq and, after Ishaq, Yaqub (11:71), and Allah gave Ibrahim both Ishaq and Yaqub (21:72).",
         "ur": "ابراہیمؑ کو بڑھاپے میں عطا ہوئے (14:39)۔ اسحاقؑ اور ان کے بعد یعقوبؑ کی خوشخبری دی گئی (11:71)، اور اللہ نے ابراہیمؑ کو اسحاقؑ اور یعقوبؑ دونوں عطا کیے (21:72)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Isaac in Islam",
+            "url": "https://en.wikipedia.org/wiki/Isaac_in_Islam"
+          },
+          {
+            "title": "WikiShia: Isaac",
+            "url": "https://en.wikishia.net/view/Isaac"
+          },
+          {
+            "title": "Wikipedia: Isaac",
+            "url": "https://wikipedia.com/wiki/Isaac"
+          }
+        ],
+        "surahs": [
+          2,
+          6,
+          11,
+          12,
+          14,
+          15,
+          19,
+          21,
+          29,
+          37,
+          38,
+          51
+        ],
+        "place": {
+          "text": {
+            "en": "Canaan; tradition places his home and grave at Hebron.",
+            "ur": "کنعان؛ روایت کے مطابق ان کا گھر اور قبر الخلیل (ہیبرون) میں ہے۔"
+          },
+          "refs": [
+            "11:69-71"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Glad tidings",
+              "ur": "خوشخبری"
+            },
+            "text": {
+              "en": "Angels came to Ibrahim with news of a knowledgeable son (51:24-28, 15:51-53). His wife stood by and laughed, and they gave her the glad tidings of Ishaq and, after Ishaq, Yaqub (11:69-71).",
+              "ur": "فرشتے ابراہیمؑ کے پاس ایک علم والے بیٹے کی خوشخبری لے کر آئے (51:24-28، 15:51-53)۔ ان کی بیوی پاس کھڑی تھیں اور ہنسیں تو انہیں اسحاقؑ اور اسحاقؑ کے بعد یعقوبؑ کی خوشخبری دی گئی (11:69-71)۔"
+            },
+            "refs": [
+              "11:69-71",
+              "15:51-56",
+              "51:24-30"
+            ]
+          },
+          {
+            "title": {
+              "en": "Sarah's surprise",
+              "ur": "سارہ کا تعجب"
+            },
+            "text": {
+              "en": "Sarah said: shall I bear a child when I am an old woman and my husband is old? The angels said: do you wonder at Allah's decree? Allah's mercy and blessings are upon you, people of the house (11:72-73).",
+              "ur": "سارہ نے کہا: کیا میں اولاد جنوں گی جبکہ میں بوڑھی ہوں اور میرے شوہر بھی بوڑھے ہیں؟ فرشتوں نے کہا: کیا تم اللہ کے حکم پر تعجب کرتی ہو؟ اے اہلِ خانہ، تم پر اللہ کی رحمت اور برکتیں ہیں (11:72-73)۔"
+            },
+            "refs": [
+              "11:72-73",
+              "51:29-30"
+            ]
+          },
+          {
+            "title": {
+              "en": "A prophet and a blessing",
+              "ur": "نبی اور برکت"
+            },
+            "text": {
+              "en": "Allah gave Ibrahim the glad tidings of Ishaq, a prophet among the righteous, and blessed him and Ishaq (37:112-113).",
+              "ur": "اللہ نے ابراہیمؑ کو اسحاقؑ کی خوشخبری دی جو نبی اور نیکوں میں سے تھے، اور ان پر اور اسحاقؑ پر برکت نازل کی (37:112-113)۔"
+            },
+            "refs": [
+              "37:112-113"
+            ]
+          },
+          {
+            "title": {
+              "en": "Leaders who guided",
+              "ur": "رہنما جو ہدایت دیتے"
+            },
+            "text": {
+              "en": "Allah gave Ibrahim Ishaq and Yaqub as an additional gift and made them righteous. He made them leaders who guided by His command, and revealed to them to do good, to establish prayer and to give zakat (21:72-73).",
+              "ur": "اللہ نے ابراہیمؑ کو اسحاقؑ اور یعقوبؑ مزید عطا کیے اور سب کو نیک بنایا۔ انہیں ایسے رہنما بنایا جو اس کے حکم سے ہدایت دیتے تھے، اور انہیں نیکی کرنے، نماز قائم کرنے اور زکوٰۃ دینے کی وحی کی (21:72-73)۔"
+            },
+            "refs": [
+              "21:72-73",
+              "19:49",
+              "6:84"
+            ]
+          },
+          {
+            "title": {
+              "en": "Men of strength and vision",
+              "ur": "طاقت اور بصیرت والے"
+            },
+            "text": {
+              "en": "Ibrahim, Ishaq and Yaqub are named among Allah's servants of strength and vision, chosen for remembrance of the Home (38:45-47). Prophethood and the Book were placed in Ibrahim's descendants (29:27).",
+              "ur": "ابراہیمؑ، اسحاقؑ اور یعقوبؑ کا ذکر اللہ کے ان بندوں میں ہے جو قوت اور بصیرت والے تھے اور آخرت کے گھر کی یاد کے لیے چنے گئے (38:45-47)۔ نبوت اور کتاب ابراہیمؑ کی نسل میں رکھی گئی (29:27)۔"
+            },
+            "refs": [
+              "38:45-47",
+              "29:27"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "The Quran does not name the son Ibrahim was asked to sacrifice (37:100-111); Genesis 22 names Isaac. The Quran gives Ishaq's glad tidings separately after that passage (37:112). See the page on Ismail.",
+              "ur": "قرآن اس بیٹے کا نام نہیں لیتا جس کی قربانی کا ابراہیمؑ کو حکم ہوا (37:100-111)؛ پیدائش 22 میں اسحاق کا نام ہے۔ قرآن اس مقام کے بعد اسحاقؑ کی خوشخبری الگ ذکر کرتا ہے (37:112)۔ اسماعیلؑ کا صفحہ دیکھیں۔"
+            },
+            "source": {
+              "title": "Wikipedia: Isaac",
+              "url": "https://wikipedia.com/wiki/Isaac"
+            }
+          },
+          {
+            "text": {
+              "en": "Age and burial: Genesis says he died at 180 in Hebron and was buried in the cave of Machpelah by his sons; Muslim accounts also give 180, and WikiShia places the burial near Jerusalem in today's Hebron.",
+              "ur": "عمر اور مدفن: پیدائش (Genesis) کے مطابق وہ 180 سال کی عمر میں ہیبرون میں فوت ہوئے اور ان کے بیٹوں نے انہیں مکفیلہ کے غار میں دفن کیا؛ مسلم بیانات میں بھی 180 سال ہیں، اور وکی شیعہ مدفن کو یروشلم کے قریب موجودہ ہیبرون بتاتا ہے۔"
+            },
+            "source": {
+              "title": "Isaac, Encyclopedia.com",
+              "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/isaac-2"
+            }
+          },
+          {
+            "text": {
+              "en": "Genesis tells how Jacob received his father's blessing by deceit; WikiShia calls this telling an insult to prominent prophets, and the Quran does not narrate it.",
+              "ur": "پیدائش بتاتی ہے کہ یعقوب نے دھوکے سے باپ کی دعا لی؛ وکی شیعہ اس بیان کو بڑے انبیاء کی توہین کہتا ہے، اور قرآن اسے بیان نہیں کرتا۔"
+            },
+            "source": {
+              "title": "WikiShia: Isaac",
+              "url": "https://en.wikishia.net/view/Isaac"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "A prophet among the righteous, with whom Allah's blessing was joined (37:112-113).",
+                "ur": "نیکوں میں سے نبی، جن پر اللہ کی برکت نازل ہوئی (37:112-113)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:112-113"
+              ]
+            },
+            {
+              "text": {
+                "en": "Made a leader who guided by Allah's command, told to do good, pray and give zakat (21:72-73).",
+                "ur": "اللہ کے حکم سے ہدایت دینے والے رہنما بنائے گئے، نیکی، نماز اور زکوٰۃ کی وحی ہوئی (21:72-73)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:72-73"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslim sources say he received the message after Ibrahim's death.",
+                "ur": "مسلم ماخذ کے مطابق انہیں ابراہیمؑ کی وفات کے بعد پیغام ملا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Isaac in Islam",
+                "url": "https://en.wikipedia.org/wiki/Isaac_in_Islam"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Carried the line of prophethood and the Book through his descendants (29:27, 57:26).",
+                "ur": "نبوت اور کتاب کا سلسلہ اپنی نسل کے ذریعے آگے بڑھایا (29:27، 57:26)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "29:27",
+                "57:26"
+              ]
+            },
+            {
+              "text": {
+                "en": "Counted with Ibrahim and Yaqub among Allah's chosen servants (38:45-47).",
+                "ur": "ابراہیمؑ اور یعقوبؑ کے ساتھ اللہ کے منتخب بندوں میں شمار ہوئے (38:45-47)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:45-47"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The Quran gives no sign or miracle for Ishaq beyond the glad tidings of his birth to an old couple (11:71-73).",
+                "ur": "قرآن اسحاقؑ کی ولادت کی خوشخبری کے سوا، جو بوڑھے جوڑے کو دی گئی، کوئی نشانی یا معجزہ بیان نہیں کرتا (11:71-73)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:71-73"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "No dua of Ishaq is recorded. His father Ibrahim's thanks for him: praise be to Allah who gave me in old age Ismail and Ishaq; my Lord hears the prayer (14:39).",
+                "ur": "اسحاقؑ کی کوئی دعا مذکور نہیں۔ ان کے والد ابراہیمؑ کا شکر: ساری تعریف اللہ کے لیے جس نے بڑھاپے میں مجھے اسماعیل اور اسحاق دیے؛ بے شک میرا رب دعا سنتا ہے (14:39)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "14:39"
+              ],
+              "kind": "gratitude",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Do good, establish prayer and give zakat (21:73).",
+                "ur": "نیکی کرو، نماز قائم کرو اور زکوٰۃ دو (21:73)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:73"
+              ]
+            },
+            {
+              "text": {
+                "en": "Worship Allah alone, as the family of Ibrahim did (2:133, 12:38).",
+                "ur": "صرف اللہ کی عبادت کرو، جیسے ابراہیمؑ کا گھرانہ کرتا تھا (2:133، 12:38)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:133",
+                "12:38"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles or confrontations are recorded for Ishaq in the Quran.",
+                "ur": "قرآن میں اسحاقؑ کی کوئی جنگ یا مخالفت مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:112-113"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His father Ibrahim, and his son Yaqub who followed him (2:132-133, 11:71).",
+                "ur": "ان کے والد ابراہیمؑ، اور ان کے بیٹے یعقوبؑ جو ان کے بعد آئے (2:132-133، 11:71)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:132-133",
+                "11:71"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition names his mother Sarah, his wife Rebekah and his sons Yaqub and Esau.",
+                "ur": "روایت میں ان کی والدہ سارہ، بیوی رفقہ اور بیٹے یعقوبؑ اور عیسو بتائے جاتے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Prophet Isaac, Muhammad Encyclopedia",
+                "url": "https://muhammadencyclopedia.com/article/en/prophet-isaac"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Sarah laughed at the news, which some link to the meaning of his name, 'laughter'.",
+                "ur": "سارہ خوشخبری پر ہنسیں، جسے بعض ان کے نام کے معنی 'ہنسی' سے جوڑتے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Biblical people in Islam",
+                "url": "https://www.Wikipedia.org/wiki/Biblical_people_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "Tradition says he was ten when Ismail left Ibrahim's house for the desert.",
+                "ur": "روایت کے مطابق جب اسماعیلؑ ابراہیمؑ کے گھر سے صحرا گئے تو وہ دس برس کے تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Isaac in Islam",
+                "url": "https://en.wikipedia.org/wiki/Isaac_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "Genesis says Abraham was 100 years old when Isaac was born.",
+                "ur": "پیدائش (Genesis) کے مطابق اسحاق کی ولادت کے وقت ابراہیم کی عمر 100 سال تھی۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Isaac",
+                "url": "https://wikipedia.com/wiki/Isaac"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:45-47"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslim accounts give 180 years and burial in Hebron, in the Cave of the Patriarchs.",
+                "ur": "مسلم بیانات 180 سال اور ہیبرون میں غارِ آباء میں تدفین بتاتے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Prophet Isaac, Muhammad Encyclopedia",
+                "url": "https://muhammadencyclopedia.com/article/en/prophet-isaac"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "He is named in the Quran fifteen times, usually with his father and his son Yaqub, as a link in the chain of prophets (6:84, 19:49).",
+                "ur": "قرآن میں ان کا نام پندرہ بار آیا ہے، عموماً والد اور بیٹے یعقوبؑ کے ساتھ، انبیاء کی کڑی کے طور پر (6:84، 19:49)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:84",
+                "19:49"
+              ]
+            },
+            {
+              "text": {
+                "en": "His birth to an elderly couple is told as a sign of Allah's mercy (11:72-73).",
+                "ur": "بوڑھے جوڑے کے ہاں ان کی ولادت اللہ کی رحمت کی نشانی کے طور پر بیان ہوئی (11:72-73)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "11:72-73"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "yaqub",
@@ -3768,7 +4464,486 @@
         "en": "Named after Ishaq in the glad tidings (11:71). He is the father to whom Yusuf told his dream, and who said Allah would perfect His favour on Yusuf and the family of Yaqub as He had on Ibrahim and Ishaq (12:4-6).",
         "ur": "بشارت میں اسحاقؑ کے بعد ان کا ذکر آیا (11:71)۔ یوسفؑ نے اپنا خواب انہی کو سنایا، اور انہوں نے فرمایا کہ اللہ یوسفؑ اور آلِ یعقوب پر اپنی نعمت پوری کرے گا جیسے ابراہیمؑ اور اسحاقؑ پر کی (12:4-6)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Jacob in Islam",
+            "url": "https://en.wikipedia.org/wiki/Jacob_in_Islam"
+          },
+          {
+            "title": "Wikiwand: Yaqub",
+            "url": "https://www.wikiwand.com/en/articles/Yaqub"
+          },
+          {
+            "title": "WikiShia: Jacob",
+            "url": "https://en.wikishia.net/view/Jacob_in_Islam"
+          }
+        ],
+        "surahs": [
+          2,
+          3,
+          6,
+          12,
+          19,
+          21,
+          29,
+          38
+        ],
+        "place": {
+          "text": {
+            "en": "Canaan, then Egypt in his last years.",
+            "ur": "کنعان، پھر آخری برسوں میں مصر۔"
+          },
+          "refs": [
+            "12:99-100"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Yusuf's dream",
+              "ur": "یوسفؑ کا خواب"
+            },
+            "text": {
+              "en": "Yusuf told his father of a dream of eleven stars, the sun and the moon bowing to him. Yaqub told him not to tell it to his brothers, and said his Lord would choose him, teach him the interpretation of events and complete His favour on him and the family of Yaqub, as on Ibrahim and Ishaq (12:4-6).",
+              "ur": "یوسفؑ نے والد کو گیارہ ستاروں، سورج اور چاند کے اپنے آگے جھکنے کا خواب بتایا۔ یعقوبؑ نے کہا کہ بھائیوں کو نہ بتانا، اور کہا کہ تمہارا رب تمہیں چن لے گا، باتوں کی تعبیر سکھائے گا اور تم پر اور آلِ یعقوب پر اپنی نعمت پوری کرے گا جیسے ابراہیمؑ اور اسحاقؑ پر کی (12:4-6)۔"
+            },
+            "refs": [
+              "12:4-6"
+            ]
+          },
+          {
+            "title": {
+              "en": "The brothers' plot and patience",
+              "ur": "بھائیوں کی سازش اور صبر"
+            },
+            "text": {
+              "en": "The brothers took Yusuf away and returned with a shirt stained with false blood. Yaqub said their souls had tempted them to something: so beautiful patience, and Allah is the one whose help is sought against what you describe (12:11-18).",
+              "ur": "بھائی یوسفؑ کو لے گئے اور جھوٹے خون سے رنگی قمیص لائے۔ یعقوبؑ نے کہا کہ تمہارے نفس نے تمہیں ایک بات سجھا دی: اب خوبصورت صبر ہے، اور جو تم بیان کرتے ہو اس پر اللہ ہی سے مدد مانگی جاتی ہے (12:11-18)۔"
+            },
+            "refs": [
+              "12:11-18"
+            ]
+          },
+          {
+            "title": {
+              "en": "Not by one gate",
+              "ur": "ایک دروازے سے نہیں"
+            },
+            "text": {
+              "en": "When he sent his sons to Egypt with Binyamin, he told them not to enter by one gate but by different gates, and said he could not avoid anything from Allah; judgement belongs to Allah alone, and in Him he trusted (12:66-68).",
+              "ur": "جب انہوں نے بیٹوں کو بنیامین کے ساتھ مصر بھیجا تو کہا کہ ایک دروازے سے نہ داخل ہونا بلکہ الگ الگ دروازوں سے، اور میں اللہ سے تمہیں کچھ نہیں بچا سکتا؛ حکم صرف اللہ کا ہے، اسی پر بھروسا کیا (12:66-68)۔"
+            },
+            "refs": [
+              "12:66-68"
+            ]
+          },
+          {
+            "title": {
+              "en": "Grief and blindness",
+              "ur": "غم اور بینائی"
+            },
+            "text": {
+              "en": "When Binyamin too was held back, he said: oh, my sorrow for Yusuf, and his eyes turned white from grief, though he suppressed it (12:84). He said: I complain of my suffering and sorrow only to Allah, and I know from Allah what you do not know (12:86).",
+              "ur": "جب بنیامین بھی روک لیا گیا تو کہا: ہائے یوسف پر افسوس، اور غم سے ان کی آنکھیں سفید ہو گئیں اور وہ غم ضبط کرتے تھے (12:84)۔ کہا: میں اپنی پریشانی اور غم کی فریاد صرف اللہ سے کرتا ہوں اور اللہ کی طرف سے وہ جانتا ہوں جو تم نہیں جانتے (12:86)۔"
+            },
+            "refs": [
+              "12:83-86"
+            ]
+          },
+          {
+            "title": {
+              "en": "Do not despair",
+              "ur": "ناامید نہ ہو"
+            },
+            "text": {
+              "en": "He told his sons to go and search for Yusuf and his brother, and not to despair of Allah's relief, for only the disbelieving people despair (12:87).",
+              "ur": "انہوں نے بیٹوں سے کہا کہ جاؤ یوسف اور اس کے بھائی کو تلاش کرو اور اللہ کی رحمت سے ناامید نہ ہو، کیونکہ کافر قوم ہی ناامید ہوتی ہے (12:87)۔"
+            },
+            "refs": [
+              "12:87"
+            ]
+          },
+          {
+            "title": {
+              "en": "The shirt, sight and reunion",
+              "ur": "قمیص، بینائی اور ملاقات"
+            },
+            "text": {
+              "en": "He said he smelled Yusuf's scent (12:94). When the bearer of good news laid Yusuf's shirt on his face, he could see again and said: did I not tell you I know from Allah what you do not know (12:96). His sons asked forgiveness for their sins and he said he would ask his Lord to forgive them (12:97-98).",
+              "ur": "انہوں نے کہا کہ مجھے یوسف کی خوشبو آ رہی ہے (12:94)۔ جب خوشخبری لانے والے نے یوسفؑ کی قمیص ان کے چہرے پر ڈالی تو وہ دیکھنے لگے اور کہا: کیا میں نے نہ کہا تھا کہ میں اللہ کی طرف سے وہ جانتا ہوں جو تم نہیں جانتے (12:96)۔ بیٹوں نے گناہوں کی معافی مانگی تو انہوں نے کہا کہ میں اپنے رب سے تمہارے لیے بخشش مانگوں گا (12:97-98)۔"
+            },
+            "refs": [
+              "12:94-98"
+            ]
+          },
+          {
+            "title": {
+              "en": "The family in Egypt",
+              "ur": "مصر میں خاندان"
+            },
+            "text": {
+              "en": "The family entered Egypt and Yusuf raised his parents on the throne; they fell down in prostration, and Yusuf said it was the fulfilment of his earlier dream (12:99-100).",
+              "ur": "خاندان مصر میں داخل ہوا اور یوسفؑ نے والدین کو تخت پر بٹھایا؛ سب سجدے میں گر پڑے، اور یوسفؑ نے کہا کہ یہ میرے پرانے خواب کی تعبیر ہے (12:99-100)۔"
+            },
+            "refs": [
+              "12:99-100"
+            ]
+          },
+          {
+            "title": {
+              "en": "His last counsel",
+              "ur": "آخری وصیت"
+            },
+            "text": {
+              "en": "As death approached, Yaqub asked his sons what they would worship after him. They said: your God and the God of your fathers Ibrahim, Ismail and Ishaq, one God, and to Him we submit (2:132-133).",
+              "ur": "وفات کا وقت قریب آیا تو یعقوبؑ نے بیٹوں سے پوچھا کہ میرے بعد کس کی عبادت کرو گے۔ انہوں نے کہا: آپ کے معبود اور آپ کے آباء ابراہیم، اسماعیل اور اسحاق کے معبود کی، جو ایک ہے، اور ہم اسی کے فرماں بردار ہیں (2:132-133)۔"
+            },
+            "refs": [
+              "2:132-133"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Deathbed: Genesis (chapter 49) tells a deathbed scene of Jacob blessing his sons; the Quran's scene is the question 'what will you worship after me?' (2:133).",
+              "ur": "وفات کے وقت: پیدائش (باب 49) میں یعقوب کا بیٹوں کو برکت دینا بیان ہے؛ قرآن کا منظر یہ سوال ہے کہ 'میرے بعد کس کی عبادت کرو گے؟' (2:133)۔"
+            },
+            "source": {
+              "title": "Wikipedia: Jacob in Islam",
+              "url": "https://en.wikipedia.org/wiki/Jacob_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "The name Israel: Genesis 32 says his name was changed to Israel after he wrestled; Muslim sources take 'Israil' in the Quran (3:93, 19:58) to be Yaqub.",
+              "ur": "اسرائیل کا نام: پیدائش 32 کے مطابق کشتی کے بعد ان کا نام اسرائیل رکھا گیا؛ مسلم ماخذ قرآن کے 'اسرائیل' (3:93، 19:58) کو یعقوبؑ ہی مانتے ہیں۔"
+            },
+            "source": {
+              "title": "WikiShia: Jacob",
+              "url": "https://en.wikishia.net/view/Jacob_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "Burial: WikiShia says he died in Egypt at 147 and, by his will, was moved to the Cave of Machpelah in Hebron; Wikipedia's infobox gives the Cave of the Patriarchs. The Quran gives neither age nor burial place.",
+              "ur": "مدفن: وکی شیعہ کے مطابق وہ مصر میں 147 سال کی عمر میں فوت ہوئے اور وصیت کے مطابق ہیبرون میں مکفیلہ کے غار میں منتقل کیے گئے؛ وکی پیڈیا غارِ آباء بتاتا ہے۔ قرآن نہ عمر بتاتا ہے نہ مدفن۔"
+            },
+            "source": {
+              "title": "WikiShia: Jacob",
+              "url": "https://en.wikishia.net/view/Jacob_in_Islam"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Allah gave Ibrahim Ishaq and Yaqub and made each a prophet (19:49, 21:72).",
+                "ur": "اللہ نے ابراہیمؑ کو اسحاقؑ اور یعقوبؑ دیے اور ہر ایک کو نبی بنایا (19:49، 21:72)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:49",
+                "21:72"
+              ]
+            },
+            {
+              "text": {
+                "en": "He is called a man of knowledge, because Allah taught him (12:68).",
+                "ur": "انہیں علم والا کہا گیا کیونکہ اللہ نے انہیں سکھایا تھا (12:68)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:68"
+              ]
+            },
+            {
+              "text": {
+                "en": "Counted among those with strength and vision, chosen for remembrance of the Home (38:45-47).",
+                "ur": "قوت اور بصیرت والوں میں شمار، آخرت کی یاد کے لیے چنے گئے (38:45-47)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:45-47"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Raised his sons in the faith of Ibrahim and Ishaq and charged them to submit to Allah (2:132-133).",
+                "ur": "اپنے بیٹوں کو ابراہیمؑ اور اسحاقؑ کے دین پر پروان چڑھایا اور اللہ کی فرماں برداری کی وصیت کی (2:132-133)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:132-133"
+              ]
+            },
+            {
+              "text": {
+                "en": "Stayed patient through the loss of Yusuf until the family was reunited (12:18, 12:83, 12:99-100).",
+                "ur": "یوسفؑ کی جدائی میں صبر کیا یہاں تک کہ خاندان دوبارہ مل گیا (12:18، 12:83، 12:99-100)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:18",
+                "12:83",
+                "12:99-100"
+              ]
+            },
+            {
+              "text": {
+                "en": "He is held to be the father of the twelve tribes of Israel.",
+                "ur": "انہیں بنی اسرائیل کے بارہ قبیلوں کا باپ مانا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: Yaqub",
+                "url": "https://www.wikiwand.com/en/articles/Yaqub"
+              }
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "He was given knowledge by Allah (12:68), and could tell what his sons did not know (12:86, 12:96).",
+                "ur": "اللہ نے انہیں علم دیا (12:68)، اور وہ وہ جانتے تھے جو ان کے بیٹے نہیں جانتے تھے (12:86، 12:96)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:68",
+                "12:86",
+                "12:96"
+              ]
+            },
+            {
+              "text": {
+                "en": "His sight returned when Yusuf's shirt was laid on his face (12:96).",
+                "ur": "یوسفؑ کی قمیص ان کے چہرے پر ڈالنے سے ان کی بینائی لوٹ آئی (12:96)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:96"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "In grief: I complain of my suffering and sorrow only to Allah, and I know from Allah what you do not know (12:86).",
+                "ur": "غم میں: میں اپنی پریشانی اور رنج کی فریاد صرف اللہ سے کرتا ہوں اور اللہ کی طرف سے وہ جانتا ہوں جو تم نہیں جانتے (12:86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:86"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "Beautiful patience, and Allah is the one whose help is sought against what you describe (12:18, 12:83).",
+                "ur": "خوبصورت صبر؛ اور جو تم بیان کرتے ہو اس پر اللہ ہی سے مدد مانگی جاتی ہے (12:18، 12:83)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:18",
+                "12:83"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "Perhaps Allah will bring them all to me (12:83).",
+                "ur": "شاید اللہ ان سب کو میرے پاس لے آئے (12:83)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:83"
+              ],
+              "kind": "guidance"
+            },
+            {
+              "text": {
+                "en": "For his sons: I will ask my Lord to forgive you; He is the Forgiving, the Merciful (12:98).",
+                "ur": "اپنے بیٹوں کے لیے: میں اپنے رب سے تمہارے لیے بخشش مانگوں گا، وہی بخشنے والا مہربان ہے (12:98)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:98"
+              ],
+              "kind": "forgiveness"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Beautiful patience (12:18, 12:83).",
+                "ur": "خوبصورت صبر (12:18، 12:83)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:18",
+                "12:83"
+              ]
+            },
+            {
+              "text": {
+                "en": "Do not despair of Allah's relief (12:87).",
+                "ur": "اللہ کی رحمت سے ناامید نہ ہو (12:87)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:87"
+              ]
+            },
+            {
+              "text": {
+                "en": "Take precautions, but judgement belongs to Allah alone, and in Him we trust (12:67).",
+                "ur": "احتیاط کرو، مگر حکم اللہ کا ہی ہے اور اسی پر بھروسا ہے (12:67)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:67"
+              ]
+            },
+            {
+              "text": {
+                "en": "Die only in submission to Allah, and worship Him alone as Ibrahim, Ismail and Ishaq did (2:132-133).",
+                "ur": "فرماں برداری کی حالت میں ہی مرنا، اور صرف اللہ کی عبادت کرنا جیسے ابراہیمؑ، اسماعیلؑ اور اسحاقؑ نے کی (2:132-133)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:132-133"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. His trial was within his family: the brothers' envy and the loss of Yusuf and then Binyamin (12:8-18, 12:80-84).",
+                "ur": "کوئی جنگ نہیں۔ ان کی آزمائش گھر کے اندر تھی: بھائیوں کا حسد اور یوسفؑ اور پھر بنیامین کی جدائی (12:8-18، 12:80-84)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:8-18",
+                "12:80-84"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His twelve sons (12:4-18), and his wife and household who came with him to Egypt (12:99-100).",
+                "ur": "ان کے بارہ بیٹے (12:4-18)، اور بیوی اور گھر والے جو مصر میں ان کے ساتھ آئے (12:99-100)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:4-18",
+                "12:99-100"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition names his wives as Leah and Rachel.",
+                "ur": "روایت میں ان کی بیویوں کے نام لیاہ اور راحیل بتائے جاتے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Jacob in Islam",
+                "url": "https://en.wikipedia.org/wiki/Jacob_in_Islam"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Son of Ishaq, grandson of Ibrahim (12:6, 2:132-133).",
+                "ur": "اسحاقؑ کے بیٹے، ابراہیمؑ کے پوتے (12:6، 2:132-133)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:6",
+                "2:132-133"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis tells of the twin Esau, Jacob's flight, his twenty years with Laban and his return, and of his renaming as Israel.",
+                "ur": "پیدائش (Genesis) میں جڑواں عیسو، یعقوب کا فرار، لابن کے پاس بیس برس اور واپسی، اور اسرائیل نام ملنے کا ذکر ہے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Jacob in Islam",
+                "url": "https://en.wikipedia.org/wiki/Jacob_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "Much of what is known of his early life is adapted by commentators from earlier scriptures.",
+                "ur": "ان کی ابتدائی زندگی کی بہت سی باتیں مفسرین نے پچھلی کتابوں سے لی ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Prophet Yaqub, MyIslam",
+                "url": "https://myislam.org/?p=273844"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death; the last scene it gives is his counsel to his sons (2:132-133).",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا؛ آخری منظر بیٹوں کو وصیت کا ہے (2:132-133)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:132-133"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition says he died in Egypt at 147 and was buried in Hebron.",
+                "ur": "روایت کے مطابق وہ مصر میں 147 سال کی عمر میں فوت ہوئے اور ہیبرون میں دفن ہوئے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Jacob",
+                "url": "https://en.wikishia.net/view/Jacob_in_Islam"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "His grief and trust in Allah is the model of beautiful patience in Surah Yusuf (12:83-87).",
+                "ur": "سورہ یوسف میں ان کا غم اور اللہ پر بھروسا خوبصورت صبر کی مثال ہے (12:83-87)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "12:83-87"
+              ]
+            },
+            {
+              "text": {
+                "en": "His deathbed question is used in the Quran to show that all the prophets' families held to submission to Allah (2:132-133).",
+                "ur": "ان کا آخری سوال قرآن میں اس بات کے ثبوت کے طور پر ہے کہ انبیاء کے گھرانے اللہ کی فرماں برداری پر تھے (2:132-133)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "2:132-133"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "yusuf",
@@ -4469,7 +5644,431 @@
         "en": "Delivered from his affliction after he called upon his Lord (21:83-84). Named among those Allah guided (6:84).",
         "ur": "اپنے رب کو پکارنے پر انہیں تکلیف سے نجات ملی (21:83-84)۔ ان کا نام ان میں ہے جنہیں اللہ نے ہدایت دی (6:84)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Job in Islam",
+            "url": "https://en.wikipedia.org/wiki/Job_in_Islam"
+          },
+          {
+            "title": "The Story of Prophet Job, IslamReligion.com",
+            "url": "https://www.islamreligion.com/en/articles/2721"
+          },
+          {
+            "title": "The story of Prophet Ayyoob II, IslamWeb",
+            "url": "https://islamweb.net/en/print.php?id=108635"
+          }
+        ],
+        "surahs": [
+          4,
+          6,
+          21,
+          38
+        ],
+        "place": {
+          "text": {
+            "en": "The Quran gives no place for Ayyub.",
+            "ur": "قرآن ایوبؑ کے لیے کوئی جگہ نہیں بتاتا۔"
+          },
+          "refs": [
+            "38:41"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "A servant of Allah",
+              "ur": "اللہ کا بندہ"
+            },
+            "text": {
+              "en": "Allah revealed to Ayyub as to the prophets before (4:163). He is among those Allah guided (6:84).",
+              "ur": "اللہ نے ایوبؑ کی طرف وحی کی جیسے پہلے انبیاء کی طرف (4:163)۔ وہ ان میں سے ہیں جنہیں اللہ نے ہدایت دی (6:84)۔"
+            },
+            "refs": [
+              "4:163",
+              "6:84"
+            ]
+          },
+          {
+            "title": {
+              "en": "The affliction",
+              "ur": "آزمائش"
+            },
+            "text": {
+              "en": "Ayyub called to his Lord: the devil has touched me with hardship and torment (38:41); adversity has touched me, and You are the most merciful of the merciful (21:83).",
+              "ur": "ایوبؑ نے اپنے رب کو پکارا: شیطان نے مجھے تکلیف اور عذاب پہنچایا (38:41)؛ مجھے تکلیف پہنچی ہے اور تو سب مہربانوں سے بڑھ کر مہربان ہے (21:83)۔"
+            },
+            "refs": [
+              "38:41",
+              "21:83"
+            ]
+          },
+          {
+            "title": {
+              "en": "The spring",
+              "ur": "چشمہ"
+            },
+            "text": {
+              "en": "Allah answered him and removed the harm (21:84). He was told: strike the ground with your foot; here is cool water to wash with and drink (38:42).",
+              "ur": "اللہ نے ان کی دعا قبول کی اور تکلیف دور کر دی (21:84)۔ حکم ہوا: اپنا پاؤں زمین پر مارو، یہ ٹھنڈا نہانے اور پینے کا پانی ہے (38:42)۔"
+            },
+            "refs": [
+              "21:84",
+              "38:42"
+            ]
+          },
+          {
+            "title": {
+              "en": "Family restored",
+              "ur": "گھر والے لوٹے"
+            },
+            "text": {
+              "en": "Allah gave him back his family and the like of them with them, as mercy from Him and a reminder for those who worship and for people of understanding (21:84, 38:43).",
+              "ur": "اللہ نے انہیں ان کے گھر والے اور ان کے برابر اور بھی دیے، اپنی رحمت سے اور عبادت کرنے والوں اور عقل والوں کی نصیحت کے لیے (21:84، 38:43)۔"
+            },
+            "refs": [
+              "21:84",
+              "38:43"
+            ]
+          },
+          {
+            "title": {
+              "en": "The oath and the bundle",
+              "ur": "قسم اور گھاس کا مٹھا"
+            },
+            "text": {
+              "en": "He was told to take a bundle of grass in his hand and strike with it so as not to break his oath (38:44). Allah called him patient, an excellent servant who often turned back to Him (38:44).",
+              "ur": "انہیں حکم ہوا کہ ہاتھ میں گھاس کا مٹھا لو اور اس سے مارو اور قسم نہ توڑو (38:44)۔ اللہ نے انہیں صابر، بہترین بندہ اور بہت رجوع کرنے والا کہا (38:44)۔"
+            },
+            "refs": [
+              "38:44"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "The Quran does not say why Ayyub swore the oath of 38:44; the sources we used report the oath as being about his wife.",
+              "ur": "قرآن نہیں بتاتا کہ ایوبؑ نے 38:44 کی قسم کیوں کھائی؛ ہمارے استعمال کردہ ماخذ اسے ان کی بیوی کے بارے میں بتاتے ہیں۔"
+            },
+            "source": {
+              "title": "Wikipedia: Job in Islam",
+              "url": "https://en.wikipedia.org/wiki/Job_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "Lineage: Ibn Ishaq, as quoted by Ibn Kathir, says he was a man of Rum, Job son of Mose, son of Razeh, son of Esau, son of Isaac, son of Abraham; The Quran gives no lineage.",
+              "ur": "نسب: ابن اسحاق، بحوالہ ابن کثیر، کہتے ہیں کہ وہ روم کے آدمی ایوب بن موص بن رازح بن عیسو بن اسحاق بن ابراہیم تھے۔ قرآن نسب نہیں بتاتا۔"
+            },
+            "source": {
+              "title": "Wikipedia: Job in Islam",
+              "url": "https://en.wikipedia.org/wiki/Job_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "Another popular article derives his descent from Noah, citing 6:84.",
+              "ur": "ایک اور مقبول مضمون 6:84 کے حوالے سے انہیں نوحؑ کی نسل سے بتاتا ہے۔"
+            },
+            "source": {
+              "title": "The Story of Prophet Job, About Islam",
+              "url": "https://aboutislam.net/reading-islam/understanding-islam/story-prophet-job/"
+            }
+          },
+          {
+            "text": {
+              "en": "Burial: one Shia source places his burial in the city of Hooran; the sources we used give no age at death.",
+              "ur": "مدفن: ایک شیعہ ماخذ ان کا مدفن حوران شہر بتاتا ہے؛ ہمارے ماخذ وفات کی عمر نہیں بتاتے۔"
+            },
+            "source": {
+              "title": "Prophet Ayyub, al-islam.org",
+              "url": "https://al-islam.org/node/38952"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Counted among the prophets to whom Allah revealed (4:163).",
+                "ur": "ان انبیاء میں شمار جن کی طرف اللہ نے وحی کی (4:163)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "4:163"
+              ]
+            },
+            {
+              "text": {
+                "en": "Among those Allah guided (6:84).",
+                "ur": "ان میں جنہیں اللہ نے ہدایت دی (6:84)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:84"
+              ]
+            },
+            {
+              "text": {
+                "en": "Who he was sent to is not stated in the Quran; his story is told as a reminder for worshippers (21:84, 38:43).",
+                "ur": "وہ کس کی طرف بھیجے گئے، قرآن نہیں بتاتا؛ ان کا قصہ عبادت گزاروں کی نصیحت کے طور پر ہے (21:84، 38:43)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:84",
+                "38:43"
+              ]
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Endured a long affliction with patience and turned back to Allah (38:41-44).",
+                "ur": "طویل آزمائش صبر سے برداشت کی اور اللہ کی طرف رجوع کیا (38:41-44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:41-44"
+              ]
+            },
+            {
+              "text": {
+                "en": "Was restored in health and family (21:84, 38:42-43).",
+                "ur": "صحت اور گھر والے لوٹا دیے گئے (21:84، 38:42-43)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:84",
+                "38:42-43"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "A spring appeared at the stamp of his foot, with cool water to wash and drink (38:42).",
+                "ur": "پاؤں مارنے پر چشمہ نکلا، ٹھنڈا پانی نہانے اور پینے کو (38:42)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:42"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Prophet ﷺ said that Ayyub was washing, naked, when a swarm of gold locusts fell upon him and he gathered them in his garment.",
+                "ur": "نبی ﷺ نے فرمایا کہ ایوبؑ برہنہ نہا رہے تھے کہ ان پر سونے کی ٹڈیاں گر پڑیں اور وہ انہیں اپنے کپڑے میں سمیٹنے لگے۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3391 (islamicfinder.org)",
+                "url": "https://www.islamicfinder.org/hadith/bukhari/stories-of-the-prophets/3391/"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              }
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "My Lord, adversity has touched me, and You are the most merciful of the merciful (21:83).",
+                "ur": "اے میرے رب، مجھے تکلیف پہنچی ہے اور تو سب مہربانوں سے بڑھ کر مہربان ہے (21:83)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:83"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "The devil has touched me with hardship and torment (38:41).",
+                "ur": "شیطان نے مجھے تکلیف اور عذاب پہنچایا ہے (38:41)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:41"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "When the Lord asked whether He had not made him rich enough, Ayyub said: yes, my Lord, but I cannot do without Your blessing.",
+                "ur": "جب رب نے فرمایا کہ کیا میں نے تجھے غنی نہیں کر دیا تو ایوبؑ نے کہا: ہاں اے میرے رب، مگر میں تیری برکت سے بے نیاز نہیں ہو سکتا۔"
+              },
+              "basis": "hadith",
+              "source": {
+                "title": "Sahih al-Bukhari 3391 (islamicfinder.org)",
+                "url": "https://www.islamicfinder.org/hadith/bukhari/stories-of-the-prophets/3391/"
+              },
+              "grade": {
+                "en": "Sahih",
+                "ur": "صحیح"
+              },
+              "kind": "gratitude"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Patience: Allah found him patient and an excellent servant (38:44).",
+                "ur": "صبر: اللہ نے انہیں صابر اور بہترین بندہ پایا (38:44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:44"
+              ]
+            },
+            {
+              "text": {
+                "en": "Turn back to Allah often (38:44).",
+                "ur": "بار بار اللہ کی طرف رجوع کرو (38:44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:44"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep your word: he was told how not to break his oath (38:44).",
+                "ur": "وعدے اور قسم کی پاسداری: انہیں بتایا گیا کہ قسم کیسے نہ ٹوٹے (38:44)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:44"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslims point to his patience as a model for facing hardship.",
+                "ur": "مسلمان مشکل میں ان کے صبر کو نمونہ مانتے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Prophet Job, IslamReligion.com",
+                "url": "https://www.islamreligion.com/en/articles/2721"
+              }
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. His trial was illness and loss, which he attributed to the devil's touch (38:41).",
+                "ur": "کوئی جنگ نہیں۔ ان کی آزمائش بیماری اور نقصان تھا جسے انہوں نے شیطان کے چھونے سے منسوب کیا (38:41)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:41"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His family, restored to him with the like of them (21:84, 38:43).",
+                "ur": "ان کے گھر والے، جو ان کے برابر اور بھی کے ساتھ لوٹائے گئے (21:84، 38:43)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:84",
+                "38:43"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition describes a loyal wife who stayed with him.",
+                "ur": "روایت میں ایک وفادار بیوی کا ذکر ہے جو ان کے ساتھ رہی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Prophet Job, IslamReligion.com",
+                "url": "https://www.islamreligion.com/en/articles/2721"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Tradition says he had wealth, children and good health before the trial, and that these were returned.",
+                "ur": "روایت کے مطابق آزمائش سے پہلے انہیں مال، اولاد اور صحت حاصل تھی اور یہ سب لوٹا دیے گئے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Prophet Job, About Islam",
+                "url": "https://aboutislam.net/reading-islam/understanding-islam/story-prophet-job/"
+              }
+            },
+            {
+              "text": {
+                "en": "The Quran says he was afflicted for a long time without giving a duration.",
+                "ur": "قرآن بتاتا ہے کہ وہ طویل مدت آزمائش میں رہے مگر مدت نہیں بتاتا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Job in Islam",
+                "url": "https://en.wikipedia.org/wiki/Job_in_Islam"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:44"
+              ]
+            },
+            {
+              "text": {
+                "en": "One Shia source places his burial in Hooran; the sources we used give no age.",
+                "ur": "ایک شیعہ ماخذ ان کا مدفن حوران بتاتا ہے؛ ہمارے ماخذ عمر نہیں بتاتے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Prophet Ayyub, al-islam.org",
+                "url": "https://al-islam.org/node/38952"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "His story is told as a reminder for those who worship Allah and for those of understanding (21:84, 38:43).",
+                "ur": "ان کا قصہ عبادت کرنے والوں اور عقل والوں کے لیے نصیحت کے طور پر ہے (21:84، 38:43)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:84",
+                "38:43"
+              ]
+            },
+            {
+              "text": {
+                "en": "In Islam his story centres on steadfastness to Allah; 'the patience of Job' is also a common phrase among Christians.",
+                "ur": "اسلام میں ان کے قصے کا مرکز اللہ پر ثابت قدمی ہے؛ 'ایوب کا صبر' عیسائیوں میں بھی مشہور محاورہ ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Job in Islam",
+                "url": "https://en.wikipedia.org/wiki/Job_in_Islam"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "shuayb",
