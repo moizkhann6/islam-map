@@ -26,7 +26,6 @@ async function getToken(): Promise<string | null> {
         "Content-Type": "application/x-www-form-urlencoded",
       },
       body: new URLSearchParams({ grant_type: "client_credentials", scope: "content.quran.read" }),
-      cache: "no-store",
     });
     if (!res.ok) {
       console.warn(`[quran] token request failed: ${res.status}`);

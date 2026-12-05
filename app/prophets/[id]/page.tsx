@@ -4,6 +4,8 @@ import ProphetDetail from "@/components/ProphetDetail";
 import { prophetData, prophetById } from "@/lib/prophets";
 import { getVerses } from "@/lib/quran";
 
+export const revalidate = 3600;
+
 export function generateStaticParams() {
   return prophetData.prophets.map((p) => ({ id: p.id }));
 }
