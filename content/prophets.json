@@ -6543,7 +6543,282 @@
             "url": "https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam"
           }
         }
-      ]
+      ],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Dhu al-Kifl",
+            "url": "https://wikipedia.com/wiki/Zulkifli"
+          },
+          {
+            "title": "Dhu l-Kifl, Encyclopedia of the Quran (hurqalya.ucmerced.edu)",
+            "url": "https://hurqalya.ucmerced.edu/node/4881"
+          },
+          {
+            "title": "The Story of Prophet Dhul-Kifl, MyIslam",
+            "url": "https://myislam.org/?p=9688"
+          }
+        ],
+        "surahs": [
+          21,
+          38
+        ],
+        "place": {
+          "text": {
+            "en": "The Quran gives no place for Dhul-Kifl.",
+            "ur": "قرآن ذوالکفل کے لیے کوئی جگہ نہیں بتاتا۔"
+          },
+          "refs": [
+            "21:85-86"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Among the patient",
+              "ur": "صبر کرنے والوں میں"
+            },
+            "text": {
+              "en": "Ismail, Idris and Dhul-Kifl are each among the patient (21:85).",
+              "ur": "اسماعیل، ادریس اور ذوالکفل ہر ایک صبر کرنے والوں میں سے تھے (21:85)۔"
+            },
+            "refs": [
+              "21:85"
+            ]
+          },
+          {
+            "title": {
+              "en": "Admitted into mercy",
+              "ur": "رحمت میں داخل"
+            },
+            "text": {
+              "en": "Allah admitted them into His mercy; they were among the righteous (21:86).",
+              "ur": "اللہ نے انہیں اپنی رحمت میں داخل کیا؛ بے شک وہ نیکوں میں سے تھے (21:86)۔"
+            },
+            "refs": [
+              "21:86"
+            ]
+          },
+          {
+            "title": {
+              "en": "Among the best",
+              "ur": "بہترین میں"
+            },
+            "text": {
+              "en": "Remember Ismail, Al-Yasa and Dhul-Kifl, each among the best (38:48).",
+              "ur": "اسماعیل، الیسع اور ذوالکفل کو یاد کرو، ہر ایک بہترین لوگوں میں سے ہے (38:48)۔"
+            },
+            "refs": [
+              "38:48"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "Who is Dhul-Kifl? The Quran gives no story or lineage. Traditional Islam most commonly says Ezekiel; others say Bishr, a son of Ayyub (Tabari), Joshua, Elijah, Elisha, Zacharias, Obadiah or Isaiah.",
+              "ur": "ذوالکفل کون ہیں؟ قرآن کوئی قصہ یا نسب نہیں بتاتا۔ روایتی اسلام میں سب سے زیادہ حزقی ایل کہا جاتا ہے؛ دوسرے بشر بن ایوب (طبری)، یوشع، الیاس، الیسع، زکریا، عوبدیاہ یا یسعیاہ کہتے ہیں۔"
+            },
+            "source": {
+              "title": "Dhu l-Kifl, Encyclopedia of the Quran (hurqalya.ucmerced.edu)",
+              "url": "https://hurqalya.ucmerced.edu/node/4881"
+            }
+          },
+          {
+            "text": {
+              "en": "Prophet or righteous man? Scholars disagree whether he was a prophet or just a righteous man.",
+              "ur": "نبی یا نیک آدمی؟ علماء میں اختلاف ہے کہ وہ نبی تھے یا صرف نیک آدمی۔"
+            },
+            "source": {
+              "title": "Wikipedia: Dhu al-Kifl",
+              "url": "https://wikipedia.com/wiki/Zulkifli"
+            }
+          },
+          {
+            "text": {
+              "en": "Some modern writers suggest the Buddha, reading Kifl as Kapilavastu.",
+              "ur": "بعض جدید مصنفین بدھ تجویز کرتے ہیں اور کفل کو کپل وستو سے جوڑتے ہیں۔"
+            },
+            "source": {
+              "title": "Dhu al-Kifl (Wikipedia mirror)",
+              "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Dhu_al-Kifl"
+            }
+          },
+          {
+            "text": {
+              "en": "The Turkish Islamic encyclopedia (TDV) finds no sign linking him with Ilyas or Joshua.",
+              "ur": "ترکی کا اسلامی انسائیکلوپیڈیا (TDV) انہیں الیاس یا یوشع سے جوڑنے کی کوئی علامت نہیں پاتا۔"
+            },
+            "source": {
+              "title": "Zülkifl, TDV Islam Ansiklopedisi",
+              "url": "https://islamansiklopedisi.org.tr/zulkifl"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Named among the patient and the righteous (21:85-86).",
+                "ur": "صبر کرنے والوں اور نیکوں میں مذکور (21:85-86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85-86"
+              ]
+            },
+            {
+              "text": {
+                "en": "Many Muslims count him as a prophet; some count him a righteous man.",
+                "ur": "بہت سے مسلمان انہیں نبی مانتے ہیں؛ بعض صرف نیک آدمی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Dhu al-Kifl",
+                "url": "https://wikipedia.com/wiki/Zulkifli"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Allah admitted him into His mercy (21:86).",
+                "ur": "اللہ نے انہیں اپنی رحمت میں داخل کیا (21:86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:86"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "None is recorded in the Quran.",
+                "ur": "قرآن میں کوئی مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85-86",
+                "38:48"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "No dua of Dhul-Kifl is recorded.",
+                "ur": "ذوالکفل کی کوئی دعا مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85-86",
+                "38:48"
+              ],
+              "kind": "guidance"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "His quality is patience (21:85).",
+                "ur": "ان کی صفت صبر ہے (21:85)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "None is recorded in the Quran.",
+                "ur": "قرآن میں کوئی کشمکش مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85-86",
+                "38:48"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "Named beside Ismail, Idris and Al-Yasa (21:85, 38:48).",
+                "ur": "اسماعیلؑ، ادریسؑ اور الیسعؑ کے ساتھ مذکور (21:85، 38:48)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85",
+                "38:48"
+              ]
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "His name means 'the possessor of the portion' (or 'double requital') and is not a personal name in the Quran.",
+                "ur": "ان کے نام کا مطلب 'حصے والا' (یا 'دوہرا بدلہ') ہے؛ یہ قرآن میں ذاتی نام کے طور پر واضح نہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Dhu al-Kifl",
+                "url": "https://wikipedia.com/wiki/Zulkifli"
+              }
+            },
+            {
+              "text": {
+                "en": "The sources we used say his identity is unknown.",
+                "ur": "ہمارے ماخذ کہتے ہیں کہ ان کی شناخت معلوم نہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Prophet Dhul-Kifl, MyIslam",
+                "url": "https://myislam.org/?p=9688"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85-86"
+              ]
+            },
+            {
+              "text": {
+                "en": "Graves are attributed to him in Dezful, Iran and in southern Iraq; the sources we used give no age.",
+                "ur": "ان سے منسوب قبریں ایران کے دزفول اور جنوبی عراق میں بتائی جاتی ہیں؛ ہمارے ماخذ عمر نہیں بتاتے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "WikiShia: Dhu l-Kifl",
+                "url": "https://en.wikishia.net/view/Dhu_l-Kifl"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "He is one of the Quran's twenty-five named figures, named only in 21:85 and 38:48, remembered for patience.",
+                "ur": "وہ قرآن کے پچیس نامزد افراد میں سے ہیں، صرف 21:85 اور 38:48 میں مذکور، صبر کے لیے یاد کیے گئے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:85",
+                "38:48"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "musa",
@@ -9002,7 +9277,346 @@
         "en": "Described as one of the messengers (37:123). He asked his people whether they would not fear Allah, and why they called on Baal and left the best of creators (37:124-125).",
         "ur": "قرآن انہیں رسولوں میں سے بتاتا ہے (37:123)۔ انہوں نے اپنی قوم سے پوچھا کہ کیا تم اللہ سے نہیں ڈرتے، اور بعل کو پکارتے ہو اور بہترین پیدا کرنے والے کو چھوڑ دیتے ہو (37:124-125)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Elijah in Islam",
+            "url": "https://en.wikipedia.org/wiki/Elijah_in_Islam"
+          },
+          {
+            "title": "Elijah, Encyclopedia of the Quran (hurqalya.ucmerced.edu)",
+            "url": "https://hurqalya.ucmerced.edu/node/4871/"
+          },
+          {
+            "title": "Maarif al-Quran on 37:123-124, Quran.com",
+            "url": "https://quran.com/zh/37:123/tafsirs/en-tafsir-maarif-ul-quran"
+          }
+        ],
+        "surahs": [
+          6,
+          37
+        ],
+        "place": {
+          "text": {
+            "en": "The Quran names Ba'l, the idol of his people; tradition places him in the northern kingdom of Israel and nearby Lebanon.",
+            "ur": "قرآن ان کی قوم کے بت بعل کا نام لیتا ہے؛ روایت انہیں شمالی اسرائیلی سلطنت اور قریبی لبنان میں بتاتی ہے۔"
+          },
+          "refs": [
+            "37:125"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Sent to his people",
+              "ur": "اپنی قوم کی طرف رسالت"
+            },
+            "text": {
+              "en": "Ilyas was among the messengers (37:123). He said to his people: will you not fear Allah (37:124)?",
+              "ur": "الیاسؑ رسولوں میں سے تھے (37:123)۔ انہوں نے اپنی قوم سے کہا: کیا تم ڈرتے نہیں (37:124)؟"
+            },
+            "refs": [
+              "37:123-124"
+            ]
+          },
+          {
+            "title": {
+              "en": "Ba'l",
+              "ur": "بعل"
+            },
+            "text": {
+              "en": "Do you call upon Ba'l and abandon the best of creators, Allah, your Lord and the Lord of your forefathers (37:125-126)?",
+              "ur": "کیا تم بعل کو پکارتے ہو اور سب سے بہتر خالق اللہ کو چھوڑتے ہو، جو تمہارا رب اور تمہارے پہلے آباء کا رب ہے (37:125-126)؟"
+            },
+            "refs": [
+              "37:125-126"
+            ]
+          },
+          {
+            "title": {
+              "en": "Denial and the chosen servants",
+              "ur": "انکار اور برگزیدہ بندے"
+            },
+            "text": {
+              "en": "They denied him and will be brought forth, except Allah's chosen servants (37:127-128).",
+              "ur": "انہوں نے انہیں جھٹلایا اور وہ حاضر کیے جائیں گے، سوائے اللہ کے برگزیدہ بندوں کے (37:127-128)۔"
+            },
+            "refs": [
+              "37:127-128"
+            ]
+          },
+          {
+            "title": {
+              "en": "Remembered for good",
+              "ur": "اچھی یاد"
+            },
+            "text": {
+              "en": "Allah left a good mention of him among later generations: peace upon Ilyasin. Thus He rewards the doers of good; he was among His believing servants (37:129-132).",
+              "ur": "اللہ نے بعد والوں میں ان کا اچھا ذکر باقی رکھا: سلام ہو الیاسین پر۔ ہم نیکوکاروں کو ایسے ہی بدلہ دیتے ہیں؛ وہ ہمارے مومن بندوں میں سے تھے (37:129-132)۔"
+            },
+            "refs": [
+              "37:129-132"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "The Quran's account is short. The Bible tells much more: Elijah in the reign of Ahab, the drought, the contest with the prophets of Baal on Mount Carmel, and being taken up in a whirlwind (1 Kings 17-19, 2 Kings 1-2). Muslim traditions outside the Quran follow this account.",
+              "ur": "قرآن کا بیان مختصر ہے۔ بائبل بہت کچھ بتاتی ہے: اخیاب کے دور میں الیاس، قحط، کوہِ کرمل پر بعل کے نبیوں سے مقابلہ، اور آندھی میں اٹھا لیا جانا (1 سلاطین 17-19، 2 سلاطین 1-2)۔ قرآن سے باہر مسلم روایات اسی بیان کی پیروی کرتی ہیں۔"
+            },
+            "source": {
+              "title": "Elijah, Encyclopaedia of the Quran (ensani.ir)",
+              "url": "https://ensani.ir/fa/article/download/224820"
+            }
+          },
+          {
+            "text": {
+              "en": "Mount Carmel and the contest are not in the Quran; some commentaries, such as Maarif al-Quran, retell them from earlier accounts.",
+              "ur": "کوہِ کرمل اور مقابلہ قرآن میں نہیں؛ بعض تفاسیر، جیسے معارف القرآن، انہیں پچھلے بیانات سے دہراتی ہیں۔"
+            },
+            "source": {
+              "title": "Maarif al-Quran on 37:123-124, Quran.com",
+              "url": "https://quran.com/zh/37:123/tafsirs/en-tafsir-maarif-ul-quran"
+            }
+          },
+          {
+            "text": {
+              "en": "Where was his town? Some identify it with Baalbek; other scholars reject this, noting that Baalbek is not named in the Quran or the Hebrew Bible.",
+              "ur": "ان کی بستی کہاں تھی؟ بعض اسے بعلبک بتاتے ہیں؛ دوسرے علماء اسے رد کرتے ہیں کہ بعلبک کا نام نہ قرآن میں ہے نہ عبرانی بائبل میں۔"
+            },
+            "source": {
+              "title": "Wikiwand: Elijah in Islam",
+              "url": "https://www.wikiwand.com/en/articles/Elijah_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "Ascension: many Islamic sources and the Bible say he ascended to heaven; the Quran does not say so.",
+              "ur": "آسمان پر اٹھایا جانا: بہت سے اسلامی ماخذ اور بائبل کہتے ہیں کہ وہ آسمان پر اٹھائے گئے؛ قرآن ایسا نہیں کہتا۔"
+            },
+            "source": {
+              "title": "Wikipedia: Elijah in Islam",
+              "url": "https://en.wikipedia.org/wiki/Elijah_in_Islam"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "A messenger sent to a people who worshipped Ba'l (37:123-126).",
+                "ur": "ایک رسول جو بعل کو پوجنے والی قوم کی طرف بھیجے گئے (37:123-126)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:123-126"
+              ]
+            },
+            {
+              "text": {
+                "en": "His mission was to stop people worshipping idols.",
+                "ur": "ان کا مشن لوگوں کو بت پرستی سے روکنا تھا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Elijah in Islam",
+                "url": "https://en.wikipedia.org/wiki/Elijah_in_Islam"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "He conveyed the call to fear Allah and leave Ba'l, and was remembered for good (37:124-129).",
+                "ur": "انہوں نے اللہ سے ڈرنے اور بعل کو چھوڑنے کی دعوت پہنچائی اور اچھی یاد کے ساتھ باقی رہے (37:124-129)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:124-129"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The Quran records no sign for him.",
+                "ur": "قرآن میں ان کی کوئی نشانی مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:123-132"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Bible gives him miracles, including calling down fire on Mount Carmel and a drought proclaimed by his word.",
+                "ur": "بائبل میں ان کے معجزات ہیں، بشمول کوہِ کرمل پر آگ برسانا اور ان کے کلام سے قحط کا اعلان۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Britannica: Elijah",
+                "url": "https://britannica.com/EBchecked/topic/184625/Elijah"
+              }
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "No dua of Ilyas is recorded in the Quran.",
+                "ur": "قرآن میں الیاسؑ کی کوئی دعا مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:123-132"
+              ],
+              "kind": "guidance"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Fear Allah (37:124).",
+                "ur": "اللہ سے ڈرو (37:124)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:124"
+              ]
+            },
+            {
+              "text": {
+                "en": "Do not call on Ba'l and abandon the best of creators; Allah is your Lord and the Lord of your forefathers (37:125-126).",
+                "ur": "بعل کو نہ پکارو اور بہترین خالق کو نہ چھوڑو؛ اللہ تمہارا رب اور تمہارے پہلے آباء کا رب ہے (37:125-126)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:125-126"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles. His people denied him (37:127).",
+                "ur": "کوئی جنگ نہیں۔ قوم نے انہیں جھٹلایا (37:127)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:127"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition says he warned Ahab and his wife, and cursed the people with drought.",
+                "ur": "روایت کے مطابق انہوں نے اخیاب اور اس کی بیوی کو خبردار کیا اور قوم پر قحط کی بددعا کی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Elijah in Islam",
+                "url": "https://en.wikipedia.org/wiki/Elijah_in_Islam"
+              }
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His believing servants, whom Allah chose (37:128, 37:132).",
+                "ur": "ان کے مومن بندے، جنہیں اللہ نے چنا (37:128، 37:132)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:128",
+                "37:132"
+              ]
+            },
+            {
+              "text": {
+                "en": "Al-Yasa is honoured as his successor.",
+                "ur": "الیسعؑ کو ان کا جانشین مانا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Elijah in Islam",
+                "url": "https://en.wikipedia.org/wiki/Elijah_in_Islam"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Muslim sources give his full name as Ilyas ibn Yasin; one source adds Fanhas, al-Izar, Harun.",
+                "ur": "مسلم ماخذ میں ان کا پورا نام الیاس بن یاسین ہے؛ ایک ماخذ فنحاس، العیزار، ہارون بھی ذکر کرتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "The Story of Ilyas, Sunnah Online",
+                "url": "https://sunnahonline.com/library/stories-of-the-prophets/773-the-story-of-ilyas-elias-elijah"
+              }
+            },
+            {
+              "text": {
+                "en": "The Bible places Elijah in the reigns of Ahab and Ahaziah, kings of the northern kingdom of Israel.",
+                "ur": "بائبل الیاس کو شمالی اسرائیلی سلطنت کے بادشاہوں اخیاب اور اخزیاہ کے دور میں بتاتی ہے۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Britannica: Elijah",
+                "url": "https://britannica.com/EBchecked/topic/184625/Elijah"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "37:129-132"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Bible says he was taken up in a whirlwind in a chariot of fire after leaving his mantle with Elisha (2 Kings 2:11).",
+                "ur": "بائبل کے مطابق وہ اپنی چادر الیشع کو دے کر آگ کے رتھ میں آندھی کے ذریعے اٹھا لیے گئے (2 سلاطین 2:11)۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Wikipedia: Elijah in Islam",
+                "url": "https://en.wikipedia.org/wiki/Elijah_in_Islam"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "He is named in the Quran only in 6:85 and 37:123-132, among the righteous.",
+                "ur": "قرآن میں ان کا نام صرف 6:85 اور 37:123-132 میں آیا ہے، نیکوں میں سے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:85",
+                "37:123-132"
+              ]
+            },
+            {
+              "text": {
+                "en": "He is called a 'prophet of the desert, like Yahya'.",
+                "ur": "انہیں 'صحرا کا نبی، یحییٰؑ کی طرح' کہا جاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Elijah in Islam",
+                "url": "https://en.wikipedia.org/wiki/Elijah_in_Islam"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "alyasa",
@@ -9030,7 +9644,271 @@
             "url": "https://islamtics.com/prophet-stories/"
           }
         }
-      ]
+      ],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Elisha in Islam",
+            "url": "https://en.wikipedia.org/wiki/Elisha_in_Islam"
+          },
+          {
+            "title": "Elisha, Encyclopedia.com",
+            "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elisha"
+          },
+          {
+            "title": "Elijah, Encyclopedia of the Quran (hurqalya.ucmerced.edu)",
+            "url": "https://hurqalya.ucmerced.edu/node/4871/"
+          }
+        ],
+        "surahs": [
+          6,
+          38
+        ],
+        "place": {
+          "text": {
+            "en": "The Quran gives no place for Al-Yasa; one source says he was born and died in Ash-Sham, Greater Syria.",
+            "ur": "قرآن الیسعؑ کے لیے کوئی جگہ نہیں بتاتا۔"
+          },
+          "refs": [
+            "6:86"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Named among the best",
+              "ur": "بہترین بندوں میں"
+            },
+            "text": {
+              "en": "Al-Yasa is named with Ismail, Yunus and Lut, each favoured over the worlds (6:86).",
+              "ur": "الیسعؑ کا ذکر اسماعیلؑ، یونسؑ اور لوطؑ کے ساتھ ہے، ہر ایک کو تمام جہانوں پر فضیلت دی گئی (6:86)۔"
+            },
+            "refs": [
+              "6:86"
+            ]
+          },
+          {
+            "title": {
+              "en": "Remembered again",
+              "ur": "دوبارہ ذکر"
+            },
+            "text": {
+              "en": "Allah tells the Prophet ﷺ to remember Ismail, Al-Yasa and Dhul-Kifl, each among the best (38:48).",
+              "ur": "اللہ نبی ﷺ سے کہتا ہے کہ اسماعیلؑ، الیسعؑ اور ذوالکفل کو یاد کرو، ہر ایک بہترین لوگوں میں سے ہے (38:48)۔"
+            },
+            "refs": [
+              "38:48"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "The Quran says nothing about Al-Yasa's personality, prophethood or deeds beyond these two verses; the Bible has far more detail on Elisha (1 Kings 19, 2 Kings 2-13).",
+              "ur": "قرآن ان دو آیات کے علاوہ الیسعؑ کی شخصیت، نبوت یا کاموں کے بارے میں کچھ نہیں کہتا؛ بائبل میں الیشع کی بہت تفصیل ہے (1 سلاطین 19، 2 سلاطین 2-13)۔"
+            },
+            "source": {
+              "title": "WikiShia: Al-Yasa",
+              "url": "https://en.wikishia.net/view/Al-Yasa"
+            }
+          },
+          {
+            "text": {
+              "en": "Identification with the Bible's Elisha is widely held but made by commentators; the Quran does not state it.",
+              "ur": "بائبل کے الیشع سے شناخت عام ہے مگر مفسرین کی ہے؛ قرآن اسے بیان نہیں کرتا۔"
+            },
+            "source": {
+              "title": "Elijah, Encyclopedia of the Quran (hurqalya.ucmerced.edu)",
+              "url": "https://hurqalya.ucmerced.edu/node/4871/"
+            }
+          },
+          {
+            "text": {
+              "en": "A hadith from Imam al-Rida, quoted by WikiShia, gives him miracles like Jesus's, including reviving the dead; we did not check its grading and it is not in the Quran.",
+              "ur": "امام رضاؑ کی ایک حدیث، جو وکی شیعہ نقل کرتا ہے، انہیں عیسیٰؑ جیسے معجزات دیتی ہے بشمول مردوں کو زندہ کرنا؛ ہم نے اس کی درجہ بندی نہیں دیکھی اور یہ قرآن میں نہیں۔"
+            },
+            "source": {
+              "title": "WikiShia: Al-Yasa",
+              "url": "https://en.wikishia.net/view/Al-Yasa"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "A prophet named among those favoured over the worlds (6:86).",
+                "ur": "تمام جہانوں پر فضیلت پانے والوں میں مذکور نبی (6:86)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:86"
+              ]
+            },
+            {
+              "text": {
+                "en": "Honoured by Muslims as the prophetic successor to Ilyas.",
+                "ur": "مسلمان انہیں الیاسؑ کا نبوی جانشین مانتے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Elisha in Islam",
+                "url": "https://en.wikipedia.org/wiki/Elisha_in_Islam"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Counted among the best (38:48).",
+                "ur": "بہترین لوگوں میں شمار (38:48)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:48"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "The Quran records none.",
+                "ur": "قرآن میں کوئی مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:86",
+                "38:48"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Bible says Elisha took up Elijah's mantle and performed many miracles (2 Kings 2).",
+                "ur": "بائبل کے مطابق الیشع نے الیاس کی چادر لی اور بہت سے معجزات دکھائے (2 سلاطین 2)۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Elisha, Encyclopedia.com",
+                "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elisha"
+              }
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "No dua of Al-Yasa is recorded.",
+                "ur": "الیسعؑ کی کوئی دعا مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:86",
+                "38:48"
+              ],
+              "kind": "guidance"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "None is recorded in the Quran.",
+                "ur": "قرآن میں کوئی تعلیم مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:86",
+                "38:48"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "None is recorded in the Quran.",
+                "ur": "قرآن میں کوئی کشمکش مذکور نہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:86",
+                "38:48"
+              ]
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "Said to have grown up in the care of Ilyas and to have been left as his successor.",
+                "ur": "کہا جاتا ہے کہ وہ الیاسؑ کی نگرانی میں پلے اور انہیں اپنا جانشین بنایا گیا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Who is al-Yasa, IslamQA",
+                "url": "https://islamqa.info/en/answers/241595"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Wikipedia gives his birth and death place as Ash-Sham.",
+                "ur": "وکی پیڈیا ان کی جائے پیدائش اور وفات الشام بتاتا ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Elisha in Islam",
+                "url": "https://en.wikipedia.org/wiki/Elisha_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "The Bible says Elijah was told to anoint Elisha as his successor (1 Kings 19:16).",
+                "ur": "بائبل کے مطابق الیاس کو حکم ہوا کہ الیشع کو اپنا جانشین مقرر کریں (1 سلاطین 19:16)۔"
+              },
+              "basis": "scripture",
+              "source": {
+                "title": "Elijah, Encyclopedia of the Quran (hurqalya.ucmerced.edu)",
+                "url": "https://hurqalya.ucmerced.edu/node/4871/"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "38:48"
+              ]
+            },
+            {
+              "text": {
+                "en": "The sources we used give no age at death or burial place.",
+                "ur": "ہمارے ماخذ وفات کی عمر یا مدفن نہیں بتاتے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Elisha in Islam",
+                "url": "https://en.wikipedia.org/wiki/Elisha_in_Islam"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "He is among the Quran's twenty-five named prophets, mentioned only in 6:86 and 38:48.",
+                "ur": "وہ قرآن کے پچیس نامزد انبیاء میں سے ہیں، صرف 6:86 اور 38:48 میں مذکور۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:86",
+                "38:48"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "yunus",
@@ -9509,7 +10387,411 @@
         "en": "Prayed for an heir and was told of a son named Yahya (19:2-7). Allah answered his prayer and gave him Yahya (21:89-90).",
         "ur": "انہوں نے وارث کی دعا کی اور انہیں یحییٰ نامی بیٹے کی خوشخبری ملی (19:2-7)۔ اللہ نے ان کی دعا قبول کی اور انہیں یحییٰؑ عطا کیے (21:89-90)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: Zechariah in Islam",
+            "url": "https://en.wikipedia.org/wiki/Zechariah_in_Islam"
+          },
+          {
+            "title": "Zakariyya, Encyclopedia of the Quran (hurqalya.ucmerced.edu)",
+            "url": "https://hurqalya.ucmerced.edu/node/4901/"
+          },
+          {
+            "title": "Zechariah, father of John the Baptist (Wikiwand)",
+            "url": "https://wikiwand.com/en/articles/Islamic_view_of_Zechariah"
+          }
+        ],
+        "surahs": [
+          3,
+          6,
+          19,
+          21
+        ],
+        "place": {
+          "text": {
+            "en": "The sanctuary (mihrab) where he cared for Maryam; tradition places it in the Temple in Jerusalem.",
+            "ur": "وہ محراب جہاں وہ مریمؑ کی نگہداشت کرتے تھے؛ روایت اسے یروشلم کے ہیکل میں بتاتی ہے۔"
+          },
+          "refs": [
+            "3:37",
+            "19:11"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Guardian of Maryam",
+              "ur": "مریمؑ کے کفیل"
+            },
+            "text": {
+              "en": "Maryam's mother vowed her to Allah's service and Allah accepted her. Zakariya was made her guardian (3:35-37). Every time he entered the sanctuary he found provision with her; she said: it is from Allah, who gives without measure to whom He wills (3:37).",
+              "ur": "مریمؑ کی والدہ نے انہیں اللہ کی خدمت کے لیے نذر کیا اور اللہ نے قبول کیا۔ زکریاؑ ان کے کفیل بنائے گئے (3:35-37)۔ جب بھی وہ محراب میں جاتے ان کے پاس رزق پاتے؛ مریمؑ نے کہا: یہ اللہ کی طرف سے ہے، وہ جسے چاہے بے حساب دیتا ہے (3:37)۔"
+            },
+            "refs": [
+              "3:35-37"
+            ]
+          },
+          {
+            "title": {
+              "en": "The prayer for an heir",
+              "ur": "وارث کی دعا"
+            },
+            "text": {
+              "en": "There Zakariya called to his Lord in a low voice: my bones have grown weak and my head is aflame with white; I have never been unhappy in praying to You. I fear for those who come after me, and my wife is barren, so grant me an heir from Yourself who will inherit from me and from the family of Yaqub (19:2-6, 3:38). He also said: my Lord, do not leave me alone, and You are the best of inheritors (21:89).",
+              "ur": "وہیں زکریاؑ نے اپنے رب کو آہستہ آواز سے پکارا: میری ہڈیاں کمزور ہو گئیں اور سر بڑھاپے سے بھڑک اٹھا؛ اے میرے رب، تجھ سے مانگ کر کبھی محروم نہ رہا۔ مجھے اپنے بعد والوں کا ڈر ہے اور میری بیوی بانجھ ہے، پس مجھے اپنی طرف سے ایسا وارث دے جو میرا اور آلِ یعقوب کا وارث بنے (19:2-6، 3:38)۔ انہوں نے یہ بھی کہا: اے میرے رب، مجھے اکیلا نہ چھوڑ اور تو سب سے بہتر وارث ہے (21:89)۔"
+            },
+            "refs": [
+              "19:2-6",
+              "3:38",
+              "21:89"
+            ]
+          },
+          {
+            "title": {
+              "en": "The glad tidings",
+              "ur": "خوشخبری"
+            },
+            "text": {
+              "en": "The angels called to him as he stood praying in the sanctuary: Allah gives you good news of Yahya, confirming a word from Allah, a noble leader, chaste, and a prophet among the righteous (3:39). The name Yahya had not been given to anyone before (19:7).",
+              "ur": "فرشتوں نے انہیں اس وقت پکارا جب وہ محراب میں کھڑے نماز پڑھ رہے تھے: اللہ تمہیں یحییٰ کی خوشخبری دیتا ہے جو اللہ کے کلمے کی تصدیق کرنے والا، سردار، پاک دامن اور نیکوں میں سے نبی ہوگا (3:39)۔ یہ نام پہلے کسی کو نہیں دیا گیا تھا (19:7)۔"
+            },
+            "refs": [
+              "3:39",
+              "19:7"
+            ]
+          },
+          {
+            "title": {
+              "en": "Disbelief at the news",
+              "ur": "خبر پر حیرت"
+            },
+            "text": {
+              "en": "He said: how can I have a boy when old age has reached me and my wife is barren? It was said: so it will be; Allah does what He wills (3:40). It is easy for Me, for I created you before when you were nothing (19:8-9).",
+              "ur": "انہوں نے کہا: میرے ہاں لڑکا کیسے ہوگا جبکہ میں بوڑھا ہو گیا اور میری بیوی بانجھ ہے؟ جواب ملا: اسی طرح، اللہ جو چاہتا ہے کرتا ہے (3:40)۔ یہ میرے لیے آسان ہے، میں نے تمہیں پہلے پیدا کیا جب تم کچھ نہ تھے (19:8-9)۔"
+            },
+            "refs": [
+              "3:40",
+              "19:8-9"
+            ]
+          },
+          {
+            "title": {
+              "en": "The sign",
+              "ur": "نشانی"
+            },
+            "text": {
+              "en": "He asked for a sign. The sign: you will not speak to people for three nights though healthy, except by gesture; remember your Lord much and glorify Him at evening and dawn (3:41, 19:10). He came out to his people and signalled to them to glorify Allah morning and evening (19:11).",
+              "ur": "انہوں نے نشانی مانگی۔ نشانی یہ ٹھہری کہ تین رات تک لوگوں سے بات نہ کر سکو گے، اگرچہ تندرست ہو، سوائے اشارے کے؛ اپنے رب کو بہت یاد کرو اور صبح و شام اس کی تسبیح کرو (3:41، 19:10)۔ وہ محراب سے اپنی قوم کے پاس آئے اور اشارے سے کہا کہ صبح و شام اللہ کی تسبیح کرو (19:11)۔"
+            },
+            "refs": [
+              "3:41",
+              "19:10-11"
+            ]
+          },
+          {
+            "title": {
+              "en": "Answered",
+              "ur": "دعا قبول"
+            },
+            "text": {
+              "en": "Allah answered him, gave him Yahya and made his wife fit to bear. They raced to good deeds, called on Allah in hope and fear, and were humble before Him (21:90).",
+              "ur": "اللہ نے ان کی دعا قبول کی، انہیں یحییٰ دیے اور ان کی بیوی کو اولاد کے قابل بنایا۔ وہ نیکیوں میں آگے بڑھتے، امید اور خوف سے اللہ کو پکارتے اور اس کے آگے عاجز رہتے تھے (21:90)۔"
+            },
+            "refs": [
+              "21:90"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "How did he die? The Quran does not say. One old tradition says he was sawn in half; in one version he hid in a hollow tree and Iblis showed the Israelites where he was.",
+              "ur": "ان کی وفات کیسے ہوئی؟ قرآن نہیں بتاتا۔ ایک پرانی روایت کے مطابق انہیں آرے سے چیر دیا گیا؛ ایک بیان میں وہ کھوکھلے درخت میں چھپے اور ابلیس نے بنی اسرائیل کو ان کا پتا بتا دیا۔"
+            },
+            "source": {
+              "title": "Zechariah in Islam (Wikipedia mirror, 2023)",
+              "url": "https://iiab.live/kiwix/content/wikipedia_en_all_maxi_2023-05/A/Zechariah_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "Who killed him is reported differently: one version says soldiers of the Children of Israel, another says the Romans; it also gives his age at death as about 130.",
+              "ur": "قاتل کے بارے میں بیانات مختلف ہیں: ایک میں بنی اسرائیل کے سپاہی، دوسرے میں رومی؛ اس میں وفات کے وقت عمر تقریباً 130 سال بھی ہے۔"
+            },
+            "source": {
+              "title": "Zechariah in Islam (Wikipedia mirror, 2026)",
+              "url": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Zachariah_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "Some Muslims also regard him as a martyr. Origen suggested that the Zechariah of Matthew 23:35, killed between the temple and the altar, may be John's father.",
+              "ur": "بعض مسلمان انہیں شہید بھی سمجھتے ہیں۔ اوریجن نے کہا تھا کہ متی 23:35 کا زکریا، جو ہیکل اور قربان گاہ کے درمیان قتل ہوا، شاید یوحنا کا باپ ہو۔"
+            },
+            "source": {
+              "title": "Zechariah, father of John the Baptist (Wikiwand)",
+              "url": "https://wikiwand.com/en/articles/Islamic_view_of_Zechariah"
+            }
+          },
+          {
+            "text": {
+              "en": "The Gospel of Luke calls him a priest of the sons of Aaron and father of John the Baptist; the Quran calls him a prophet.",
+              "ur": "لوقا کی انجیل انہیں ہارون کی اولاد کا کاہن اور یوحنا کا باپ کہتی ہے؛ قرآن انہیں نبی کہتا ہے۔"
+            },
+            "source": {
+              "title": "Zechariah, father of John the Baptist (Wikiwand)",
+              "url": "https://wikiwand.com/en/articles/Islamic_view_of_Zechariah"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "Among the righteous, named with Yahya, Isa and Ilyas (6:85).",
+                "ur": "نیکوں میں سے، یحییٰؑ، عیسیٰؑ اور الیاسؑ کے ساتھ مذکور (6:85)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "6:85"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition says he was a priest and prophet who served in the Temple in Jerusalem.",
+                "ur": "روایت کے مطابق وہ کاہن اور نبی تھے جو یروشلم کے ہیکل میں خدمت کرتے تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Zechariah in Islam",
+                "url": "https://en.wikipedia.org/wiki/Zechariah_in_Islam"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Guarded Maryam in the sanctuary (3:37).",
+                "ur": "محراب میں مریمؑ کی نگہداشت کی (3:37)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:37"
+              ]
+            },
+            {
+              "text": {
+                "en": "Prayed in hope for an heir and was answered with Yahya (3:38-39, 21:90).",
+                "ur": "امید کے ساتھ وارث کی دعا کی اور یحییٰؑ ملے (3:38-39، 21:90)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:38-39",
+                "21:90"
+              ]
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "A sign: he could not speak to people for three nights though healthy, only gesture (3:41, 19:10).",
+                "ur": "نشانی: تین رات تندرست ہونے کے باوجود لوگوں سے بات نہ کر سکے، صرف اشارہ (3:41، 19:10)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:41",
+                "19:10"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "My Lord, grant me from Yourself good offspring; You are the hearer of prayer (3:38).",
+                "ur": "اے میرے رب، مجھے اپنی طرف سے پاکیزہ اولاد عطا کر؛ بے شک تو دعا سننے والا ہے (3:38)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:38"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            },
+            {
+              "text": {
+                "en": "My Lord, my bones are weak and my head is aflame with white, and I have never been unhappy in calling on You; grant me an heir (19:4-6).",
+                "ur": "اے میرے رب، میری ہڈیاں کمزور ہو گئیں اور سر بڑھاپے سے بھڑک اٹھا، اور تجھے پکار کر میں کبھی محروم نہ ہوا؛ مجھے وارث دے (19:4-6)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:4-6"
+              ],
+              "kind": "hardship"
+            },
+            {
+              "text": {
+                "en": "My Lord, do not leave me alone, and You are the best of inheritors (21:89).",
+                "ur": "اے میرے رب، مجھے اکیلا نہ چھوڑ اور تو سب سے بہتر وارث ہے (21:89)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:89"
+              ],
+              "kind": "hardship",
+              "source": {
+                "title": "Duas from the Quran, Quran.com",
+                "url": "https://quran.com/duas"
+              }
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Glorify Allah morning and evening and remember Him much (3:41, 19:11).",
+                "ur": "صبح و شام اللہ کی تسبیح کرو اور اسے بہت یاد کرو (3:41، 19:11)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:41",
+                "19:11"
+              ]
+            },
+            {
+              "text": {
+                "en": "Race to good deeds and call on Allah in hope and fear with humility (21:90).",
+                "ur": "نیکیوں میں آگے بڑھو اور امید و خوف اور عاجزی سے اللہ کو پکارو (21:90)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:90"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles in the Quran. Tradition reports that he was killed by his own people, which the Quran does not say.",
+                "ur": "قرآن میں کوئی جنگ نہیں۔ روایت کے مطابق انہیں ان کی اپنی قوم نے قتل کیا، جو قرآن نہیں کہتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:89-90"
+              ]
+            },
+            {
+              "text": {
+                "en": "An old tradition says he was sawn in half; the sources we used disagree about who killed him.",
+                "ur": "ایک پرانی روایت کے مطابق انہیں آرے سے چیرا گیا؛ ہمارے ماخذ قاتل کے بارے میں مختلف ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Zechariah (New Testament figure)",
+                "url": "https://wikipedia.com/wiki/Zakariyy%C4%81"
+              }
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "Maryam, in his care (3:37); his wife, made fit to bear a child (21:90); and his son Yahya (19:7).",
+                "ur": "مریمؑ، جو ان کی کفالت میں تھیں (3:37)؛ ان کی بیوی، جنہیں اولاد کے قابل بنایا گیا (21:90)؛ اور ان کے بیٹے یحییٰؑ (19:7)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:37",
+                "21:90",
+                "19:7"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition names his wife Isha (Elizabeth), a relative of Maryam.",
+                "ur": "روایت میں ان کی بیوی کا نام ایشاع (الیزبتھ) ہے جو مریمؑ کی رشتہ دار تھیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Zakariyya, Encyclopedia of the Quran (hurqalya.ucmerced.edu)",
+                "url": "https://hurqalya.ucmerced.edu/node/4901/"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Tradition places his service in the Second Temple in Jerusalem, managing its services.",
+                "ur": "روایت کے مطابق وہ یروشلم کے دوسرے ہیکل میں خدمت اور انتظام سنبھالتے تھے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Zechariah in Islam",
+                "url": "https://en.wikipedia.org/wiki/Zechariah_in_Islam"
+              }
+            },
+            {
+              "text": {
+                "en": "A Muslim tradition reported on Wikipedia gives his age as ninety-two.",
+                "ur": "وکی پیڈیا میں نقل ایک مسلم روایت ان کی عمر بیانوے سال بتاتی ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: Zechariah in Islam",
+                "url": "https://en.wikipedia.org/wiki/Zechariah_in_Islam"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran does not narrate his death.",
+                "ur": "قرآن ان کی وفات بیان نہیں کرتا۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "21:89-90"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tradition says he was sawn in half; a tomb attributed to him is in the Great Mosque of Aleppo, Syria.",
+                "ur": "روایت کے مطابق انہیں آرے سے چیرا گیا؛ ان سے منسوب مقبرہ شام میں حلب کی جامع مسجد کے اندر ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Islamic view of Zechariah, Religion Wiki",
+                "url": "https://religion.fandom.com/wiki/Islamic_view_of_Zechariah"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "His prayer is the Quran's model for asking Allah with a low voice and with hope even at old age (19:3-6).",
+                "ur": "ان کی دعا قرآن میں بڑھاپے میں بھی آہستہ آواز اور امید سے اللہ سے مانگنے کی مثال ہے (19:3-6)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:3-6"
+              ]
+            },
+            {
+              "text": {
+                "en": "Surah Maryam begins with his story, as a reminder of Allah's mercy to His servant (19:2).",
+                "ur": "سورہ مریم کا آغاز ان کے قصے سے ہوتا ہے، اللہ کی اپنے بندے پر رحمت کی یاد دہانی کے طور پر (19:2)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:2"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "yahya",
@@ -9527,7 +10809,384 @@
         "en": "Son of Zakariyya, given by Allah with that name (19:7). Praised for kindness, purity and dutifulness to his parents (19:13-14).",
         "ur": "زکریاؑ کے بیٹے، جن کا نام اللہ نے خود یحییٰ رکھا (19:7)۔ ان کی شفقت، پاکیزگی اور والدین سے حسنِ سلوک کی تعریف کی گئی ہے (19:13-14)۔"
       },
-      "notes": []
+      "notes": [],
+      "rich": {
+        "basis": [
+          {
+            "title": "Wikipedia: John the Baptist in Islam",
+            "url": "https://en.wikipedia.org/wiki/John_the_Baptist_in_Islam"
+          },
+          {
+            "title": "Wikiwand: John the Baptist in Islam",
+            "url": "https://wikiwand.com/en/Yahya_ibn_Zakariya"
+          },
+          {
+            "title": "WikiShia: Yahya",
+            "url": "https://en.wikishia.net/view/Prophet_John_(a)"
+          }
+        ],
+        "surahs": [
+          3,
+          6,
+          19,
+          21
+        ],
+        "place": {
+          "text": {
+            "en": "The land of the Children of Israel; tradition places his grave in the Umayyad Mosque in Damascus.",
+            "ur": "بنی اسرائیل کی سرزمین؛ روایت کے مطابق ان کی قبر دمشق کی اموی مسجد میں ہے۔"
+          },
+          "refs": [
+            "19:12"
+          ]
+        },
+        "story": [
+          {
+            "title": {
+              "en": "Born in answer to a prayer",
+              "ur": "دعا کے جواب میں ولادت"
+            },
+            "text": {
+              "en": "Yahya was given to Zakariya in answer to his prayer when he was old and his wife barren. The name Yahya had not been given to anyone before (19:7, 21:90).",
+              "ur": "یحییٰؑ زکریاؑ کو ان کی دعا کے جواب میں عطا ہوئے جب وہ بوڑھے تھے اور ان کی بیوی بانجھ تھی۔ یہ نام پہلے کسی کو نہیں دیا گیا تھا (19:7، 21:90)۔"
+            },
+            "refs": [
+              "19:7",
+              "21:90",
+              "3:38-40"
+            ]
+          },
+          {
+            "title": {
+              "en": "Described before his birth",
+              "ur": "پیدائش سے پہلے وصف"
+            },
+            "text": {
+              "en": "Before his birth he was described as confirming a word from Allah, a noble leader, chaste, and a prophet among the righteous (3:39).",
+              "ur": "پیدائش سے پہلے ان کا وصف بیان ہوا کہ وہ اللہ کے کلمے کی تصدیق کرنے والے، سردار، پاک دامن اور نیکوں میں سے نبی ہوں گے (3:39)۔"
+            },
+            "refs": [
+              "3:39"
+            ]
+          },
+          {
+            "title": {
+              "en": "The command",
+              "ur": "حکم"
+            },
+            "text": {
+              "en": "It was said: O Yahya, hold firmly to the Scripture. Allah gave him judgment while still a child (19:12).",
+              "ur": "فرمایا گیا: اے یحییٰ، کتاب کو مضبوطی سے تھام لو۔ اللہ نے انہیں بچپن میں ہی حکمت عطا کی (19:12)۔"
+            },
+            "refs": [
+              "19:12"
+            ]
+          },
+          {
+            "title": {
+              "en": "His character",
+              "ur": "ان کا کردار"
+            },
+            "text": {
+              "en": "Allah gave him tenderness from Himself and purity; he was God-fearing, dutiful to his parents, and neither arrogant nor disobedient (19:13-14).",
+              "ur": "اللہ نے انہیں اپنی طرف سے نرمی اور پاکیزگی دی؛ وہ پرہیزگار، والدین کے فرماں بردار تھے، نہ سرکش نہ نافرمان (19:13-14)۔"
+            },
+            "refs": [
+              "19:13-14"
+            ]
+          },
+          {
+            "title": {
+              "en": "Peace upon him",
+              "ur": "ان پر سلامتی"
+            },
+            "text": {
+              "en": "Peace be upon him the day he was born, the day he dies and the day he is raised alive (19:15).",
+              "ur": "سلام ہو ان پر جس دن پیدا ہوئے، جس دن وفات پائیں گے اور جس دن زندہ اٹھائے جائیں گے (19:15)۔"
+            },
+            "refs": [
+              "19:15"
+            ]
+          }
+        ],
+        "lessons": [],
+        "differences": [
+          {
+            "text": {
+              "en": "The Quran says Yahya was the first to be given this name (19:7), though the name Yohanan appears earlier; Muslim scholars read this either as a different name or as a statement about Allah's naming.",
+              "ur": "قرآن کہتا ہے کہ یحییٰ پہلے شخص ہیں جنہیں یہ نام دیا گیا (19:7)، حالانکہ یوحنان نام پہلے آتا ہے؛ مسلم علماء اسے یا تو مختلف نام سمجھتے ہیں یا اللہ کی نام رکھنے کی بات۔"
+            },
+            "source": {
+              "title": "Wikipedia: John the Baptist in Islam",
+              "url": "https://en.wikipedia.org/wiki/John_the_Baptist_in_Islam"
+            }
+          },
+          {
+            "text": {
+              "en": "How he died: the Quran does not say. Muslim accounts have him beheaded, in the Wikipedia account at the order of Herod Antipas after the marriage dispute; WikiShia gives a hadith from Imam al-Sajjad about a king who wanted to marry a close female relative.",
+              "ur": "وفات کیسے ہوئی: قرآن نہیں بتاتا۔ مسلم بیانات میں انہیں قتل کر کے سر کاٹا گیا، وکی پیڈیا کے بیان میں ہیرودیس انتیپاس کے حکم سے شادی کے تنازع کے بعد؛ وکی شیعہ امام سجادؑ کی ایک حدیث دیتا ہے جس میں ایک بادشاہ اپنی کسی قریبی رشتہ دار عورت سے نکاح کرنا چاہتا تھا۔"
+            },
+            "source": {
+              "title": "WikiShia: Yahya",
+              "url": "https://en.wikishia.net/view/Prophet_John_(a)"
+            }
+          },
+          {
+            "text": {
+              "en": "When did prophethood come? The Quran says wisdom while a child (19:12); one Shia source says he was a prophet at seven, which is not in the Quran.",
+              "ur": "نبوت کب ملی؟ قرآن کہتا ہے بچپن میں حکمت (19:12)؛ ایک شیعہ ماخذ کہتا ہے کہ سات برس کی عمر میں نبی بنے، جو قرآن میں نہیں۔"
+            },
+            "source": {
+              "title": "Prophet John, al-islam.org",
+              "url": "https://al-islam.org/bn/node/38964"
+            }
+          },
+          {
+            "text": {
+              "en": "The Gospels tell several stories of John the Baptist with points in common with the Quran; WikiShia lists them.",
+              "ur": "انجیلوں میں یوحنا بپتسمہ دینے والے کے کئی قصے ہیں جن میں قرآن سے مشترک نکات ہیں؛ وکی شیعہ انہیں گنواتا ہے۔"
+            },
+            "source": {
+              "title": "WikiShia: Yahya",
+              "url": "https://en.wikishia.net/view/Prophet_John_(a)"
+            }
+          }
+        ],
+        "profile": {
+          "sent": [
+            {
+              "text": {
+                "en": "A prophet among the righteous, who confirms a word from Allah (3:39).",
+                "ur": "نیکوں میں سے نبی، جو اللہ کے کلمے کی تصدیق کرتے ہیں (3:39)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:39"
+              ]
+            },
+            {
+              "text": {
+                "en": "Told to hold firmly to the Scripture (19:12).",
+                "ur": "کتاب کو مضبوطی سے تھامنے کا حکم ہوا (19:12)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:12"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslim sources say he was sent to guide the Children of Israel.",
+                "ur": "مسلم ماخذ کے مطابق انہیں بنی اسرائیل کی ہدایت کے لیے بھیجا گیا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: John the Baptist in Islam",
+                "url": "https://wikiwand.com/en/Yahya_ibn_Zakariya"
+              }
+            }
+          ],
+          "accomplished": [
+            {
+              "text": {
+                "en": "Confirmed the word of Allah, heralding Isa (3:39).",
+                "ur": "اللہ کے کلمے کی تصدیق کی اور عیسیٰؑ کی آمد کی خبر دی (3:39)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:39"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslim sources say he was a witness to the Word of God and heralded the Messiah.",
+                "ur": "مسلم ماخذ کے مطابق وہ اللہ کے کلمے کے گواہ تھے اور مسیح کی آمد کی خبر دی۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: John the Baptist in Islam",
+                "url": "https://en.wikipedia.org/wiki/John_the_Baptist_in_Islam"
+              }
+            }
+          ],
+          "abilities": [
+            {
+              "text": {
+                "en": "Judgment and wisdom given in childhood (19:12), with tenderness and purity from Allah (19:13).",
+                "ur": "بچپن میں حکمت اور فہم عطا ہوئی (19:12) اور اللہ کی طرف سے نرمی اور پاکیزگی (19:13)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:12",
+                "19:13"
+              ]
+            }
+          ],
+          "duas": [
+            {
+              "text": {
+                "en": "No dua of Yahya is recorded. His father's prayer that brought him is in 3:38, 19:4-6 and 21:89.",
+                "ur": "یحییٰؑ کی کوئی دعا مذکور نہیں۔ ان کے والد کی دعا جس سے وہ ملے 3:38، 19:4-6 اور 21:89 میں ہے۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:38",
+                "19:4-6",
+                "21:89"
+              ],
+              "kind": "guidance"
+            }
+          ],
+          "teachings": [
+            {
+              "text": {
+                "en": "Hold firmly to the Scripture (19:12).",
+                "ur": "کتاب کو مضبوطی سے تھامو (19:12)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:12"
+              ]
+            },
+            {
+              "text": {
+                "en": "Be dutiful to parents and not arrogant or disobedient (19:14).",
+                "ur": "والدین کے فرماں بردار رہو اور سرکش یا نافرمان نہ بنو (19:14)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:14"
+              ]
+            },
+            {
+              "text": {
+                "en": "Be chaste and righteous (3:39).",
+                "ur": "پاک دامن اور نیک رہو (3:39)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "3:39"
+              ]
+            }
+          ],
+          "conflicts": [
+            {
+              "text": {
+                "en": "No battles in the Quran; the sources we used report his death at the hands of a ruler.",
+                "ur": "قرآن میں کوئی جنگ نہیں؛ ہمارے ماخذ ایک حکمران کے ہاتھوں ان کی شہادت بتاتے ہیں۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:15"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslim accounts say he was imprisoned and beheaded by Herod Antipas after objecting to the king's marriage.",
+                "ur": "مسلم بیانات کے مطابق بادشاہ کے نکاح پر اعتراض کے بعد ہیرودیس انتیپاس نے انہیں قید کیا اور سر قلم کرا دیا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: John the Baptist in Islam",
+                "url": "https://wikiwand.com/en/Yahya_ibn_Zakariya"
+              }
+            }
+          ],
+          "companions": [
+            {
+              "text": {
+                "en": "His father Zakariya (19:7), and by tradition his mother Isha (Elizabeth).",
+                "ur": "ان کے والد زکریاؑ (19:7) اور روایت میں ان کی والدہ ایشاع (الیزبتھ)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:7"
+              ]
+            },
+            {
+              "text": {
+                "en": "He was the maternal cousin of Isa; his mother was Maryam's aunt or sister.",
+                "ur": "وہ عیسیٰؑ کے خالہ زاد بھائی تھے؛ ان کی والدہ مریمؑ کی خالہ یا بہن تھیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikipedia: John the Baptist in Islam",
+                "url": "https://en.wikipedia.org/wiki/John_the_Baptist_in_Islam"
+              }
+            }
+          ],
+          "life": [
+            {
+              "text": {
+                "en": "Born c. 1st century BC and died c. 30 AD according to Wikipedia; the Quran gives no dates.",
+                "ur": "وکی پیڈیا کے مطابق پہلی صدی قبل مسیح میں پیدا ہوئے اور تقریباً 30 عیسوی میں وفات پائی؛ قرآن تاریخیں نہیں دیتا۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: John the Baptist in Islam",
+                "url": "https://wikiwand.com/en/Yahya_ibn_Zakariya"
+              }
+            },
+            {
+              "text": {
+                "en": "Highly honoured in Sufism for his chastity and kindness.",
+                "ur": "تصوف میں ان کی پاک دامنی اور شفقت کی وجہ سے ان کا بڑا مقام ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: John the Baptist in Islam",
+                "url": "https://wikiwand.com/en/Yahya_ibn_Zakariya"
+              }
+            }
+          ],
+          "death": [
+            {
+              "text": {
+                "en": "The Quran only says peace upon him the day he dies (19:15).",
+                "ur": "قرآن صرف یہ کہتا ہے کہ جس دن وفات پائیں گے ان پر سلام ہو (19:15)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:15"
+              ]
+            },
+            {
+              "text": {
+                "en": "Muslim accounts say he was beheaded; his grave is attributed to the Umayyad Mosque in Damascus.",
+                "ur": "مسلم بیانات کے مطابق انہیں سر قلم کیا گیا؛ ان کی قبر دمشق کی اموی مسجد سے منسوب ہے۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Prophet John (Yahya), Islam101",
+                "url": "https://islam101.com/history/people/prophets/john.htm"
+              }
+            }
+          ],
+          "significance": [
+            {
+              "text": {
+                "en": "Peace is given to him at birth, death and resurrection (19:15).",
+                "ur": "پیدائش، وفات اور قیامت میں انہیں سلامتی دی گئی (19:15)۔"
+              },
+              "basis": "quran",
+              "refs": [
+                "19:15"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Quran uses very similar phrases for Yahya and Isa, which Sufis note.",
+                "ur": "قرآن یحییٰؑ اور عیسیٰؑ کے لیے ملتے جلتے الفاظ استعمال کرتا ہے، جس پر صوفیاء توجہ دلاتے ہیں۔"
+              },
+              "basis": "tradition",
+              "source": {
+                "title": "Wikiwand: John the Baptist in Islam",
+                "url": "https://wikiwand.com/en/Yahya_ibn_Zakariya"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "isa",
